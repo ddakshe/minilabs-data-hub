@@ -1,0 +1,118 @@
+{
+  "code": "277810",
+  "name": "레인보우로보틱스",
+  "market": "KOSDAQ",
+  "basDt": "20261127",
+  "price": {
+    "code": "277810",
+    "name": "레인보우로보틱스",
+    "market": "KOSDAQ",
+    "basDt": "20261127",
+    "close": 531000,
+    "vs": 64000,
+    "fltRt": 13.7,
+    "open": 487000,
+    "high": 534000,
+    "low": 486500,
+    "prevClose": 467000,
+    "volume": 429143,
+    "tradeValue": 221298364000,
+    "week52": {
+      "low": 302500,
+      "high": 880000,
+      "position": 0.3956709956709957,
+      "days": 245,
+      "from": "20251127"
+    },
+    "recent5": [
+      {
+        "basDt": "20261123",
+        "fltRt": -1.47,
+        "open": 397500,
+        "high": 415000,
+        "low": 393000,
+        "close": 402000
+      },
+      {
+        "basDt": "20261124",
+        "fltRt": 17.41,
+        "open": 417000,
+        "high": 481500,
+        "low": 412500,
+        "close": 472000
+      },
+      {
+        "basDt": "20261125",
+        "fltRt": -1.8,
+        "open": 465000,
+        "high": 474000,
+        "low": 453500,
+        "close": 463500
+      },
+      {
+        "basDt": "20261126",
+        "fltRt": 0.76,
+        "open": 470000,
+        "high": 496000,
+        "low": 464000,
+        "close": 467000
+      },
+      {
+        "basDt": "20261127",
+        "fltRt": 13.7,
+        "open": 487000,
+        "high": 534000,
+        "low": 486500,
+        "close": 531000
+      }
+    ],
+    "volumeVs20d": {
+      "avg20": 128661,
+      "ratio": 3.34
+    },
+    "source": {
+      "api": "data.go.kr 금융위원회_주식시세정보",
+      "rows": 531,
+      "rows52w": 245
+    },
+    "generatedAt": "2026-11-30T10:46:40.027Z"
+  },
+  "facts": [
+    "코스닥보다 5.57%p 높았어요.",
+    "거래량은 20일 평균의 3.3배예요.",
+    "시가보다 44,000원 높게 마감했어요."
+  ],
+  "news": [
+    {
+      "title": "폴더블폰 힌지가 삼성 로봇 관절로··KH바텍, 휴머노이드 관절용 독자 감속기 개발 완료",
+      "source": "데이터투자",
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9JOFlRWlUtRjVHVEdPeUV5anh2WU9aUU1ZUDdYdk1jT291SUVEWjhFSlpPSVVYb0pBWjNOZDVTNTRReDJJUDZ5VDkxS3ZQRDN5STF2cUFINXJ1WVVhV3VJTDNCOXRxUFdQcEdBU0pkQS11ZlU?oc=5",
+      "publishedAt": "2026-11-27T03:02:01.000Z"
+    },
+    {
+      "title": "레인보우로보틱스 주가 장중 10%대 급등, 삼성전자 휴머노이드 공개 기대감",
+      "source": "비즈니스포스트",
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1GcnlwN0o2dGcxR0FnTGY1NUh3MUpOdUd3UDh2eWQtcTl6T1k2NDYxVlFaeVFiZTktQ1dMS3hYdlF2MzBNWl9YaVdWQzBXdW9HZFhnU3dOQTlPTnJ5Mi1rd1VFYTZha19SVGJpQXNNQkkxV3c?oc=5",
+      "publishedAt": "2026-11-27T02:27:32.000Z"
+    }
+  ],
+  "dart": [],
+  "ownership": [],
+  "ownershipWindowDays": 90,
+  "marketIndex": {
+    "name": "코스닥",
+    "clpr": 708.99,
+    "vs": 53.28,
+    "fltRt": 8.13
+  },
+  "sources": {
+    "price": "data.go.kr 금융위원회_주식시세정보",
+    "news": "구글 뉴스 RSS",
+    "dart": "DART OpenAPI",
+    "ownership": "DART 지분공시 (대량보유·임원주요주주)",
+    "marketIndex": "data.go.kr 금융위원회_지수시세정보"
+  },
+  "builtAt": "2026-11-30T10:47:56.619Z",
+  "archiveDays": 120,
+  "archiveFrom": "20260605"
+}

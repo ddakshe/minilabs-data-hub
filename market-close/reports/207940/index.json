@@ -3,10 +3,18 @@
   "name": "삼성바이오로직스",
   "market": "KOSPI",
   "retainDays": 120,
-  "firstBasDt": "20260604",
-  "lastBasDt": "20261126",
+  "firstBasDt": "20260605",
+  "lastBasDt": "20261127",
   "count": 120,
   "days": [
+    {
+      "basDt": "20261127",
+      "close": 1351000,
+      "fltRt": 1.05,
+      "headline": "코스피보다 3.29%p 낮았어요.",
+      "newsCount": 3,
+      "dartCount": 1
+    },
     {
       "basDt": "20261126",
       "close": 1337000,
@@ -1022,16 +1030,7 @@
       "newsCount": 0,
       "dartCount": 0,
       "priceOnly": true
-    },
-    {
-      "basDt": "20260604",
-      "close": 1350000,
-      "fltRt": -1.24,
-      "headline": "시가 1,375,000원보다 25,000원 낮게 마감했어요.",
-      "newsCount": 0,
-      "dartCount": 0,
-      "priceOnly": true
     }
   ],
-  "updatedAt": "2026-11-27T10:18:36.650Z"
+  "updatedAt": "2026-11-30T10:47:56.589Z"
 }

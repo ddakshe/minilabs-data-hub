@@ -2,37 +2,29 @@
   "code": "005930",
   "name": "삼성전자",
   "market": "KOSPI",
-  "basDt": "20261126",
+  "basDt": "20261127",
   "price": {
     "code": "005930",
     "name": "삼성전자",
     "market": "KOSPI",
-    "basDt": "20261126",
-    "close": 171300,
-    "vs": 600,
-    "fltRt": 0.35,
-    "open": 172900,
-    "high": 176700,
-    "low": 170700,
-    "prevClose": 170700,
-    "volume": 13966982,
-    "tradeValue": 2423013753913,
+    "basDt": "20261127",
+    "close": 179100,
+    "vs": 7800,
+    "fltRt": 4.55,
+    "open": 171200,
+    "high": 179900,
+    "low": 169000,
+    "prevClose": 171300,
+    "volume": 14441255,
+    "tradeValue": 2544182564875,
     "week52": {
       "low": 100500,
       "high": 362500,
-      "position": 0.27022900763358776,
+      "position": 0.3,
       "days": 245,
-      "from": "20251126"
+      "from": "20251127"
     },
     "recent5": [
-      {
-        "basDt": "20261120",
-        "fltRt": -7.01,
-        "open": 188100,
-        "high": 189300,
-        "low": 181400,
-        "close": 183100
-      },
       {
         "basDt": "20261123",
         "fltRt": -3.06,
@@ -64,81 +56,199 @@
         "high": 176700,
         "low": 170700,
         "close": 171300
+      },
+      {
+        "basDt": "20261127",
+        "fltRt": 4.55,
+        "open": 171200,
+        "high": 179900,
+        "low": 169000,
+        "close": 179100
       }
     ],
     "volumeVs20d": {
-      "avg20": 18941167,
-      "ratio": 0.74
+      "avg20": 18390736,
+      "ratio": 0.79
     },
     "source": {
       "api": "data.go.kr 금융위원회_주식시세정보",
-      "rows": 532,
+      "rows": 531,
       "rows52w": 245
     },
-    "generatedAt": "2026-11-27T10:16:52.764Z"
+    "generatedAt": "2026-11-30T10:46:11.230Z"
   },
   "facts": [
-    "코스피보다 0.06%p 높았어요.",
-    "거래량은 20일 평균의 0.7배예요.",
-    "시가보다 1,600원 낮게 마감했어요."
+    "코스피보다 0.21%p 높았어요.",
+    "거래량은 20일 평균의 0.8배예요.",
+    "시가보다 7,900원 높게 마감했어요."
   ],
   "news": [
     {
-      "title": "[단독] 삼성 “반도체 공장 무인화”… 로봇팀 꾸렸다",
-      "source": "전자신문",
-      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBfT1Y2NFVhaFlmOF9zYl8ya3o1UXZ3ZjUxWVZ6MTNPblNWa0l6SVhLd0l6SUZ1NWlYT1Fza2IxS3pEN1lIWS1kMlZJbV9Fdw?oc=5",
-      "publishedAt": "2026-11-26T07:00:00.000Z"
+      "title": "삼성전자 30조 원 '역대급 배당'‥초호황에도 마냥 못 웃는 한국",
+      "source": "MBC 뉴스",
+      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9nLWF4R1RncEwwLUNHQldqdWNhLThSNTBocktVZEJkaTlqQWYwWHZ6WUhSOHVib0Zsd3BtUHFkWEttUmJsSlcwZWU0RE1ScTJ1WHV1cGxRZ0U3NjlJRTVjVTEtYnFCeEdyRWdobkJnSXpZN3pnNzBPZNIBeEFVX3lxTE1ORVlSdTl1UU1JRXNDT1A3Y3lqclpmbjJpc25lc0dJLXNoNDV0MjNEdjRQUWxuLVRBV19EZVVaWEFUREpINWRTci1zSUxjc1JZSXJlam9ZLWlkZ29FcWlJN19JU0FQZExXU1pZa2t5TTBBUUFhNUlYdg?oc=5",
+      "publishedAt": "2026-11-27T10:54:29.000Z"
     },
     {
-      "title": "삼성전자, 인수합병 속도 낸다…M&A 전담조직 신설",
-      "source": "연합인포맥스",
-      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBOZmVOaldxeG1aYUpNZlR6bVY2ZlRJeHo2TGRib2dONmFMZGx0d2pQV1FKOUkwRkEyUjJsRGFTRWtmX1NQOFVNLTMxcUNOYWxiZGo1bzV6VkpUbGpWc2Q5ejhOY25IMDFqYk5MLXRrcGY?oc=5",
-      "publishedAt": "2026-11-26T11:39:00.000Z"
+      "title": "삼성전자, 오늘 30조 배당…이재용 회장 4488억",
+      "source": "한겨레",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE42ZXJ1alF4TGNiUWlSTTZYbnVEaXVKZVFITTN0RXpCaUM0MFJfbkZ1OGRycm9sclRQVE9JbW1vMGUxRC11Ui1jRlkwVUtEMTRFel8tWUs5NlA4RTY5ZnF1aERIUlNxZnVZR0E?oc=5",
+      "publishedAt": "2026-11-27T04:50:00.000Z"
     },
     {
-      "title": "삼성전자·SK하이닉스 장기공급계약 '물음표'…장부에 받은 돈이 없다",
-      "source": "연합인포맥스",
-      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9NT1hlbmtET1VLb3pxMUtHZ0xUR0VZNjZsajFSSGFJTnFkZ05YMGlJQ2V1Q3RGTHFBX2ZGRGNSUDZQd1U5WW5oTXBaeVQ3bjR3Mnh5U25ET3NSbFh2SzRyLXZGNG9QSnYzT1ktdWctLXU?oc=5",
-      "publishedAt": "2026-11-26T05:09:00.000Z"
-    },
-    {
-      "title": "삼성전자 레버리지 15% 폭락…생방송 중 눈물 보인 진행자",
-      "source": "이데일리",
-      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNTm9zTnNVbjZTc0NId0c0QUlrUl9YYXNfdXVBeldTLU5nbC1faUFSdjdHcXB5WWRkblU2bXJuemx5dm9MN2hkaHpHZHlyN0dnenQ5dU9BZjIzUDJKQi1pd2hVVllxb0Z1ZlR1NUo1T0NuWGZRaEF3OERwRWVqTWxHcw?oc=5",
-      "publishedAt": "2026-11-26T05:38:41.000Z"
-    },
-    {
-      "title": "삼성에 반도체 장기 계약 제안했다가…머스크도 진땀 뺀 이재용의 한마디",
-      "source": "머니투데이",
-      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9PZ3RxNnh1SVJxRnl1LW43REtaS2M3SUo0Z2duQ3hQTmE4SmlVRzV0aTlUUGIzWFZLd2JNM1FrTVppVnBvclVxNE1GNnlHZ29xYmZkM1otM3pEMEZqX2tGRzBkNnljcXQ20gFuQVVfeXFMTmtGYUh0WGhHY2JtUWJGNkFUTWtZdFNVYUFMUFN6anREemJRTVVRaG10VkMxSXo0SWF3ZzVjWWtnZnBxcTdVYVRZV1Z3OXpxT25Uc25RQUpRa2NRZlh5aUZpaHRsMHotZXRPazQyaUE?oc=5",
-      "publishedAt": "2026-11-26T13:20:48.000Z"
-    },
-    {
-      "title": "\"이재용, '반도체 장기구매할게' 머스크에 '그럼 뭘 해줄건데'\"",
-      "source": "연합뉴스",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE04TjBVSEh1SHQ5RXFaM0tOSHBrMzZmTDJPUzhINVlFN29Ea2ZVaGs5c0Vya1R2aTZHUEY2R2VmNnR2YW1pZXROY2ZwaTRkZXhXWkVoc1h3S1V5RE3SAWBBVV95cUxNbWxwczBRbUktS3BrampndUk4bDdxODRSMHA2VXVjMjk4ZTk4Tm5SVW1UNU1xVjMtNXg2eVNSdG9Sa1JFLTJxc3FhQUE4WDJQRlEyazMyV0didWNXd05tSEU?oc=5",
-      "publishedAt": "2026-11-26T10:20:22.000Z"
-    },
-    {
-      "title": "삼성전자, 세계 최초 500단급 낸드 기술 공개",
-      "source": "연합인포맥스",
-      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBHOUV5WldiTU85QU9XeXY5ZUhvX0xoSEVWMFV4czF6RkZ2dEpGbzc4MVBfVDNRODhfb3hSNDNWRG9FOTVjV2tOSmZQWmQ5UjVFaXYzWndvV3F2TW9OQk5rc0FWR3NFSTlrd1hfSDNVQS0?oc=5",
-      "publishedAt": "2026-11-25T23:38:36.000Z"
-    },
-    {
-      "title": "삼성전자, 대대적 조직 개편…\"메모리 개발체제 일원화\"",
-      "source": "한국경제",
-      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFAtdWxPSmlEN1ZXd0tIcExRcmNXT3VqQTdDbm51N2tuOFZmY2VESzR1WEFoSXpiZDFjZWNoeEhycnJZcENrdG1GU3JPMjhuY1A1TmtmQXJMZTlDQQ?oc=5",
-      "publishedAt": "2026-11-26T09:40:33.000Z"
+      "title": "삼성전자, ‘첨단 패키징’ 조직 되살려…반도체 승부처 후공정에 힘",
+      "source": "한겨레",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9URTg0OV9ZMTlzeWhWT2ktbEk3ejJlLXhTUGU1cThWSzFNYVhpOXd0NmdwcFRIYU04ckRHakhYYkJGWW9xbUltMC12bnhaTXozRFdGM0loTVhHTEMwSGY4SDRNRVU2NFhrR2c?oc=5",
+      "publishedAt": "2026-11-27T02:40:00.000Z"
     }
   ],
   "dart": [
     {
       "title": "임원ㆍ주요주주특정증권등소유상황보고서",
-      "filer": "최수민",
-      "receiptNo": "20261126000250",
-      "date": "20261126",
-      "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261126000250"
+      "filer": "조용선",
+      "receiptNo": "20261127002010",
+      "date": "20261127",
+      "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127002010"
+    },
+    {
+      "title": "임원ㆍ주요주주특정증권등소유상황보고서",
+      "filer": "정창규",
+      "receiptNo": "20261127001958",
+      "date": "20261127",
+      "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127001958"
+    },
+    {
+      "title": "임원ㆍ주요주주특정증권등소유상황보고서",
+      "filer": "양효순",
+      "receiptNo": "20261127001928",
+      "date": "20261127",
+      "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127001928"
+    },
+    {
+      "title": "기타경영사항(자율공시)              ",
+      "filer": "삼성전자",
+      "receiptNo": "20261127800973",
+      "date": "20261127",
+      "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127800973"
+    },
+    {
+      "title": "기타경영사항(자율공시)              ",
+      "filer": "삼성전자",
+      "receiptNo": "20261127800969",
+      "date": "20261127",
+      "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127800969"
+    },
+    {
+      "title": "임원ㆍ주요주주특정증권등소유상황보고서",
+      "filer": "조태훈",
+      "receiptNo": "20261127001860",
+      "date": "20261127",
+      "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127001860"
+    },
+    {
+      "title": "특수관계인과의보험거래",
+      "filer": "삼성전자",
+      "receiptNo": "20261127001858",
+      "date": "20261127",
+      "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127001858"
+    },
+    {
+      "title": "특수관계인과의보험거래",
+      "filer": "삼성전자",
+      "receiptNo": "20261127001851",
+      "date": "20261127",
+      "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127001851"
+    },
+    {
+      "title": "[기재정정]특수관계인과의보험거래",
+      "filer": "삼성전자",
+      "receiptNo": "20261127001842",
+      "date": "20261127",
+      "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127001842"
+    },
+    {
+      "title": "[기재정정]특수관계인과의보험거래",
+      "filer": "삼성전자",
+      "receiptNo": "20261127001820",
+      "date": "20261127",
+      "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127001820"
+    },
+    {
+      "title": "임원ㆍ주요주주특정증권등소유상황보고서",
+      "filer": "박승현",
+      "receiptNo": "20261127001789",
+      "date": "20261127",
+      "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127001789"
+    },
+    {
+      "title": "동일인등출자계열회사와의상품ㆍ용역거래",
+      "filer": "삼성전자",
+      "receiptNo": "20261127001771",
+      "date": "20261127",
+      "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127001771"
+    },
+    {
+      "title": "임원ㆍ주요주주특정증권등소유상황보고서",
+      "filer": "하찬효",
+      "receiptNo": "20261127001284",
+      "date": "20261127",
+      "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127001284"
+    },
+    {
+      "title": "[기재정정]임원ㆍ주요주주특정증권등소유상황보고서",
+      "filer": "이응규",
+      "receiptNo": "20261127001233",
+      "date": "20261127",
+      "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127001233"
+    },
+    {
+      "title": "임원ㆍ주요주주특정증권등소유상황보고서",
+      "filer": "김현진",
+      "receiptNo": "20261127000959",
+      "date": "20261127",
+      "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127000959"
+    },
+    {
+      "title": "임원ㆍ주요주주특정증권등소유상황보고서",
+      "filer": "문창성",
+      "receiptNo": "20261127000388",
+      "date": "20261127",
+      "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127000388"
+    },
+    {
+      "title": "임원ㆍ주요주주특정증권등소유상황보고서",
+      "filer": "이응규",
+      "receiptNo": "20261127000031",
+      "date": "20261127",
+      "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127000031"
+    },
+    {
+      "title": "임원ㆍ주요주주특정증권등소유상황보고서",
+      "filer": "김봉수",
+      "receiptNo": "20261127000021",
+      "date": "20261127",
+      "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127000021"
+    },
+    {
+      "title": "임원ㆍ주요주주특정증권등소유상황보고서",
+      "filer": "김지훈",
+      "receiptNo": "20261127000008",
+      "date": "20261127",
+      "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127000008"
+    },
+    {
+      "title": "임원ㆍ주요주주특정증권등소유상황보고서",
+      "filer": "이윤수",
+      "receiptNo": "20261127000007",
+      "date": "20261127",
+      "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127000007"
+    },
+    {
+      "title": "임원ㆍ주요주주특정증권등소유상황보고서",
+      "filer": "정민용",
+      "receiptNo": "20261127000004",
+      "date": "20261127",
+      "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127000004"
     }
   ],
   "ownership": [
@@ -197,23 +307,14 @@
       "ratioChange": 0,
       "reason": "특별관계자 및 보유주식수 변동 · 보유주식등에 관한 계약의 변경",
       "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261008000706"
-    },
-    {
-      "kind": "major",
-      "date": "20260828",
-      "holder": "삼성물산",
-      "ratio": 19.69,
-      "ratioChange": 0,
-      "reason": "보유주식수 변동 · 보유주식등에 관한 계약의 변경",
-      "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260828001916"
     }
   ],
   "ownershipWindowDays": 90,
   "marketIndex": {
     "name": "코스피",
-    "clpr": 4711.21,
-    "vs": 13.7,
-    "fltRt": 0.29
+    "clpr": 4915.68,
+    "vs": 204.47,
+    "fltRt": 4.34
   },
   "sources": {
     "price": "data.go.kr 금융위원회_주식시세정보",
@@ -222,7 +323,7 @@
     "ownership": "DART 지분공시 (대량보유·임원주요주주)",
     "marketIndex": "data.go.kr 금융위원회_지수시세정보"
   },
-  "builtAt": "2026-11-27T10:18:36.630Z",
+  "builtAt": "2026-11-30T10:47:56.563Z",
   "archiveDays": 120,
-  "archiveFrom": "20260604"
+  "archiveFrom": "20260605"
 }

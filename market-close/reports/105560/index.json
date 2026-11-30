@@ -3,10 +3,18 @@
   "name": "KB금융",
   "market": "KOSPI",
   "retainDays": 120,
-  "firstBasDt": "20260604",
-  "lastBasDt": "20261126",
+  "firstBasDt": "20260605",
+  "lastBasDt": "20261127",
   "count": 120,
   "days": [
+    {
+      "basDt": "20261127",
+      "close": 145000,
+      "fltRt": -0.21,
+      "headline": "코스피보다 4.55%p 낮았어요.",
+      "newsCount": 1,
+      "dartCount": 0
+    },
     {
       "basDt": "20261126",
       "close": 145300,
@@ -1022,16 +1030,7 @@
       "newsCount": 0,
       "dartCount": 0,
       "priceOnly": true
-    },
-    {
-      "basDt": "20260604",
-      "close": 164200,
-      "fltRt": 4.85,
-      "headline": "시가 156,600원보다 7,600원 높게 마감했어요.",
-      "newsCount": 0,
-      "dartCount": 0,
-      "priceOnly": true
     }
   ],
-  "updatedAt": "2026-11-27T10:18:36.662Z"
+  "updatedAt": "2026-11-30T10:47:56.602Z"
 }

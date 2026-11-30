@@ -3,10 +3,18 @@
   "name": "로보티즈",
   "market": "KOSDAQ",
   "retainDays": 120,
-  "firstBasDt": "20260604",
-  "lastBasDt": "20261126",
+  "firstBasDt": "20260605",
+  "lastBasDt": "20261127",
   "count": 120,
   "days": [
+    {
+      "basDt": "20261127",
+      "close": 302500,
+      "fltRt": 7.84,
+      "headline": "코스닥보다 0.29%p 낮았어요.",
+      "newsCount": 8,
+      "dartCount": 0
+    },
     {
       "basDt": "20261126",
       "close": 280500,
@@ -1064,16 +1072,7 @@
       "newsCount": 0,
       "dartCount": 0,
       "priceOnly": true
-    },
-    {
-      "basDt": "20260604",
-      "close": 343500,
-      "fltRt": -15.19,
-      "headline": "코스닥보다 17.5%p 낮았어요.",
-      "newsCount": 0,
-      "dartCount": 0,
-      "priceOnly": true
     }
   ],
-  "updatedAt": "2026-11-27T10:18:36.693Z"
+  "updatedAt": "2026-11-30T10:47:56.643Z"
 }

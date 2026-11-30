@@ -1,0 +1,134 @@
+{
+  "code": "000660",
+  "name": "SK하이닉스",
+  "market": "KOSPI",
+  "basDt": "20261127",
+  "price": {
+    "code": "000660",
+    "name": "SK하이닉스",
+    "market": "KOSPI",
+    "basDt": "20261127",
+    "close": 1110000,
+    "vs": 57000,
+    "fltRt": 5.41,
+    "open": 1040000,
+    "high": 1110000,
+    "low": 1022000,
+    "prevClose": 1053000,
+    "volume": 3034278,
+    "tradeValue": 3277990602004,
+    "week52": {
+      "low": 530000,
+      "high": 2919000,
+      "position": 0.24277940560904143,
+      "days": 245,
+      "from": "20251127"
+    },
+    "recent5": [
+      {
+        "basDt": "20261123",
+        "fltRt": -2.52,
+        "open": 1079000,
+        "high": 1099000,
+        "low": 1044000,
+        "close": 1085000
+      },
+      {
+        "basDt": "20261124",
+        "fltRt": 6.73,
+        "open": 1212000,
+        "high": 1212000,
+        "low": 1158000,
+        "close": 1158000
+      },
+      {
+        "basDt": "20261125",
+        "fltRt": -11.05,
+        "open": 1094000,
+        "high": 1097000,
+        "low": 1027000,
+        "close": 1030000
+      },
+      {
+        "basDt": "20261126",
+        "fltRt": 2.23,
+        "open": 1053000,
+        "high": 1098000,
+        "low": 1041000,
+        "close": 1053000
+      },
+      {
+        "basDt": "20261127",
+        "fltRt": 5.41,
+        "open": 1040000,
+        "high": 1110000,
+        "low": 1022000,
+        "close": 1110000
+      }
+    ],
+    "volumeVs20d": {
+      "avg20": 3835257,
+      "ratio": 0.79
+    },
+    "source": {
+      "api": "data.go.kr 금융위원회_주식시세정보",
+      "rows": 531,
+      "rows52w": 245
+    },
+    "generatedAt": "2026-11-30T10:46:13.826Z"
+  },
+  "facts": [
+    "코스피보다 1.07%p 높았어요.",
+    "거래량은 20일 평균의 0.8배예요.",
+    "시가보다 70,000원 높게 마감했어요."
+  ],
+  "news": [
+    {
+      "title": "SK하이닉스, 자사주 일일 매수 주문량 2배로…주주가치 제고",
+      "source": "연합뉴스",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE00SG5MbVVoeUVXU3YwRnJWdGdHUm4xTm1oOW5MU0hYVU1VMG83WE5wM2lxdGhUOFpkWmFxd0ZWeVYxcWlxYXRPYVRMSkV0b0x2dWQ3QUh0QktZYWfSAWBBVV95cUxQMURjWllvS1l6dXpwbzBRVHFnUDlyZlotcGFwSzhFbnR5SW5tQ1N6Y3ItX283cl92N1ROMEIwS3RBU2E1Z2U1MF9TdWJtLUVmUTFLSmwtMGppUDdMWUFhaDA?oc=5",
+      "publishedAt": "2026-11-27T11:26:03.000Z"
+    }
+  ],
+  "dart": [
+    {
+      "title": "풍문또는보도에대한해명(미확정)              ",
+      "filer": "SK하이닉스",
+      "receiptNo": "20261127801094",
+      "date": "20261127",
+      "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127801094"
+    },
+    {
+      "title": "특수관계인에대한증여",
+      "filer": "SK하이닉스",
+      "receiptNo": "20261127000377",
+      "date": "20261127",
+      "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127000377"
+    },
+    {
+      "title": "대규모기업집단현황공시[분기별공시(개별회사용)]",
+      "filer": "SK하이닉스",
+      "receiptNo": "20261127000257",
+      "date": "20261127",
+      "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127000257"
+    }
+  ],
+  "ownership": [],
+  "ownershipWindowDays": 90,
+  "marketIndex": {
+    "name": "코스피",
+    "clpr": 4915.68,
+    "vs": 204.47,
+    "fltRt": 4.34
+  },
+  "sources": {
+    "price": "data.go.kr 금융위원회_주식시세정보",
+    "news": "구글 뉴스 RSS",
+    "dart": "DART OpenAPI",
+    "ownership": "DART 지분공시 (대량보유·임원주요주주)",
+    "marketIndex": "data.go.kr 금융위원회_지수시세정보"
+  },
+  "builtAt": "2026-11-30T10:47:56.571Z",
+  "archiveDays": 120,
+  "archiveFrom": "20260605"
+}

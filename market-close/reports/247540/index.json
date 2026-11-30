@@ -3,10 +3,18 @@
   "name": "에코프로비엠",
   "market": "KOSDAQ",
   "retainDays": 120,
-  "firstBasDt": "20260604",
-  "lastBasDt": "20261126",
+  "firstBasDt": "20260605",
+  "lastBasDt": "20261127",
   "count": 120,
   "days": [
+    {
+      "basDt": "20261127",
+      "close": 92000,
+      "fltRt": 13.44,
+      "headline": "코스닥보다 5.31%p 높았어요.",
+      "newsCount": 5,
+      "dartCount": 1
+    },
     {
       "basDt": "20261126",
       "close": 81100,
@@ -1022,16 +1030,7 @@
       "newsCount": 0,
       "dartCount": 0,
       "priceOnly": true
-    },
-    {
-      "basDt": "20260604",
-      "close": 197400,
-      "fltRt": -0.3,
-      "headline": "시가 201,500원보다 4,100원 낮게 마감했어요.",
-      "newsCount": 0,
-      "dartCount": 0,
-      "priceOnly": true
     }
   ],
-  "updatedAt": "2026-11-27T10:18:36.682Z"
+  "updatedAt": "2026-11-30T10:47:56.625Z"
 }
