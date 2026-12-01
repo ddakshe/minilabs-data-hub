@@ -3,10 +3,18 @@
   "name": "셀트리온",
   "market": "KOSPI",
   "retainDays": 120,
-  "firstBasDt": "20260605",
-  "lastBasDt": "20261127",
+  "firstBasDt": "20260608",
+  "lastBasDt": "20261130",
   "count": 120,
   "days": [
+    {
+      "basDt": "20261130",
+      "close": 221500,
+      "fltRt": 0.23,
+      "headline": "코스피보다 5.98%p 낮았어요.",
+      "newsCount": 8,
+      "dartCount": 0
+    },
     {
       "basDt": "20261127",
       "close": 221000,
@@ -1061,16 +1069,7 @@
       "newsCount": 0,
       "dartCount": 0,
       "priceOnly": true
-    },
-    {
-      "basDt": "20260605",
-      "close": 171400,
-      "fltRt": -2.89,
-      "headline": "코스피보다 2.65%p 높았어요.",
-      "newsCount": 0,
-      "dartCount": 0,
-      "priceOnly": true
     }
   ],
-  "updatedAt": "2026-11-30T10:47:56.606Z"
+  "updatedAt": "2026-12-01T18:18:33.474Z"
 }

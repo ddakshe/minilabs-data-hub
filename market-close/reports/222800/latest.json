@@ -2,37 +2,29 @@
   "code": "222800",
   "name": "심텍",
   "market": "KOSDAQ",
-  "basDt": "20261127",
+  "basDt": "20261130",
   "price": {
     "code": "222800",
     "name": "심텍",
     "market": "KOSDAQ",
-    "basDt": "20261127",
-    "close": 106900,
-    "vs": 4300,
-    "fltRt": 4.19,
-    "open": 98900,
-    "high": 108000,
-    "low": 97500,
-    "prevClose": 102600,
-    "volume": 1330720,
-    "tradeValue": 137171892850,
+    "basDt": "20261130",
+    "close": 111500,
+    "vs": 4600,
+    "fltRt": 4.3,
+    "open": 107700,
+    "high": 111500,
+    "low": 106700,
+    "prevClose": 106900,
+    "volume": 1012344,
+    "tradeValue": 111219793100,
     "week52": {
       "low": 42800,
       "high": 175000,
-      "position": 0.4848714069591528,
-      "days": 245,
-      "from": "20251127"
+      "position": 0.5196671709531013,
+      "days": 244,
+      "from": "20251130"
     },
     "recent5": [
-      {
-        "basDt": "20261123",
-        "fltRt": 2.41,
-        "open": 98000,
-        "high": 105200,
-        "low": 96900,
-        "close": 102100
-      },
       {
         "basDt": "20261124",
         "fltRt": 6.76,
@@ -64,72 +56,80 @@
         "high": 108000,
         "low": 97500,
         "close": 106900
+      },
+      {
+        "basDt": "20261130",
+        "fltRt": 4.3,
+        "open": 107700,
+        "high": 111500,
+        "low": 106700,
+        "close": 111500
       }
     ],
     "volumeVs20d": {
-      "avg20": 1108606,
-      "ratio": 1.2
+      "avg20": 1136304,
+      "ratio": 0.89
     },
     "source": {
       "api": "data.go.kr 금융위원회_주식시세정보",
-      "rows": 531,
-      "rows52w": 245
+      "rows": 532,
+      "rows52w": 244
     },
-    "generatedAt": "2026-11-30T10:46:55.726Z"
+    "generatedAt": "2026-12-01T18:17:29.138Z"
   },
   "facts": [
-    "코스닥보다 3.94%p 낮았어요.",
-    "거래량은 20일 평균의 1.2배예요.",
-    "시가보다 8,000원 높게 마감했어요."
+    "코스닥보다 0.41%p 높았어요.",
+    "거래량은 20일 평균의 0.9배예요.",
+    "시가보다 3,800원 높게 마감했어요."
   ],
   "news": [
     {
-      "title": "심텍, 3000억 CB·BW 발행…다올투자證 “알려진 조달, 주가 부담 ‘제한적’”",
-      "source": "Chosunbiz",
-      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOb0R4UGQ2VV9mb3RvaGt4RGR0bHBRNUN1WW9vT1ZyMmdIWjlfTjBSOTlvdU9Rb25LN05ES1FkVWFENHhkQ2tOY05EUXI3TlVoaW44RGVQc2MzRHhEUGJVa19QdTd1RXNFQy1PazV6UENraGI1X3dfdTBLNm9RSzM3cDA3WElUMWh40gGcAUFVX3lxTE13RG05SjF4ZGVXNVhkOEFkZDdveWZnUklaRVJ4emhLSXhCRnNfQ3VvRTlzODBwUG12U21iNTViYmFoemV3czBtV0RiWXZSaHFYSzlNLTQxMU4wZVMwZmZHOFNpTHVHMjR3ZVlYTG5ILXZ1ZlRpR3pOYU1UM1Rnd2tqNlRRcHRDc2cwVWgyMmJrdHo0cnM2bVlmOGxYSQ?oc=5",
-      "publishedAt": "2026-11-26T23:37:00.000Z"
+      "title": "韓 반도체 기판 3사, 올해만 1조원대 증설···AI 메모리 ‘훈풍’ 지속",
+      "source": "시사저널e",
+      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE0xeXlzdVdxVFY0dVFES1NfSEw1RGZYSTZhUFdMeFliaTBFUERPdjM4elZBOTdZR0ozdzZWTzV1SDZTUHhuTkdUb1l3RWRpRWNYWDRtZzFFTGE0cWt6UkFQQjVMemRXVHFVZXAyQTZVM2NLM1J3OXfSAXZBVV95cUxNMXl5c3VXcVRWNHVRREtTX0hMNURmWEk2YVBXTHhZYmkwRVBET3YzOHpWQTk3WUdKM3c2Vk81dUg2U1B4bk5HVG9Zd0VkaUVjWFg0bWcxRUxhNHFrelJBUEI1THpkV1RxVWVwMkE2VTNjSzNSdzl3?oc=5",
+      "publishedAt": "2026-11-30T07:47:39.000Z"
     },
     {
-      "title": "심텍, 3000억 CB·BW 발행…AI 기판 증설 속도",
-      "source": "딜사이트",
-      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBvYVFFdkUtd1lTTzJscENJMkxiVHdSRWJPWDJ6dFNzbmVQTXBTUDZJMnZ4RjhOY3lmOHRXTHpoU25ic3FXZFNNMVZCakRHRDg?oc=5",
-      "publishedAt": "2026-11-27T01:38:05.000Z"
+      "title": "반도체 기판 투자 다시 살아나나… 태성·심텍·티엘비도 러브콜 봇물",
+      "source": "핀포인트뉴스",
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE0xczBCQzRaclIzMW12d2JxWUFzZEphVVJVOXprMVlvSWlsc3gwT0pSUzIxbnl3a3d1QUJfRmNjRU9CT2VScE51SFI4TnlZb1o3NzVJdUtja3doQ2h2NVdjR2RHQ3JYS3VWNnBVQmh3YWFmZDTSAXdBVV95cUxPUmlINmN1UWFpazNLRms4TF9iTHRKc3M2cG55T2NSY25WSDhaVVNZeW9icVVQQUVObHpYUVBaTDBkcVk1S184aHVhbWJiS3NmZFdIak85RUpOQmhzX1RNVTRobVFsc21ZM1hYQXpjM004M0pMVUp1OA?oc=5",
+      "publishedAt": "2026-11-30T00:56:18.000Z"
     },
     {
-      "title": "[리포트 브리핑]심텍, '영구 CB·BW 3,000억원 발행 관련 Comment' 목표가 170,000원 - 다올투자증권",
-      "source": "뉴스핌",
-      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5oOVhFTzc4bnRoaXE1bDB6RGJrRzE2WTBYN2xZbVY0Qk52eEQtTndCZVhrdXdOd3JVTngtbXZwMkJQS0VWeV9EdDNtSFRIbmpxcjIxeEwtcVExLVYz?oc=5",
-      "publishedAt": "2026-11-27T04:40:00.000Z"
+      "title": "차세대 메모리 모듈 시장 열린다… ISC·심텍도 '기세등등'",
+      "source": "핀포인트뉴스",
+      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFB1aDhRaGRvUWs2a09ZbnJJUGhZMnRtZmdobW1mZHJqOEVYYUVlUjRRSFluZnUwNm1rZVAyclBQZkwxWHN3cURIYlhaVWR5cDY4ME81QUpBOUtHYzFtRU4yRXVqMHhCbEswRE5McDBzejlTLTBMU0Nr0gF3QVVfeXFMUHVoOFFoZG9RazZrT1lucklQaFkydG1mZ2htbWZkcmo4RVhhRWVSNFFIWW5mdTA2bWtlUDJyUFBmTDFYc3dxREhiWFpVZHlwNjgwTzVBSkE5S0djMW1FTjJFdWoweEJsSzBETkxwMHN6OVMtMExTQ2s?oc=5",
+      "publishedAt": "2026-11-30T01:10:44.000Z"
     },
     {
-      "title": "심텍, 1500억원 채무증권 발행 결정",
-      "source": "numbers.co.kr",
-      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1Ha1hZY05lb2wzOURsQUFSUVZ5akF6MkMwOGhXZnNGQWRrUnVGMGRhckRDMThaOEFjelljY0RRRnppRE9qRmhlUDJJRGJRRWlFRWR5R1p2cHZvX21sWVFWS2Z6eVRpSk1qVzZN?oc=5",
-      "publishedAt": "2026-11-27T01:46:30.000Z"
+      "title": "하정우 국가AI전략위 부위원장, ㈜심텍 청주공장·충북대 등 찾아",
+      "source": "충북메이커스",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBwTGh5eTF2endFZTJmMlM0b0U3Tlg4RlZJN2Q1c0doa19fM1NUWjBVUEtZWk5Wc0NvbVRLd2lzVTY1aERiR2g0WDg4LS1BeF9VcktJaV9UcWlVVDFTdlBGWmp3X3hDQ1Byby0w0gFvQVVfeXFMTVpFcURfdkxuSV80WnRRVlhhOWZYSmV1TjByUF92bGRrNWl0NjRyOEU3TS1yOHdrV09IMmlOTEVGS2FIRktEZE1MZU91Q1ZlZUNpeTlzbWQ3aVk1SFpDWHF2ZlB2U2paSXZ1bzI4bktJ?oc=5",
+      "publishedAt": "2026-11-30T09:45:40.000Z"
     },
     {
-      "title": "심텍 3000억원 영구채, 최대주주가 951억원어치 사들이면 지분은?",
-      "source": "비즈중앙",
-      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9qeHNDVVJqWVc3b2VGTGExTGM0Z3YwT3NtS3pqUm5FU3JWZnQ1U2hpQy1sTm9sNldFNExDUWRWc0tBMXlyN2pVemVjRVBVbGtfSkZ3XzhVOFMwaExzV1cwckZGRnlGMURvS281ZWFpd3I?oc=5",
-      "publishedAt": "2026-11-27T00:02:56.000Z"
+      "title": "하정우 부위원장, 충북 제조 AX 현장 점검…중소기업 확산 방안 논의",
+      "source": "지디넷코리아",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE8wMGFmbTlyaHoxUjJsNXBuWXpXVDVBa1lIbUtuTmlVZDU2UHpHbkxoSWtpLUlxVGFXNUtJUWRKN05acWJUVHNpa2J2RTFOWVpXLXhYS1ZB?oc=5",
+      "publishedAt": "2026-11-30T06:00:01.000Z"
     },
     {
-      "title": "심텍, 3000억 CB·BW 발행…AI 기판 증설 속도 : 네이버 블로그",
-      "source": "Naver Blog",
-      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOZVlTWm4zZEdaMVBlS2VCSEdnZ2JBSTE3aTh2b2kzMzFsWm5QMHVTQ2VRS3NESWxWYy0zM1djZjZ3VTlJWk1laUJJZUJsaTlWX1lnV3NkUFJvb01aUDFUMzBVdnF6YTVnSjJOZXRtYjNndEg1OGpseEhRTzZjX3pxUTdtYXZZWXo0T2RZU1BHZw?oc=5",
-      "publishedAt": "2026-11-27T04:15:00.000Z"
+      "title": "국가AI전략위, 충북 제조 AX 현장 점검…반도체·배터리 인프라 연계",
+      "source": "테크월드",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9IaDNzRzJ4Ny0xQXhsUWhJcWNvaTM0N3d5dGo0NjE5RUZTLURrVF9wc3A5blAzdDZvcW1pQ1VfTXJIOE9CQWxtczROWnF3TzJJOC1GbHRhU3NtMmpuakFvRVJGc2xzVU5K?oc=5",
+      "publishedAt": "2026-11-30T06:41:15.000Z"
     },
     {
-      "title": "다올투자증권 “심텍, 3000억 조달로 기판 증설…희석 부담 제한적”",
-      "source": "팝콘뉴스",
-      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5LeE9yS3Jqa0V5T25sSUpQcXdBTkh6NGtnTmJIMGJpZVUxandKa3FhSGg0Vm0zU1pPR08xOXhmdGRkN3pxeGR6QzIxS0Z0UGFtZGhaWndSdkdkRWMtdTEzbXVNM0RiTXEwMEVVTlln0gFyQVVfeXFMT1Rkc0dBeExpZmt5UzZQb3JpLWgtVC1BYWpBaFJqeUxLVDRQdlVqOXpTSmM5OUpLZTF1VkJ5dnpVYmtGUWVWN3pEQ3BHb0hSZnZVV0dJSWpwR0d1enVpWVlLZFlLZEdNXzlUS2lIYmdCN193?oc=5",
-      "publishedAt": "2026-11-26T23:37:15.000Z"
+      "title": "[심층분석] 마이크론 내달 17일 실적 발표와 내년 상반기 차세대 패키징 양산…기판주 심텍 수급 전환 ‘5대 체크리스트’",
+      "source": "더페어",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9QcWZDQTY0MV9VbzROdlNRRmI3cW1vMVNUc2hlaWxaMWRtMVdpVFJWendPa2J3TFgwa1lIaVZSNTRpeTJrUThJaG0wUGFQNkNCLVJJOVhaMmEzaUdTbmF6Y2dQUkhhR1otY0FzaFpkYm_SAXRBVV95cUxNZFNTcXlyZWZ4YXRRTmswbG16Mm1ILWd1OXplVFNWUUhTSzBxYjdZR01mVWtCck9Ic3ZESm4xRFp0NEFISDhGOWwyLThVX2JhN0RpSTF5SmdfeWUwZEZSdEU5aGtFSzRrSE1mTTR5TV9mZVhXdw?oc=5",
+      "publishedAt": "2026-11-29T15:00:00.000Z"
     },
     {
-      "title": "[표]11월 27일 52주 신고가 종목 및 최근 동향",
-      "source": "뉴스핌",
-      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5DN3JIZHdQMXI5enRoX0lIblNHb2lVSmEwUGM3QWp5MmdtTV9NMlFMR3BTcDBtM250eGoxeTItMlRBUXQ2TS1WUk5YdGdzQ0J5SnpFbVpDLVMzU0M4?oc=5",
-      "publishedAt": "2026-11-27T06:40:00.000Z"
+      "title": "국가AI전략위 하정우 부위원장, 충북 제조업 AX 현장 점검",
+      "source": "동양일보",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE4yTm4zOXI5Yjg3cGUwSEQycnExX1M2cGZwY1ROdldqTHRzSEw5amJlSzNQX2ZDcFBCUnEzbk5Zb3l0aFFmV1M3UXdsRTdTTmZ4Z0tfc192ZW8yYmtsMWJtUDdFVmZidXlfc0xN?oc=5",
+      "publishedAt": "2026-11-30T06:11:46.000Z"
     }
   ],
   "dart": [],
@@ -195,9 +195,9 @@
   "ownershipWindowDays": 90,
   "marketIndex": {
     "name": "코스닥",
-    "clpr": 708.99,
-    "vs": 53.28,
-    "fltRt": 8.13
+    "clpr": 736.55,
+    "vs": 27.56,
+    "fltRt": 3.89
   },
   "sources": {
     "price": "data.go.kr 금융위원회_주식시세정보",
@@ -206,7 +206,7 @@
     "ownership": "DART 지분공시 (대량보유·임원주요주주)",
     "marketIndex": "data.go.kr 금융위원회_지수시세정보"
   },
-  "builtAt": "2026-11-30T10:47:56.646Z",
+  "builtAt": "2026-12-01T18:18:33.507Z",
   "archiveDays": 120,
-  "archiveFrom": "20260605"
+  "archiveFrom": "20260608"
 }

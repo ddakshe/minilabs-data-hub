@@ -2,37 +2,29 @@
   "code": "058470",
   "name": "리노공업",
   "market": "KOSDAQ",
-  "basDt": "20261127",
+  "basDt": "20261130",
   "price": {
     "code": "058470",
     "name": "리노공업",
     "market": "KOSDAQ",
-    "basDt": "20261127",
-    "close": 52400,
-    "vs": 5650,
-    "fltRt": 12.09,
-    "open": 46800,
-    "high": 52600,
-    "low": 46700,
-    "prevClose": 46750,
-    "volume": 767847,
-    "tradeValue": 39068359550,
+    "basDt": "20261130",
+    "close": 53900,
+    "vs": 1500,
+    "fltRt": 2.86,
+    "open": 53100,
+    "high": 53900,
+    "low": 52100,
+    "prevClose": 52400,
+    "volume": 553328,
+    "tradeValue": 29398497200,
     "week52": {
       "low": 44700,
       "high": 127000,
-      "position": 0.09356014580801944,
-      "days": 245,
-      "from": "20251127"
+      "position": 0.1117861482381531,
+      "days": 244,
+      "from": "20251130"
     },
     "recent5": [
-      {
-        "basDt": "20261123",
-        "fltRt": -1.43,
-        "open": 44250,
-        "high": 46200,
-        "low": 43150,
-        "close": 44700
-      },
       {
         "basDt": "20261124",
         "fltRt": 8.5,
@@ -64,39 +56,49 @@
         "high": 52600,
         "low": 46700,
         "close": 52400
+      },
+      {
+        "basDt": "20261130",
+        "fltRt": 2.86,
+        "open": 53100,
+        "high": 53900,
+        "low": 52100,
+        "close": 53900
       }
     ],
     "volumeVs20d": {
-      "avg20": 622000,
-      "ratio": 1.23
+      "avg20": 619614,
+      "ratio": 0.89
     },
     "source": {
       "api": "data.go.kr 금융위원회_주식시세정보",
-      "rows": 531,
-      "rows52w": 245
+      "rows": 532,
+      "rows52w": 244
     },
-    "generatedAt": "2026-11-30T10:47:00.892Z"
+    "generatedAt": "2026-12-01T18:17:31.629Z"
   },
   "facts": [
-    "코스닥보다 3.96%p 높았어요.",
-    "거래량은 20일 평균의 1.2배예요.",
-    "시가보다 5,600원 높게 마감했어요."
+    "코스닥보다 1.03%p 낮았어요.",
+    "거래량은 20일 평균의 0.9배예요.",
+    "시가보다 800원 높게 마감했어요."
   ],
   "news": [
     {
-      "title": "[종목 포커스] 리노공업, 파업 여파 딛고 4분기 실적 반등 전망…주가 상승 반전?",
-      "source": "데일리인베스트",
-      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBJM0txNDd1aVpwN3pJdWR0VXNrLVktMkdNSGZLZENobnplX2psS3A2elFYRm9VTjh0Y3Q0SUxpTWxCdkFWc2dzRlBjLXZYVUFnSjFGVk9fdFdwbDUzSlE0dHZial9QeUJaSlFn0gFvQVVfeXFMTnZDUkNhN3FwbGtCVWdlRUcyOGFyenlfcEtHTVpzVWx6UjZCanVMTHgwYnQ3OXR0ZzdPa21pc1pSMmpZZWg2MWFpcFVmWE9JNzRqSUJINUFsR0dncUxXSFdlcUxpRFgzT3JDR2dSWUZR?oc=5",
-      "publishedAt": "2026-11-27T08:00:00.000Z"
-    },
-    {
-      "title": "리노공업 5만2200원…반도체 검사부품 업체 분기 영업익 394억원",
+      "title": "리노공업 5만3200원…3분기 별도 영업익 394억원",
       "source": "잡포스트",
-      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5BQ2t0VXFVeEVkZ292YjVqYWJPVktBc3VyUkFKelVNQnpReDBqbjB5eDdJcWRDNHhqeFZuc0pMbmpKUy1BR0paaFV0bV9Tc3dWZEF0bDRLM3AwdUNjaVJPeXpHM2g0SFVQRnBFQ2hn0gFyQVVfeXFMTW9rR2thdXpmaF92LXBGeFFsZ041ZFJRSHhxNHVFSVlrbVlzb0RadU93WmpHYzMzemJ2WVlJVm1uSmpvU0RvSDk0SkNGQ0c0SnhzZlQ5SnZpTm5TQlBFZTdReFZTMDV3cW9SRnJCcVo0ejRn?oc=5",
-      "publishedAt": "2026-11-27T05:51:33.000Z"
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFA1bnZ4bk95dFp5TUNPMnotZzVkM0w2NTJNQnJwRnJveXlIbXVfWGVYbzk1ZG9pZjZGR01Ec1YtWXU5TFM1cl9TMkVGd3Ywb0VwYnRETHNnajk3MXo1OWtGRXdxU1NfbWljajBVa1J30gFyQVVfeXFMTnh4LWd5dHNzSWNYdWpvRHV2VGZKUEdhaE5zMkpYZlptdy10WmJfUUtQS1I0MmRHWDBRbWkzNFJDcHQ5aENNXzhPdFBCeWxZUWloRVJEbG5Vd0k3RnUteHE1dmFRbnF5ZE5WSVJrZ01sX1R3?oc=5",
+      "publishedAt": "2026-11-30T05:45:36.000Z"
     }
   ],
-  "dart": [],
+  "dart": [
+    {
+      "title": "[기재정정]신규시설투자등              ",
+      "filer": "리노공업",
+      "receiptNo": "20261130901213",
+      "date": "20261130",
+      "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261130901213"
+    }
+  ],
   "ownership": [
     {
       "kind": "major",
@@ -120,9 +122,9 @@
   "ownershipWindowDays": 90,
   "marketIndex": {
     "name": "코스닥",
-    "clpr": 708.99,
-    "vs": 53.28,
-    "fltRt": 8.13
+    "clpr": 736.55,
+    "vs": 27.56,
+    "fltRt": 3.89
   },
   "sources": {
     "price": "data.go.kr 금융위원회_주식시세정보",
@@ -131,7 +133,7 @@
     "ownership": "DART 지분공시 (대량보유·임원주요주주)",
     "marketIndex": "data.go.kr 금융위원회_지수시세정보"
   },
-  "builtAt": "2026-11-30T10:47:56.655Z",
+  "builtAt": "2026-12-01T18:18:33.510Z",
   "archiveDays": 120,
-  "archiveFrom": "20260605"
+  "archiveFrom": "20260608"
 }

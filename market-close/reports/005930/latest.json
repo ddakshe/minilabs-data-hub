@@ -2,37 +2,29 @@
   "code": "005930",
   "name": "삼성전자",
   "market": "KOSPI",
-  "basDt": "20261127",
+  "basDt": "20261130",
   "price": {
     "code": "005930",
     "name": "삼성전자",
     "market": "KOSPI",
-    "basDt": "20261127",
-    "close": 179100,
-    "vs": 7800,
-    "fltRt": 4.55,
-    "open": 171200,
-    "high": 179900,
-    "low": 169000,
-    "prevClose": 171300,
-    "volume": 14441255,
-    "tradeValue": 2544182564875,
+    "basDt": "20261130",
+    "close": 191700,
+    "vs": 12600,
+    "fltRt": 7.04,
+    "open": 182500,
+    "high": 191700,
+    "low": 181200,
+    "prevClose": 179100,
+    "volume": 24506445,
+    "tradeValue": 4616531750710,
     "week52": {
-      "low": 100500,
+      "low": 100800,
       "high": 362500,
-      "position": 0.3,
-      "days": 245,
-      "from": "20251127"
+      "position": 0.3473442873519297,
+      "days": 244,
+      "from": "20251130"
     },
     "recent5": [
-      {
-        "basDt": "20261123",
-        "fltRt": -3.06,
-        "open": 177600,
-        "high": 179600,
-        "low": 171500,
-        "close": 177500
-      },
       {
         "basDt": "20261124",
         "fltRt": 6.7,
@@ -64,191 +56,271 @@
         "high": 179900,
         "low": 169000,
         "close": 179100
+      },
+      {
+        "basDt": "20261130",
+        "fltRt": 7.04,
+        "open": 182500,
+        "high": 191700,
+        "low": 181200,
+        "close": 191700
       }
     ],
     "volumeVs20d": {
-      "avg20": 18390736,
-      "ratio": 0.79
+      "avg20": 18129395,
+      "ratio": 1.35
     },
     "source": {
       "api": "data.go.kr 금융위원회_주식시세정보",
-      "rows": 531,
-      "rows52w": 245
+      "rows": 532,
+      "rows52w": 244
     },
-    "generatedAt": "2026-11-30T10:46:11.230Z"
+    "generatedAt": "2026-12-01T18:16:45.432Z"
   },
   "facts": [
-    "코스피보다 0.21%p 높았어요.",
-    "거래량은 20일 평균의 0.8배예요.",
-    "시가보다 7,900원 높게 마감했어요."
+    "코스피보다 0.83%p 높았어요.",
+    "거래량은 20일 평균의 1.4배예요.",
+    "시가보다 9,200원 높게 마감했어요."
   ],
   "news": [
     {
-      "title": "삼성전자 30조 원 '역대급 배당'‥초호황에도 마냥 못 웃는 한국",
-      "source": "MBC 뉴스",
-      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9nLWF4R1RncEwwLUNHQldqdWNhLThSNTBocktVZEJkaTlqQWYwWHZ6WUhSOHVib0Zsd3BtUHFkWEttUmJsSlcwZWU0RE1ScTJ1WHV1cGxRZ0U3NjlJRTVjVTEtYnFCeEdyRWdobkJnSXpZN3pnNzBPZNIBeEFVX3lxTE1ORVlSdTl1UU1JRXNDT1A3Y3lqclpmbjJpc25lc0dJLXNoNDV0MjNEdjRQUWxuLVRBV19EZVVaWEFUREpINWRTci1zSUxjc1JZSXJlam9ZLWlkZ29FcWlJN19JU0FQZExXU1pZa2t5TTBBUUFhNUlYdg?oc=5",
-      "publishedAt": "2026-11-27T10:54:29.000Z"
+      "title": "삼성전자, 내년 스마트폰 생산 목표 '2억5000만대' 설정",
+      "source": "전자신문",
+      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFA3RXlZSnpobzBMcGY1Qm83Z1lFMmxBX0VsR1RHQml2OXV6NGF3aEt1N01iWm1kX2xjNGtqTTdCVXBheWx2dm1fY1pfZVNCUQ?oc=5",
+      "publishedAt": "2026-11-30T07:30:00.000Z"
     },
     {
-      "title": "삼성전자, 오늘 30조 배당…이재용 회장 4488억",
-      "source": "한겨레",
-      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE42ZXJ1alF4TGNiUWlSTTZYbnVEaXVKZVFITTN0RXpCaUM0MFJfbkZ1OGRycm9sclRQVE9JbW1vMGUxRC11Ui1jRlkwVUtEMTRFel8tWUs5NlA4RTY5ZnF1aERIUlNxZnVZR0E?oc=5",
-      "publishedAt": "2026-11-27T04:50:00.000Z"
+      "title": "삼성전자, CES서 첫 휴머노이드 공개…로봇 손에 폴더블 기술",
+      "source": "AI타임스",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5jcnlTQkNJd0tseTN6eldObGlOWGZYcjJPYUgxX2lYSDloVjdVYUtZeGJtUFQtbTBsYVVCUlVuTVpYUHZubmVVRUwybGhtT1pjeG5WSWpPYjJUSnctTGxCeG13dW01c3lfZmc?oc=5",
+      "publishedAt": "2026-11-29T21:23:32.000Z"
     },
     {
-      "title": "삼성전자, ‘첨단 패키징’ 조직 되살려…반도체 승부처 후공정에 힘",
-      "source": "한겨레",
-      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9URTg0OV9ZMTlzeWhWT2ktbEk3ejJlLXhTUGU1cThWSzFNYVhpOXd0NmdwcFRIYU04ckRHakhYYkJGWW9xbUltMC12bnhaTXozRFdGM0loTVhHTEMwSGY4SDRNRVU2NFhrR2c?oc=5",
-      "publishedAt": "2026-11-27T02:40:00.000Z"
+      "title": "삼성전자 공개 예정 휴머노이드, '정밀한 손동작' 구현에 초점",
+      "source": "DongA Science",
+      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE01V284akdyMC1XS1ZNM0pacnA4ak9BQVlyYlRtalVmTXdjUGlxQ2ZIa0tXV05wUmR3dGV0VmRGbGxPSjdSUzEtM1U3T0xfZDlvV1M3QQ?oc=5",
+      "publishedAt": "2026-11-30T06:45:00.000Z"
+    },
+    {
+      "title": "[단독] 마감 10분 만에 501배 옵션 이상 급등…삼성전자 250만주 '사전매매' 의혹",
+      "source": "알파경제",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9qN0twa3QteS1FUW4tRjF5VEhDUU41X21rY054eXRNRmxEQkZ5aVVDN0NNRllLbkJCNUhUY0ZKWnlWR1djLWNNOWFnb1p2c0txSUdaSzVvQzRlZVpRMUZPVTdYSHkzU3B2X19SZWtR?oc=5",
+      "publishedAt": "2026-11-30T08:32:46.000Z"
+    },
+    {
+      "title": "삼성전자 주가, 오늘 급등한 이유는?",
+      "source": "Investing.com 한국어",
+      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFB6Mlp1ZW9PUGNndTRBaGJPUjluOFZmY1R2TVdncmY5YjRzY09mV1o2Y19HY2R2NnMtZGlzVEN2Y1FQMjUzZkp6Z2cycXp4Sy1qTUhKM2xRTGZicHBjYzJzSF8zTzJUSWFUZXdfTUNmVWljY19rSUF3?oc=5",
+      "publishedAt": "2026-11-30T05:29:00.000Z"
+    },
+    {
+      "title": "삼성전자 파운드리 내년 '광통신 반도체' 사업 본격화, 한진만 메모리·파운드리·패키징 턴키 전략으로 차별화",
+      "source": "비즈니스포스트",
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFAzZEQ5YkNjRnc2eVQzZFdqTmdpTE0yMnpmc3lnLUQ1WTlfTmlkOWJUVWt6NjA3a3BZTUtFN2lUVWkwUDR0eldLSW1fa21CMUppUFJlR1lMOGhBUnlWSXdweVpmQmctZ2otOG9FRC1LMzNLaUU?oc=5",
+      "publishedAt": "2026-11-30T07:24:43.000Z"
+    },
+    {
+      "title": "[현장에서] 삼성전자가 강남아파트를 대신하려면",
+      "source": "연합인포맥스",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE52VUpudDByTzRWZC1iVm9wZVA3RGpGVk1ZSlBoaFpvT3Q1d1FNWjAyOHM1OFZDeHg3dnJLMUh2cXo3Zl94ODJTNW1ya2tDa2ZFdlVNeVdKTWpuS3dzSkhZNHo4aWxfajVDYlRhVUV2MzA?oc=5",
+      "publishedAt": "2026-11-30T04:47:52.000Z"
+    },
+    {
+      "title": "삼성전자, 사진 촬영 후 각도 바꾸는 AI 기능 개발",
+      "source": "AI타임스",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1fUUpqMFZXSU84SkdTS0FCWmJEV2RzdUd4UFplMURaQnRRQ3FWYmg5cHpkLTlXSEQ3LWRwOUNrUU1ESzVnVTRHempwdW91UzRPZ0NsbUlNT0pOZDhkWUh2Z1g1NkFwV3V1cHc?oc=5",
+      "publishedAt": "2026-11-30T04:06:16.000Z"
     }
   ],
   "dart": [
     {
       "title": "임원ㆍ주요주주특정증권등소유상황보고서",
-      "filer": "조용선",
-      "receiptNo": "20261127002010",
-      "date": "20261127",
-      "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127002010"
+      "filer": "이현수",
+      "receiptNo": "20261130001730",
+      "date": "20261130",
+      "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261130001730"
     },
     {
       "title": "임원ㆍ주요주주특정증권등소유상황보고서",
-      "filer": "정창규",
-      "receiptNo": "20261127001958",
-      "date": "20261127",
-      "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127001958"
+      "filer": "김효중",
+      "receiptNo": "20261130001662",
+      "date": "20261130",
+      "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261130001662"
     },
     {
       "title": "임원ㆍ주요주주특정증권등소유상황보고서",
-      "filer": "양효순",
-      "receiptNo": "20261127001928",
-      "date": "20261127",
-      "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127001928"
+      "filer": "장채명",
+      "receiptNo": "20261130001648",
+      "date": "20261130",
+      "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261130001648"
     },
     {
-      "title": "기타경영사항(자율공시)              ",
+      "title": "임원ㆍ주요주주특정증권등소유상황보고서",
+      "filer": "한상호",
+      "receiptNo": "20261130001644",
+      "date": "20261130",
+      "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261130001644"
+    },
+    {
+      "title": "임원ㆍ주요주주특정증권등소유상황보고서",
+      "filer": "최제민",
+      "receiptNo": "20261130001637",
+      "date": "20261130",
+      "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261130001637"
+    },
+    {
+      "title": "임원ㆍ주요주주특정증권등소유상황보고서",
+      "filer": "임미정",
+      "receiptNo": "20261130001554",
+      "date": "20261130",
+      "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261130001554"
+    },
+    {
+      "title": "임원ㆍ주요주주특정증권등소유상황보고서",
+      "filer": "최준헌",
+      "receiptNo": "20261130001537",
+      "date": "20261130",
+      "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261130001537"
+    },
+    {
+      "title": "임원ㆍ주요주주특정증권등소유상황보고서",
+      "filer": "임호철",
+      "receiptNo": "20261130001458",
+      "date": "20261130",
+      "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261130001458"
+    },
+    {
+      "title": "임원ㆍ주요주주특정증권등소유상황보고서",
+      "filer": "배일택",
+      "receiptNo": "20261130001437",
+      "date": "20261130",
+      "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261130001437"
+    },
+    {
+      "title": "임원ㆍ주요주주특정증권등소유상황보고서",
+      "filer": "최준헌",
+      "receiptNo": "20261130001419",
+      "date": "20261130",
+      "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261130001419"
+    },
+    {
+      "title": "임원ㆍ주요주주특정증권등소유상황보고서",
+      "filer": "김홍규",
+      "receiptNo": "20261130001409",
+      "date": "20261130",
+      "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261130001409"
+    },
+    {
+      "title": "임원ㆍ주요주주특정증권등소유상황보고서",
+      "filer": "김성은",
+      "receiptNo": "20261130001400",
+      "date": "20261130",
+      "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261130001400"
+    },
+    {
+      "title": "임원ㆍ주요주주특정증권등소유상황보고서",
+      "filer": "방은숙",
+      "receiptNo": "20261130001390",
+      "date": "20261130",
+      "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261130001390"
+    },
+    {
+      "title": "임원ㆍ주요주주특정증권등소유상황보고서",
+      "filer": "이동복",
+      "receiptNo": "20261130000988",
+      "date": "20261130",
+      "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261130000988"
+    },
+    {
+      "title": "임원ㆍ주요주주특정증권등소유상황보고서",
+      "filer": "장종각",
+      "receiptNo": "20261130000893",
+      "date": "20261130",
+      "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261130000893"
+    },
+    {
+      "title": "임원ㆍ주요주주특정증권등소유상황보고서",
+      "filer": "문혜경",
+      "receiptNo": "20261130000783",
+      "date": "20261130",
+      "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261130000783"
+    },
+    {
+      "title": "임원ㆍ주요주주특정증권등소유상황보고서",
+      "filer": "심지혜",
+      "receiptNo": "20261130000607",
+      "date": "20261130",
+      "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261130000607"
+    },
+    {
+      "title": "임원ㆍ주요주주특정증권등소유상황보고서",
+      "filer": "최명환",
+      "receiptNo": "20261130000500",
+      "date": "20261130",
+      "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261130000500"
+    },
+    {
+      "title": "대규모기업집단현황공시[분기별공시(대표회사용)]",
       "filer": "삼성전자",
-      "receiptNo": "20261127800973",
-      "date": "20261127",
-      "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127800973"
-    },
-    {
-      "title": "기타경영사항(자율공시)              ",
-      "filer": "삼성전자",
-      "receiptNo": "20261127800969",
-      "date": "20261127",
-      "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127800969"
+      "receiptNo": "20261130000285",
+      "date": "20261130",
+      "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261130000285"
     },
     {
       "title": "임원ㆍ주요주주특정증권등소유상황보고서",
-      "filer": "조태훈",
-      "receiptNo": "20261127001860",
-      "date": "20261127",
-      "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127001860"
-    },
-    {
-      "title": "특수관계인과의보험거래",
-      "filer": "삼성전자",
-      "receiptNo": "20261127001858",
-      "date": "20261127",
-      "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127001858"
-    },
-    {
-      "title": "특수관계인과의보험거래",
-      "filer": "삼성전자",
-      "receiptNo": "20261127001851",
-      "date": "20261127",
-      "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127001851"
-    },
-    {
-      "title": "[기재정정]특수관계인과의보험거래",
-      "filer": "삼성전자",
-      "receiptNo": "20261127001842",
-      "date": "20261127",
-      "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127001842"
-    },
-    {
-      "title": "[기재정정]특수관계인과의보험거래",
-      "filer": "삼성전자",
-      "receiptNo": "20261127001820",
-      "date": "20261127",
-      "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127001820"
+      "filer": "박상수",
+      "receiptNo": "20261130000243",
+      "date": "20261130",
+      "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261130000243"
     },
     {
       "title": "임원ㆍ주요주주특정증권등소유상황보고서",
-      "filer": "박승현",
-      "receiptNo": "20261127001789",
-      "date": "20261127",
-      "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127001789"
-    },
-    {
-      "title": "동일인등출자계열회사와의상품ㆍ용역거래",
-      "filer": "삼성전자",
-      "receiptNo": "20261127001771",
-      "date": "20261127",
-      "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127001771"
+      "filer": "이재훈",
+      "receiptNo": "20261130000195",
+      "date": "20261130",
+      "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261130000195"
     },
     {
       "title": "임원ㆍ주요주주특정증권등소유상황보고서",
-      "filer": "하찬효",
-      "receiptNo": "20261127001284",
-      "date": "20261127",
-      "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127001284"
-    },
-    {
-      "title": "[기재정정]임원ㆍ주요주주특정증권등소유상황보고서",
-      "filer": "이응규",
-      "receiptNo": "20261127001233",
-      "date": "20261127",
-      "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127001233"
+      "filer": "우용하",
+      "receiptNo": "20261130000128",
+      "date": "20261130",
+      "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261130000128"
     },
     {
       "title": "임원ㆍ주요주주특정증권등소유상황보고서",
-      "filer": "김현진",
-      "receiptNo": "20261127000959",
-      "date": "20261127",
-      "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127000959"
+      "filer": "이철목",
+      "receiptNo": "20261130000101",
+      "date": "20261130",
+      "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261130000101"
     },
     {
       "title": "임원ㆍ주요주주특정증권등소유상황보고서",
-      "filer": "문창성",
-      "receiptNo": "20261127000388",
-      "date": "20261127",
-      "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127000388"
+      "filer": "최하영",
+      "receiptNo": "20261130000029",
+      "date": "20261130",
+      "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261130000029"
     },
     {
       "title": "임원ㆍ주요주주특정증권등소유상황보고서",
-      "filer": "이응규",
-      "receiptNo": "20261127000031",
-      "date": "20261127",
-      "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127000031"
+      "filer": "문종근",
+      "receiptNo": "20261130000003",
+      "date": "20261130",
+      "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261130000003"
     },
     {
       "title": "임원ㆍ주요주주특정증권등소유상황보고서",
-      "filer": "김봉수",
-      "receiptNo": "20261127000021",
-      "date": "20261127",
-      "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127000021"
+      "filer": "오승재",
+      "receiptNo": "20261130000001",
+      "date": "20261130",
+      "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261130000001"
     },
     {
       "title": "임원ㆍ주요주주특정증권등소유상황보고서",
-      "filer": "김지훈",
-      "receiptNo": "20261127000008",
-      "date": "20261127",
-      "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127000008"
-    },
-    {
-      "title": "임원ㆍ주요주주특정증권등소유상황보고서",
-      "filer": "이윤수",
-      "receiptNo": "20261127000007",
-      "date": "20261127",
-      "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127000007"
-    },
-    {
-      "title": "임원ㆍ주요주주특정증권등소유상황보고서",
-      "filer": "정민용",
-      "receiptNo": "20261127000004",
-      "date": "20261127",
-      "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127000004"
+      "filer": "최진걸",
+      "receiptNo": "20261127002033",
+      "date": "20261130",
+      "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127002033"
     }
   ],
   "ownership": [
@@ -312,9 +384,9 @@
   "ownershipWindowDays": 90,
   "marketIndex": {
     "name": "코스피",
-    "clpr": 4915.68,
-    "vs": 204.47,
-    "fltRt": 4.34
+    "clpr": 5221.17,
+    "vs": 305.49,
+    "fltRt": 6.21
   },
   "sources": {
     "price": "data.go.kr 금융위원회_주식시세정보",
@@ -323,7 +395,7 @@
     "ownership": "DART 지분공시 (대량보유·임원주요주주)",
     "marketIndex": "data.go.kr 금융위원회_지수시세정보"
   },
-  "builtAt": "2026-11-30T10:47:56.563Z",
+  "builtAt": "2026-12-01T18:18:33.426Z",
   "archiveDays": 120,
-  "archiveFrom": "20260605"
+  "archiveFrom": "20260608"
 }
