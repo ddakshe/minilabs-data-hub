@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-01T00:00:00Z",
+  "generatedAt": "2026-12-02T00:00:00Z",
   "source": "SEC EDGAR",
   "sourceUrl": "https://www.sec.gov/edgar",
-  "usdKrw": 1330.89,
+  "usdKrw": 1327.39,
   "listed": [
     {
       "cik": "0002130357",
@@ -127,6 +127,44 @@
   ],
   "upcoming": [
     {
+      "cik": "0002142104",
+      "name": "KAT Construction Services, Inc.",
+      "ticker": null,
+      "filedAt": "2026-12-02",
+      "isSpac": false,
+      "sic": "3281",
+      "industry": "제조",
+      "financials": null,
+      "secUrl": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0002142104&type=S-1"
+    },
+    {
+      "cik": "0002033264",
+      "name": "Vertical Data Inc.",
+      "ticker": "VDTA",
+      "filedAt": "2026-12-02",
+      "isSpac": false,
+      "sic": "8742",
+      "industry": "기타",
+      "financials": {
+        "fiscalEnd": "2025-09-30",
+        "revenue": 3666000,
+        "netIncome": -3820078,
+        "assets": 519169
+      },
+      "secUrl": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0002033264&type=S-1"
+    },
+    {
+      "cik": "0002045931",
+      "name": "Aimei Health Technology II Co., Ltd.",
+      "ticker": "AHJK",
+      "filedAt": "2026-12-01",
+      "isSpac": true,
+      "sic": "6770",
+      "industry": "SPAC",
+      "financials": null,
+      "secUrl": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0002045931&type=S-1"
+    },
+    {
       "cik": "0000720762",
       "name": "NON INVASIVE MONITORING SYSTEMS INC  FL",
       "ticker": "NIMU",
@@ -141,6 +179,38 @@
         "assets": 21000
       },
       "secUrl": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000720762&type=S-1"
+    },
+    {
+      "cik": "0001756064",
+      "name": "Our Bond, Inc.",
+      "ticker": "OBAI",
+      "filedAt": "2026-12-01",
+      "isSpac": false,
+      "sic": "4899",
+      "industry": "운수·통신",
+      "financials": {
+        "fiscalEnd": "2025-12-31",
+        "revenue": 9972000,
+        "netIncome": -10549000,
+        "assets": 2501000
+      },
+      "secUrl": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001756064&type=S-1"
+    },
+    {
+      "cik": "0002066836",
+      "name": "Conexeu Sciences Inc.",
+      "ticker": "CNXU",
+      "filedAt": "2026-12-01",
+      "isSpac": false,
+      "sic": "3842",
+      "industry": "제조",
+      "financials": {
+        "fiscalEnd": "2025-10-31",
+        "revenue": null,
+        "netIncome": -3923557,
+        "assets": 7688711
+      },
+      "secUrl": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0002066836&type=S-1"
     },
     {
       "cik": "0002133939",
@@ -244,22 +314,6 @@
         "assets": 8353000
       },
       "secUrl": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0002093101&type=S-1"
-    },
-    {
-      "cik": "0001756064",
-      "name": "Our Bond, Inc.",
-      "ticker": "OBAI",
-      "filedAt": "2026-11-27",
-      "isSpac": false,
-      "sic": "4899",
-      "industry": "운수·통신",
-      "financials": {
-        "fiscalEnd": "2025-12-31",
-        "revenue": 9972000,
-        "netIncome": -10549000,
-        "assets": 2501000
-      },
-      "secUrl": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001756064&type=S-1"
     },
     {
       "cik": "0001795851",
@@ -561,17 +615,6 @@
       "secUrl": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0002136881&type=S-1"
     },
     {
-      "cik": "0002066836",
-      "name": "Conexeu Sciences Inc.",
-      "ticker": "CNXU",
-      "filedAt": "2026-11-19",
-      "isSpac": false,
-      "sic": "3842",
-      "industry": "제조",
-      "financials": null,
-      "secUrl": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0002066836&type=S-1"
-    },
-    {
       "cik": "0001973276",
       "name": "LIS Technologies Inc",
       "ticker": "LIS",
@@ -853,9 +896,9 @@
       "name": "Research Alliance Corp V",
       "ticker": null,
       "filedAt": "2026-11-09",
-      "isSpac": false,
-      "sic": null,
-      "industry": "기타",
+      "isSpac": true,
+      "sic": "6770",
+      "industry": "SPAC",
       "financials": null,
       "secUrl": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0002137779&type=S-1"
     },
@@ -1157,17 +1200,6 @@
       "secUrl": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001966126&type=S-1"
     },
     {
-      "cik": "0002142104",
-      "name": "KAT Construction Services, Inc.",
-      "ticker": null,
-      "filedAt": "2026-10-29",
-      "isSpac": false,
-      "sic": "3281",
-      "industry": "제조",
-      "financials": null,
-      "secUrl": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0002142104&type=S-1"
-    },
-    {
       "cik": "0002152549",
       "name": "Redwoods Acquisition Corp II",
       "ticker": null,
@@ -1253,17 +1285,6 @@
       "industry": "제약·바이오",
       "financials": null,
       "secUrl": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0002124080&type=S-1"
-    },
-    {
-      "cik": "0002045931",
-      "name": "Aimei Health Technology II Co., Ltd.",
-      "ticker": null,
-      "filedAt": "2026-10-26",
-      "isSpac": true,
-      "sic": "6770",
-      "industry": "SPAC",
-      "financials": null,
-      "secUrl": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0002045931&type=S-1"
     },
     {
       "cik": "0002091680",
@@ -1939,22 +1960,6 @@
       "secUrl": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001787518&type=S-1"
     },
     {
-      "cik": "0002033264",
-      "name": "Vertical Data Inc.",
-      "ticker": "VDTA",
-      "filedAt": "2026-10-02",
-      "isSpac": false,
-      "sic": "8742",
-      "industry": "기타",
-      "financials": {
-        "fiscalEnd": "2025-09-30",
-        "revenue": 3666000,
-        "netIncome": -3820078,
-        "assets": 519169
-      },
-      "secUrl": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0002033264&type=S-1"
-    },
-    {
       "cik": "0002109686",
       "name": "Canary PEPE ETF",
       "ticker": null,
@@ -2605,33 +2610,6 @@
         "assets": 1266182
       },
       "secUrl": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0002111846&type=S-1"
-    },
-    {
-      "cik": "0002055301",
-      "name": "Aura Consolidated Group, Inc.",
-      "ticker": null,
-      "filedAt": "2026-09-02",
-      "isSpac": false,
-      "sic": "7372",
-      "industry": "소프트웨어·IT",
-      "financials": null,
-      "secUrl": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0002055301&type=S-1"
-    },
-    {
-      "cik": "0001892704",
-      "name": "First Breach, Inc.",
-      "ticker": "FBDT",
-      "filedAt": "2026-09-02",
-      "isSpac": false,
-      "sic": "3480",
-      "industry": "제조",
-      "financials": {
-        "fiscalEnd": "2025-12-31",
-        "revenue": 384129,
-        "netIncome": -13822121,
-        "assets": 13020782
-      },
-      "secUrl": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001892704&type=S-1"
     }
   ]
 }
