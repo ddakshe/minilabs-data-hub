@@ -1,9 +1,36 @@
 {
-  "generatedAt": "2026-12-02T00:00:00Z",
+  "generatedAt": "2026-12-03T00:00:00Z",
   "source": "SEC EDGAR",
   "sourceUrl": "https://www.sec.gov/edgar",
-  "usdKrw": 1327.39,
+  "usdKrw": 1321.5,
   "listed": [
+    {
+      "cik": "0002137779",
+      "name": "Research Alliance Corp V",
+      "ticker": null,
+      "exchange": "나스닥",
+      "offerPrice": 10.0,
+      "priceBandLow": null,
+      "priceBandHigh": null,
+      "bandPosition": null,
+      "sharesOffered": null,
+      "sharesAfterListing": null,
+      "grossProceeds": null,
+      "marketCap": null,
+      "filedAt": "2026-12-02",
+      "isSpac": true,
+      "sic": "6770",
+      "industry": "SPAC",
+      "underwriters": [],
+      "businessSummary": "We are a blank check company with no operating history and no revenues, and you have no basis on which to evaluate our ability to achieve our business objective.",
+      "useOfProceeds": null,
+      "netResult": null,
+      "netResultYear": null,
+      "lockupDays": null,
+      "location": "NEW YORK, NY",
+      "financials": null,
+      "secUrl": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0002137779&type=424B4"
+    },
     {
       "cik": "0002130357",
       "name": "Anthropic, PBC",
@@ -127,6 +154,33 @@
   ],
   "upcoming": [
     {
+      "cik": "0001893899",
+      "name": "Alaska Silver Corp.",
+      "ticker": "WAMFF",
+      "filedAt": "2026-12-03",
+      "isSpac": false,
+      "sic": "1040",
+      "industry": "광업·자원",
+      "financials": {
+        "fiscalEnd": "2025-12-31",
+        "revenue": null,
+        "netIncome": -8861799,
+        "assets": 16724626
+      },
+      "secUrl": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001893899&type=S-1"
+    },
+    {
+      "cik": "0002160342",
+      "name": "Fairmount Biotech Opportunities Corp.",
+      "ticker": null,
+      "filedAt": "2026-12-02",
+      "isSpac": true,
+      "sic": "6770",
+      "industry": "SPAC",
+      "financials": null,
+      "secUrl": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0002160342&type=S-1"
+    },
+    {
       "cik": "0002142104",
       "name": "KAT Construction Services, Inc.",
       "ticker": null,
@@ -136,6 +190,49 @@
       "industry": "제조",
       "financials": null,
       "secUrl": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0002142104&type=S-1"
+    },
+    {
+      "cik": "0002146369",
+      "name": "Londonla Inc.",
+      "ticker": null,
+      "filedAt": "2026-12-02",
+      "isSpac": false,
+      "sic": "8200",
+      "industry": "기타",
+      "financials": null,
+      "secUrl": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0002146369&type=S-1"
+    },
+    {
+      "cik": "0002032545",
+      "name": "CALLAN JMB INC.",
+      "ticker": "CJMB",
+      "filedAt": "2026-12-02",
+      "isSpac": false,
+      "sic": "7389",
+      "industry": "기타",
+      "financials": {
+        "fiscalEnd": "2025-12-31",
+        "revenue": 5723178,
+        "netIncome": -7966366,
+        "assets": 5775701
+      },
+      "secUrl": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0002032545&type=S-1"
+    },
+    {
+      "cik": "0002066836",
+      "name": "Conexeu Sciences Inc.",
+      "ticker": "CNXU",
+      "filedAt": "2026-12-02",
+      "isSpac": false,
+      "sic": "3842",
+      "industry": "제조",
+      "financials": {
+        "fiscalEnd": "2025-10-31",
+        "revenue": null,
+        "netIncome": -3923557,
+        "assets": 7688711
+      },
+      "secUrl": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0002066836&type=S-1"
     },
     {
       "cik": "0002033264",
@@ -152,6 +249,22 @@
         "assets": 519169
       },
       "secUrl": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0002033264&type=S-1"
+    },
+    {
+      "cik": "0001793497",
+      "name": "VS Trust",
+      "ticker": "UVIX",
+      "filedAt": "2026-12-02",
+      "isSpac": false,
+      "sic": "6221",
+      "industry": "금융·부동산",
+      "financials": {
+        "fiscalEnd": "2025-12-31",
+        "revenue": null,
+        "netIncome": -623535934,
+        "assets": 551040983
+      },
+      "secUrl": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001793497&type=S-1"
     },
     {
       "cik": "0002045931",
@@ -195,22 +308,6 @@
         "assets": 2501000
       },
       "secUrl": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001756064&type=S-1"
-    },
-    {
-      "cik": "0002066836",
-      "name": "Conexeu Sciences Inc.",
-      "ticker": "CNXU",
-      "filedAt": "2026-12-01",
-      "isSpac": false,
-      "sic": "3842",
-      "industry": "제조",
-      "financials": {
-        "fiscalEnd": "2025-10-31",
-        "revenue": null,
-        "netIncome": -3923557,
-        "assets": 7688711
-      },
-      "secUrl": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0002066836&type=S-1"
     },
     {
       "cik": "0002133939",
@@ -729,6 +826,17 @@
       "secUrl": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0002046386&type=S-1"
     },
     {
+      "cik": "0002149773",
+      "name": "Xiasan Dynasty Co",
+      "ticker": null,
+      "filedAt": "2026-11-13",
+      "isSpac": false,
+      "sic": null,
+      "industry": "기타",
+      "financials": null,
+      "secUrl": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0002149773&type=S-1"
+    },
+    {
       "cik": "0002125056",
       "name": "Wella Co",
       "ticker": "WELA",
@@ -890,17 +998,6 @@
       "industry": "SPAC",
       "financials": null,
       "secUrl": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0002127714&type=S-1"
-    },
-    {
-      "cik": "0002137779",
-      "name": "Research Alliance Corp V",
-      "ticker": null,
-      "filedAt": "2026-11-09",
-      "isSpac": true,
-      "sic": "6770",
-      "industry": "SPAC",
-      "financials": null,
-      "secUrl": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0002137779&type=S-1"
     },
     {
       "cik": "0002141583",
@@ -1173,22 +1270,6 @@
       "secUrl": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001826011&type=S-1"
     },
     {
-      "cik": "0001793497",
-      "name": "VS Trust",
-      "ticker": "UVIX",
-      "filedAt": "2026-10-30",
-      "isSpac": false,
-      "sic": "6221",
-      "industry": "금융·부동산",
-      "financials": {
-        "fiscalEnd": "2025-12-31",
-        "revenue": null,
-        "netIncome": -623535934,
-        "assets": 551040983
-      },
-      "secUrl": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001793497&type=S-1"
-    },
-    {
       "cik": "0001966126",
       "name": "NuvOx Therapeutics, Inc.",
       "ticker": "NUOX",
@@ -1318,17 +1399,6 @@
       "industry": "금융·부동산",
       "financials": null,
       "secUrl": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001070965&type=S-1"
-    },
-    {
-      "cik": "0002146369",
-      "name": "Londonla Inc.",
-      "ticker": null,
-      "filedAt": "2026-10-26",
-      "isSpac": false,
-      "sic": "8200",
-      "industry": "기타",
-      "financials": null,
-      "secUrl": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0002146369&type=S-1"
     },
     {
       "cik": "0002142627",
