@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-03T00:00:00Z",
+  "generatedAt": "2026-12-04T00:00:00Z",
   "source": "SEC EDGAR",
   "sourceUrl": "https://www.sec.gov/edgar",
   "usdKrw": 1321.5,
@@ -153,6 +153,17 @@
     }
   ],
   "upcoming": [
+    {
+      "cik": "0001838003",
+      "name": "Encore Medical, Inc.",
+      "ticker": "EMI",
+      "filedAt": "2026-12-03",
+      "isSpac": false,
+      "sic": "3841",
+      "industry": "제조",
+      "financials": null,
+      "secUrl": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001838003&type=S-1"
+    },
     {
       "cik": "0001893899",
       "name": "Alaska Silver Corp.",
@@ -786,17 +797,6 @@
       "industry": "제조",
       "financials": null,
       "secUrl": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0002074973&type=S-1"
-    },
-    {
-      "cik": "0001838003",
-      "name": "Encore Medical, Inc.",
-      "ticker": "EMI",
-      "filedAt": "2026-11-16",
-      "isSpac": false,
-      "sic": "3841",
-      "industry": "제조",
-      "financials": null,
-      "secUrl": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001838003&type=S-1"
     },
     {
       "cik": "0001834261",
@@ -1799,7 +1799,7 @@
     {
       "cik": "0002142855",
       "name": "PBT Land & Minerals, Inc.",
-      "ticker": null,
+      "ticker": "PBT",
       "filedAt": "2026-10-09",
       "isSpac": false,
       "sic": "6792",
@@ -2637,49 +2637,6 @@
         "assets": 5650000
       },
       "secUrl": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001896212&type=S-1"
-    },
-    {
-      "cik": "0002151558",
-      "name": "Legion Capital Acquisition Corp.",
-      "ticker": null,
-      "filedAt": "2026-09-04",
-      "isSpac": true,
-      "sic": null,
-      "industry": "기타",
-      "financials": null,
-      "secUrl": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0002151558&type=S-1"
-    },
-    {
-      "cik": "0001807887",
-      "name": "Laser Photonics Corp",
-      "ticker": "LASE",
-      "filedAt": "2026-09-04",
-      "isSpac": false,
-      "sic": "3690",
-      "industry": "제조",
-      "financials": {
-        "fiscalEnd": "2024-12-31",
-        "revenue": 721185,
-        "netIncome": -2518827,
-        "assets": 17152147
-      },
-      "secUrl": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001807887&type=S-1"
-    },
-    {
-      "cik": "0002111846",
-      "name": "Game Your Game Inc.",
-      "ticker": "GYGY",
-      "filedAt": "2026-09-04",
-      "isSpac": false,
-      "sic": "7372",
-      "industry": "소프트웨어·IT",
-      "financials": {
-        "fiscalEnd": "2025-12-31",
-        "revenue": 58505,
-        "netIncome": -783789,
-        "assets": 1266182
-      },
-      "secUrl": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0002111846&type=S-1"
     }
   ]
 }
