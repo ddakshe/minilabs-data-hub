@@ -1,0 +1,144 @@
+{
+  "code": "108490",
+  "name": "로보티즈",
+  "market": "KOSDAQ",
+  "basDt": "20261203",
+  "price": {
+    "code": "108490",
+    "name": "로보티즈",
+    "market": "KOSDAQ",
+    "basDt": "20261203",
+    "close": 301500,
+    "vs": 6000,
+    "fltRt": 2.03,
+    "open": 293500,
+    "high": 302500,
+    "low": 291500,
+    "prevClose": 295500,
+    "volume": 262400,
+    "tradeValue": 78050057000,
+    "week52": {
+      "low": 158400,
+      "high": 405000,
+      "position": 0.5802919708029197,
+      "days": 245,
+      "from": "20251203"
+    },
+    "recent5": [
+      {
+        "basDt": "20261127",
+        "fltRt": 7.84,
+        "open": 294500,
+        "high": 306000,
+        "low": 292500,
+        "close": 302500
+      },
+      {
+        "basDt": "20261130",
+        "fltRt": 0.66,
+        "open": 316000,
+        "high": 316000,
+        "low": 299000,
+        "close": 304500
+      },
+      {
+        "basDt": "20261201",
+        "fltRt": -1.64,
+        "open": 296000,
+        "high": 310000,
+        "low": 293000,
+        "close": 299500
+      },
+      {
+        "basDt": "20261202",
+        "fltRt": -1.34,
+        "open": 304500,
+        "high": 313000,
+        "low": 293500,
+        "close": 295500
+      },
+      {
+        "basDt": "20261203",
+        "fltRt": 2.03,
+        "open": 293500,
+        "high": 302500,
+        "low": 291500,
+        "close": 301500
+      }
+    ],
+    "volumeVs20d": {
+      "avg20": 335669,
+      "ratio": 0.78
+    },
+    "source": {
+      "api": "data.go.kr 금융위원회_주식시세정보",
+      "rows": 533,
+      "rows52w": 245
+    },
+    "generatedAt": "2026-12-04T02:40:35.305Z"
+  },
+  "facts": [
+    "코스닥보다 1.24%p 낮았어요.",
+    "거래량은 20일 평균의 0.8배예요.",
+    "시가보다 8,000원 높게 마감했어요."
+  ],
+  "news": [
+    {
+      "title": "로보티즈, 인건비 찾아 우즈벡 갔는데…모터 조달난에 자동화로 원가 60% 깎은 中 가격경쟁까지",
+      "source": "뉴스퀘스트",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1Tdm85eTF1QnYxc2hSWlkwU21UMVdlT19qUmd5UEE0WFUtVXNvZVdFSG81WU1RbWEwRjF3WGdxVVZmY0JEeFk5aGNjdm14UWdrRnUwNHBHSUxxaVZkQmxHNVgwUTZ2eGJyUmhxeDNmVQ?oc=5",
+      "publishedAt": "2026-12-03T07:03:12.000Z"
+    },
+    {
+      "title": "[클릭 e종목]로보티즈, 액추에이터 초과수요…목표가↑",
+      "source": "아시아경제",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE95R3N6cnFHWVdPejYxN0x0N2Yyc0U2emtkNkVybWt0SVZDZmNwMEViZUZST0Y0TGlsbnhPWHFIZWF1ckVSTlVBT0UydXYwT3NGbVV0WE9WZUkzWXQwRVBObw?oc=5",
+      "publishedAt": "2026-12-02T22:10:00.000Z"
+    },
+    {
+      "title": "유진투자증권 \"삼성·현대차·LG 로봇 경쟁 본격화…로보티즈·씨메스로보틱스 기회\"",
+      "source": "핀포인트뉴스",
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9QZVNiUUNsV2d4REgtVW15QjZHS2JDRHd6UEpPb2wzLWtZYTMzR0FCWC1XZktQdUlSa0ptcFlkbDlxaU1HYjBpWnB4ME1FbkFBUHFfeFktbTBVNDFCUF9nYy1rbktYT0xzNmRaLVBSNnlOWHc?oc=5",
+      "publishedAt": "2026-12-03T03:11:49.000Z"
+    }
+  ],
+  "dart": [],
+  "ownership": [
+    {
+      "kind": "major",
+      "date": "20260908",
+      "holder": "김병수",
+      "ratio": 21.32,
+      "ratioChange": -2.89,
+      "reason": "매매에 따른 변동",
+      "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260908000406"
+    },
+    {
+      "kind": "insider",
+      "date": "20260908",
+      "holder": "김병수",
+      "position": "대표이사",
+      "role": "10%이상주주",
+      "sharesAfter": 3108095,
+      "sharesChange": -366525,
+      "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260908000413"
+    }
+  ],
+  "ownershipWindowDays": 90,
+  "marketIndex": {
+    "name": "코스닥",
+    "clpr": 756.13,
+    "vs": 23.93,
+    "fltRt": 3.27
+  },
+  "sources": {
+    "price": "data.go.kr 금융위원회_주식시세정보",
+    "news": "구글 뉴스 RSS",
+    "dart": "DART OpenAPI",
+    "ownership": "DART 지분공시 (대량보유·임원주요주주)",
+    "marketIndex": "data.go.kr 금융위원회_지수시세정보"
+  },
+  "builtAt": "2026-12-04T02:41:34.814Z",
+  "archiveDays": 120,
+  "archiveFrom": "20260611"
+}

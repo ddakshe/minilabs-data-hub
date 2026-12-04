@@ -3,10 +3,36 @@
   "name": "에코프로",
   "market": "KOSDAQ",
   "retainDays": 120,
-  "firstBasDt": "20260608",
-  "lastBasDt": "20261130",
+  "firstBasDt": "20260611",
+  "lastBasDt": "20261203",
   "count": 120,
   "days": [
+    {
+      "basDt": "20261203",
+      "close": 75000,
+      "fltRt": 3.45,
+      "headline": "코스닥보다 0.18%p 높았어요.",
+      "newsCount": 0,
+      "dartCount": 0
+    },
+    {
+      "basDt": "20261202",
+      "close": 72500,
+      "fltRt": -1.89,
+      "headline": "코스닥보다 1.96%p 낮았어요.",
+      "newsCount": 0,
+      "dartCount": 0,
+      "priceOnly": true
+    },
+    {
+      "basDt": "20261201",
+      "close": 73900,
+      "fltRt": -1.86,
+      "headline": "코스닥보다 1.2%p 낮았어요.",
+      "newsCount": 0,
+      "dartCount": 0,
+      "priceOnly": true
+    },
     {
       "basDt": "20261130",
       "close": 75300,
@@ -1002,34 +1028,7 @@
       "newsCount": 0,
       "dartCount": 0,
       "priceOnly": true
-    },
-    {
-      "basDt": "20260610",
-      "close": 105900,
-      "fltRt": -1.4,
-      "headline": "시가 106,300원보다 400원 낮게 마감했어요.",
-      "newsCount": 0,
-      "dartCount": 0,
-      "priceOnly": true
-    },
-    {
-      "basDt": "20260609",
-      "close": 107400,
-      "fltRt": 2.09,
-      "headline": "시가 105,200원보다 2,200원 높게 마감했어요.",
-      "newsCount": 0,
-      "dartCount": 0,
-      "priceOnly": true
-    },
-    {
-      "basDt": "20260608",
-      "close": 105200,
-      "fltRt": -11.22,
-      "headline": "시가 108,400원보다 3,200원 낮게 마감했어요.",
-      "newsCount": 0,
-      "dartCount": 0,
-      "priceOnly": true
     }
   ],
-  "updatedAt": "2026-12-01T18:18:33.491Z"
+  "updatedAt": "2026-12-04T02:41:34.790Z"
 }

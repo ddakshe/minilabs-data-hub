@@ -1,0 +1,105 @@
+{
+  "code": "277810",
+  "name": "레인보우로보틱스",
+  "market": "KOSDAQ",
+  "basDt": "20261203",
+  "price": {
+    "code": "277810",
+    "name": "레인보우로보틱스",
+    "market": "KOSDAQ",
+    "basDt": "20261203",
+    "close": 596000,
+    "vs": 29000,
+    "fltRt": 5.11,
+    "open": 570000,
+    "high": 599000,
+    "low": 563000,
+    "prevClose": 567000,
+    "volume": 208965,
+    "tradeValue": 121737647500,
+    "week52": {
+      "low": 302500,
+      "high": 880000,
+      "position": 0.5082251082251082,
+      "days": 245,
+      "from": "20251203"
+    },
+    "recent5": [
+      {
+        "basDt": "20261127",
+        "fltRt": 13.7,
+        "open": 487000,
+        "high": 534000,
+        "low": 486500,
+        "close": 531000
+      },
+      {
+        "basDt": "20261130",
+        "fltRt": 7.91,
+        "open": 565000,
+        "high": 593000,
+        "low": 549000,
+        "close": 573000
+      },
+      {
+        "basDt": "20261201",
+        "fltRt": 1.92,
+        "open": 561000,
+        "high": 600000,
+        "low": 558000,
+        "close": 584000
+      },
+      {
+        "basDt": "20261202",
+        "fltRt": -2.91,
+        "open": 587000,
+        "high": 600000,
+        "low": 561000,
+        "close": 567000
+      },
+      {
+        "basDt": "20261203",
+        "fltRt": 5.11,
+        "open": 570000,
+        "high": 599000,
+        "low": 563000,
+        "close": 596000
+      }
+    ],
+    "volumeVs20d": {
+      "avg20": 185191,
+      "ratio": 1.13
+    },
+    "source": {
+      "api": "data.go.kr 금융위원회_주식시세정보",
+      "rows": 533,
+      "rows52w": 245
+    },
+    "generatedAt": "2026-12-04T02:40:18.856Z"
+  },
+  "facts": [
+    "코스닥보다 1.84%p 높았어요.",
+    "거래량은 20일 평균의 1.1배예요.",
+    "시가보다 26,000원 높게 마감했어요."
+  ],
+  "news": [],
+  "dart": [],
+  "ownership": [],
+  "ownershipWindowDays": 90,
+  "marketIndex": {
+    "name": "코스닥",
+    "clpr": 756.13,
+    "vs": 23.93,
+    "fltRt": 3.27
+  },
+  "sources": {
+    "price": "data.go.kr 금융위원회_주식시세정보",
+    "news": null,
+    "dart": "DART OpenAPI",
+    "ownership": "DART 지분공시 (대량보유·임원주요주주)",
+    "marketIndex": "data.go.kr 금융위원회_지수시세정보"
+  },
+  "builtAt": "2026-12-04T02:41:34.776Z",
+  "archiveDays": 120,
+  "archiveFrom": "20260611"
+}

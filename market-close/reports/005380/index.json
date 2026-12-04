@@ -3,10 +3,36 @@
   "name": "현대차",
   "market": "KOSPI",
   "retainDays": 120,
-  "firstBasDt": "20260608",
-  "lastBasDt": "20261130",
+  "firstBasDt": "20260611",
+  "lastBasDt": "20261203",
   "count": 120,
   "days": [
+    {
+      "basDt": "20261203",
+      "close": 280000,
+      "fltRt": 2.38,
+      "headline": "코스피보다 0.79%p 낮았어요.",
+      "newsCount": 8,
+      "dartCount": 0
+    },
+    {
+      "basDt": "20261202",
+      "close": 273500,
+      "fltRt": -2.32,
+      "headline": "코스피보다 3.54%p 낮았어요.",
+      "newsCount": 0,
+      "dartCount": 0,
+      "priceOnly": true
+    },
+    {
+      "basDt": "20261201",
+      "close": 280000,
+      "fltRt": -0.71,
+      "headline": "코스피보다 1.92%p 낮았어요.",
+      "newsCount": 0,
+      "dartCount": 0,
+      "priceOnly": true
+    },
     {
       "basDt": "20261130",
       "close": 282000,
@@ -1002,34 +1028,7 @@
       "newsCount": 0,
       "dartCount": 0,
       "priceOnly": true
-    },
-    {
-      "basDt": "20260610",
-      "close": 602000,
-      "fltRt": -5.79,
-      "headline": "시가 637,000원보다 35,000원 낮게 마감했어요.",
-      "newsCount": 0,
-      "dartCount": 0,
-      "priceOnly": true
-    },
-    {
-      "basDt": "20260609",
-      "close": 639000,
-      "fltRt": 0,
-      "headline": "시가 660,000원보다 21,000원 낮게 마감했어요.",
-      "newsCount": 0,
-      "dartCount": 0,
-      "priceOnly": true
-    },
-    {
-      "basDt": "20260608",
-      "close": 639000,
-      "fltRt": -8.71,
-      "headline": "시가 621,000원보다 18,000원 높게 마감했어요.",
-      "newsCount": 0,
-      "dartCount": 0,
-      "priceOnly": true
     }
   ],
-  "updatedAt": "2026-12-01T18:18:33.460Z"
+  "updatedAt": "2026-12-04T02:41:34.744Z"
 }

@@ -1,0 +1,101 @@
+{
+  "code": "196170",
+  "name": "알테오젠",
+  "market": "KOSDAQ",
+  "basDt": "20261202",
+  "price": {
+    "code": "196170",
+    "name": "알테오젠",
+    "market": "KOSDAQ",
+    "basDt": "20261202",
+    "close": 189800,
+    "vs": -1000,
+    "fltRt": -0.52,
+    "open": 190100,
+    "high": 195000,
+    "low": 188600,
+    "prevClose": 190800,
+    "volume": 318207,
+    "tradeValue": 60665948350,
+    "week52": {
+      "low": 159700,
+      "high": 522000,
+      "position": 0.08308032017664918,
+      "days": 245,
+      "from": "20251202"
+    },
+    "recent5": [
+      {
+        "basDt": "20261126",
+        "fltRt": 0.41,
+        "open": 166900,
+        "high": 177900,
+        "low": 166800,
+        "close": 170300
+      },
+      {
+        "basDt": "20261127",
+        "fltRt": 9.4,
+        "open": 173300,
+        "high": 189000,
+        "low": 173300,
+        "close": 186300
+      },
+      {
+        "basDt": "20261130",
+        "fltRt": 4.03,
+        "open": 192100,
+        "high": 193800,
+        "low": 185900,
+        "close": 193800
+      },
+      {
+        "basDt": "20261201",
+        "fltRt": -1.55,
+        "open": 191800,
+        "high": 199900,
+        "low": 189200,
+        "close": 190800
+      },
+      {
+        "basDt": "20261202",
+        "fltRt": -0.52,
+        "open": 190100,
+        "high": 195000,
+        "low": 188600,
+        "close": 189800
+      }
+    ],
+    "volumeVs20d": {
+      "avg20": 643866,
+      "ratio": 0.49
+    },
+    "source": {
+      "api": "data.go.kr 금융위원회_주식시세정보",
+      "rows": 533,
+      "rows52w": 245
+    },
+    "generatedAt": "2026-12-04T02:41:34.769Z"
+  },
+  "facts": [
+    "코스닥보다 0.59%p 낮았어요.",
+    "거래량은 20일 평균의 0.5배예요.",
+    "시가보다 300원 낮게 마감했어요."
+  ],
+  "news": [],
+  "dart": [],
+  "priceOnly": true,
+  "marketIndex": {
+    "name": "코스닥",
+    "clpr": 732.2,
+    "vs": 0.48,
+    "fltRt": 0.07
+  },
+  "sources": {
+    "price": "data.go.kr 금융위원회_주식시세정보",
+    "news": null,
+    "dart": null,
+    "marketIndex": "data.go.kr 금융위원회_지수시세정보"
+  },
+  "builtAt": "2026-12-04T02:41:34.769Z"
+}

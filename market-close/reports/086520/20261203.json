@@ -1,0 +1,178 @@
+{
+  "code": "086520",
+  "name": "에코프로",
+  "market": "KOSDAQ",
+  "basDt": "20261203",
+  "price": {
+    "code": "086520",
+    "name": "에코프로",
+    "market": "KOSDAQ",
+    "basDt": "20261203",
+    "close": 75000,
+    "vs": 2500,
+    "fltRt": 3.45,
+    "open": 74400,
+    "high": 75400,
+    "low": 73400,
+    "prevClose": 72500,
+    "volume": 573260,
+    "tradeValue": 42729392750,
+    "week52": {
+      "low": 60600,
+      "high": 185000,
+      "position": 0.1157556270096463,
+      "days": 245,
+      "from": "20251203"
+    },
+    "recent5": [
+      {
+        "basDt": "20261127",
+        "fltRt": 13.91,
+        "open": 65100,
+        "high": 73700,
+        "low": 65100,
+        "close": 72900
+      },
+      {
+        "basDt": "20261130",
+        "fltRt": 3.29,
+        "open": 74700,
+        "high": 77400,
+        "low": 73600,
+        "close": 75300
+      },
+      {
+        "basDt": "20261201",
+        "fltRt": -1.86,
+        "open": 75500,
+        "high": 77500,
+        "low": 73600,
+        "close": 73900
+      },
+      {
+        "basDt": "20261202",
+        "fltRt": -1.89,
+        "open": 75600,
+        "high": 76700,
+        "low": 72100,
+        "close": 72500
+      },
+      {
+        "basDt": "20261203",
+        "fltRt": 3.45,
+        "open": 74400,
+        "high": 75400,
+        "low": 73400,
+        "close": 75000
+      }
+    ],
+    "volumeVs20d": {
+      "avg20": 836245,
+      "ratio": 0.69
+    },
+    "source": {
+      "api": "data.go.kr 금융위원회_주식시세정보",
+      "rows": 533,
+      "rows52w": 245
+    },
+    "generatedAt": "2026-12-04T02:40:24.122Z"
+  },
+  "facts": [
+    "코스닥보다 0.18%p 높았어요.",
+    "거래량은 20일 평균의 0.7배예요.",
+    "시가보다 600원 높게 마감했어요."
+  ],
+  "news": [],
+  "dart": [],
+  "ownership": [
+    {
+      "kind": "major",
+      "date": "20261116",
+      "holder": "이동채",
+      "ratio": 25.53,
+      "ratioChange": 0,
+      "reason": "특별관계인 장내매매, · 주식담보대출 조건변경, 신규 및 상환",
+      "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261116000638"
+    },
+    {
+      "kind": "major",
+      "date": "20261105",
+      "holder": "이동채",
+      "ratio": 25.53,
+      "ratioChange": 0,
+      "reason": "특별관계인 장내매매, 주식담보대출 신규 및 조건변경",
+      "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261105000146"
+    },
+    {
+      "kind": "major",
+      "date": "20261030",
+      "holder": "이동채",
+      "ratio": 25.53,
+      "ratioChange": 0,
+      "reason": "특별관계인 장내매매, 주식담보대출 조건변경",
+      "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261030000103"
+    },
+    {
+      "kind": "major",
+      "date": "20261021",
+      "holder": "이동채",
+      "ratio": 25.53,
+      "ratioChange": 0,
+      "reason": "특별관계자 장내매매, 주식담보대출 신규 및 조건변경",
+      "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261021000041"
+    },
+    {
+      "kind": "major",
+      "date": "20261015",
+      "holder": "이동채",
+      "ratio": 25.53,
+      "ratioChange": 0,
+      "reason": "주식담보대출 신규 및 조건변경",
+      "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261015000177"
+    },
+    {
+      "kind": "major",
+      "date": "20261007",
+      "holder": "이동채",
+      "ratio": 25.53,
+      "ratioChange": 0,
+      "reason": "특별관계인 매매, 주식담보대출 조건변경",
+      "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261007000238"
+    },
+    {
+      "kind": "major",
+      "date": "20260928",
+      "holder": "이동채",
+      "ratio": 25.53,
+      "ratioChange": 0,
+      "reason": "특별관계인 매매, 주식담보대출 신규 및 조건변경",
+      "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260928000298"
+    },
+    {
+      "kind": "major",
+      "date": "20260908",
+      "holder": "이동채",
+      "ratio": 25.53,
+      "ratioChange": 0,
+      "reason": "주식담보대출 신규 및 조건변경",
+      "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260908000124"
+    }
+  ],
+  "ownershipWindowDays": 90,
+  "marketIndex": {
+    "name": "코스닥",
+    "clpr": 756.13,
+    "vs": 23.93,
+    "fltRt": 3.27
+  },
+  "sources": {
+    "price": "data.go.kr 금융위원회_주식시세정보",
+    "news": null,
+    "dart": "DART OpenAPI",
+    "ownership": "DART 지분공시 (대량보유·임원주요주주)",
+    "marketIndex": "data.go.kr 금융위원회_지수시세정보"
+  },
+  "builtAt": "2026-12-04T02:41:34.788Z",
+  "archiveDays": 120,
+  "archiveFrom": "20260611"
+}

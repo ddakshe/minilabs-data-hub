@@ -1,0 +1,137 @@
+{
+  "code": "039030",
+  "name": "이오테크닉스",
+  "market": "KOSDAQ",
+  "basDt": "20261203",
+  "price": {
+    "code": "039030",
+    "name": "이오테크닉스",
+    "market": "KOSDAQ",
+    "basDt": "20261203",
+    "close": 333000,
+    "vs": 8000,
+    "fltRt": 2.46,
+    "open": 320000,
+    "high": 336500,
+    "low": 319500,
+    "prevClose": 325000,
+    "volume": 60155,
+    "tradeValue": 19896926750,
+    "week52": {
+      "low": 237000,
+      "high": 612000,
+      "position": 0.256,
+      "days": 245,
+      "from": "20251203"
+    },
+    "recent5": [
+      {
+        "basDt": "20261127",
+        "fltRt": 7.34,
+        "open": 287500,
+        "high": 309000,
+        "low": 276000,
+        "close": 307000
+      },
+      {
+        "basDt": "20261130",
+        "fltRt": 6.51,
+        "open": 308000,
+        "high": 327000,
+        "low": 305500,
+        "close": 327000
+      },
+      {
+        "basDt": "20261201",
+        "fltRt": -1.68,
+        "open": 323500,
+        "high": 333000,
+        "low": 316500,
+        "close": 321500
+      },
+      {
+        "basDt": "20261202",
+        "fltRt": 1.09,
+        "open": 324000,
+        "high": 341000,
+        "low": 321500,
+        "close": 325000
+      },
+      {
+        "basDt": "20261203",
+        "fltRt": 2.46,
+        "open": 320000,
+        "high": 336500,
+        "low": 319500,
+        "close": 333000
+      }
+    ],
+    "volumeVs20d": {
+      "avg20": 112342,
+      "ratio": 0.54
+    },
+    "source": {
+      "api": "data.go.kr 금융위원회_주식시세정보",
+      "rows": 533,
+      "rows52w": 245
+    },
+    "generatedAt": "2026-12-04T02:40:40.712Z"
+  },
+  "facts": [
+    "코스닥보다 0.81%p 낮았어요.",
+    "거래량은 20일 평균의 0.5배예요.",
+    "시가보다 13,000원 높게 마감했어요."
+  ],
+  "news": [
+    {
+      "title": "[오늘 이 종목] 휴머노이드 OEM 진출 '삼현' · 덜 오른 반도체주 '이오테크닉스'",
+      "source": "머니투데이",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5ndWl3YWJmQlMySDhNWEJDUVpURDkwN3FKYUhHaUNQeU9HLThwYkxkaGRtNjg4U0dKalhVSWswQUlfQmlVUm1ScTJXOWhIYnVzSXZpOThqbEcwYmZ5T3B2TFo5RG9jZDlU0gFuQVVfeXFMTm9MSTRMQjRUQ0EtVVhjVVRXR1p3ZXhGSlRnZWRvSGFzNFlOYVRRUmtZblFnOWpWRE84d0JNek0zeUM0VkJWT3pwU25qS2s1SUdEU3hJSmFfSFd1S0NoUTJDNEgxbzNucUpMdnJpQmc?oc=5",
+      "publishedAt": "2026-12-03T02:40:50.000Z"
+    },
+    {
+      "title": "이오테크닉스 외국인 43억원 순매수, 기관은 48억원 순매도",
+      "source": "비건뉴스",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9ReWtMRnJuaHpzbnM1T1JITkIzSk1TUnhNUlhfOC1haDdQWkIxcDBLcHFRSEhYS29PTWtJSjFCbVNIZFNPdms1UVoyU1I0RV9wYkpzUTZDN25DQVR1UDdOOGw2ZFNRdw?oc=5",
+      "publishedAt": "2026-12-02T17:20:31.000Z"
+    }
+  ],
+  "dart": [],
+  "ownership": [
+    {
+      "kind": "major",
+      "date": "20261102",
+      "holder": "미래에셋자산운용",
+      "ratio": 7.48,
+      "ratioChange": -0.27,
+      "reason": "지분율 변동",
+      "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261102000296"
+    },
+    {
+      "kind": "major",
+      "date": "20261007",
+      "holder": "삼성자산운용",
+      "ratio": 8.7,
+      "ratioChange": 2.32,
+      "reason": "매매로 인한 변동보고의무 발생(삼성액티브자산운용의 위탁운용분 포함)",
+      "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261007000310"
+    }
+  ],
+  "ownershipWindowDays": 90,
+  "marketIndex": {
+    "name": "코스닥",
+    "clpr": 756.13,
+    "vs": 23.93,
+    "fltRt": 3.27
+  },
+  "sources": {
+    "price": "data.go.kr 금융위원회_주식시세정보",
+    "news": "구글 뉴스 RSS",
+    "dart": "DART OpenAPI",
+    "ownership": "DART 지분공시 (대량보유·임원주요주주)",
+    "marketIndex": "data.go.kr 금융위원회_지수시세정보"
+  },
+  "builtAt": "2026-12-04T02:41:34.827Z",
+  "archiveDays": 120,
+  "archiveFrom": "20260611"
+}

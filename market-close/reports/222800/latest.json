@@ -2,53 +2,29 @@
   "code": "222800",
   "name": "심텍",
   "market": "KOSDAQ",
-  "basDt": "20261130",
+  "basDt": "20261203",
   "price": {
     "code": "222800",
     "name": "심텍",
     "market": "KOSDAQ",
-    "basDt": "20261130",
-    "close": 111500,
-    "vs": 4600,
-    "fltRt": 4.3,
-    "open": 107700,
-    "high": 111500,
-    "low": 106700,
-    "prevClose": 106900,
-    "volume": 1012344,
-    "tradeValue": 111219793100,
+    "basDt": "20261203",
+    "close": 124500,
+    "vs": 6900,
+    "fltRt": 5.87,
+    "open": 115600,
+    "high": 126200,
+    "low": 115300,
+    "prevClose": 117600,
+    "volume": 942026,
+    "tradeValue": 115915804950,
     "week52": {
       "low": 42800,
       "high": 175000,
-      "position": 0.5196671709531013,
-      "days": 244,
-      "from": "20251130"
+      "position": 0.6180030257186082,
+      "days": 245,
+      "from": "20251203"
     },
     "recent5": [
-      {
-        "basDt": "20261124",
-        "fltRt": 6.76,
-        "open": 116900,
-        "high": 116900,
-        "low": 108600,
-        "close": 109000
-      },
-      {
-        "basDt": "20261125",
-        "fltRt": -6.51,
-        "open": 103800,
-        "high": 107600,
-        "low": 99800,
-        "close": 101900
-      },
-      {
-        "basDt": "20261126",
-        "fltRt": 0.69,
-        "open": 106500,
-        "high": 107600,
-        "low": 101800,
-        "close": 102600
-      },
       {
         "basDt": "20261127",
         "fltRt": 4.19,
@@ -64,72 +40,84 @@
         "high": 111500,
         "low": 106700,
         "close": 111500
+      },
+      {
+        "basDt": "20261201",
+        "fltRt": 1.97,
+        "open": 112500,
+        "high": 117700,
+        "low": 110100,
+        "close": 113700
+      },
+      {
+        "basDt": "20261202",
+        "fltRt": 3.43,
+        "open": 116800,
+        "high": 124900,
+        "low": 116500,
+        "close": 117600
+      },
+      {
+        "basDt": "20261203",
+        "fltRt": 5.87,
+        "open": 115600,
+        "high": 126200,
+        "low": 115300,
+        "close": 124500
       }
     ],
     "volumeVs20d": {
-      "avg20": 1136304,
-      "ratio": 0.89
+      "avg20": 1123724,
+      "ratio": 0.84
     },
     "source": {
       "api": "data.go.kr 금융위원회_주식시세정보",
-      "rows": 532,
-      "rows52w": 244
+      "rows": 533,
+      "rows52w": 245
     },
-    "generatedAt": "2026-12-01T18:17:29.138Z"
+    "generatedAt": "2026-12-04T02:40:29.617Z"
   },
   "facts": [
-    "코스닥보다 0.41%p 높았어요.",
-    "거래량은 20일 평균의 0.9배예요.",
-    "시가보다 3,800원 높게 마감했어요."
+    "코스닥보다 2.6%p 높았어요.",
+    "거래량은 20일 평균의 0.8배예요.",
+    "시가보다 8,900원 높게 마감했어요."
   ],
   "news": [
     {
-      "title": "韓 반도체 기판 3사, 올해만 1조원대 증설···AI 메모리 ‘훈풍’ 지속",
-      "source": "시사저널e",
-      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE0xeXlzdVdxVFY0dVFES1NfSEw1RGZYSTZhUFdMeFliaTBFUERPdjM4elZBOTdZR0ozdzZWTzV1SDZTUHhuTkdUb1l3RWRpRWNYWDRtZzFFTGE0cWt6UkFQQjVMemRXVHFVZXAyQTZVM2NLM1J3OXfSAXZBVV95cUxNMXl5c3VXcVRWNHVRREtTX0hMNURmWEk2YVBXTHhZYmkwRVBET3YzOHpWQTk3WUdKM3c2Vk81dUg2U1B4bk5HVG9Zd0VkaUVjWFg0bWcxRUxhNHFrelJBUEI1THpkV1RxVWVwMkE2VTNjSzNSdzl3?oc=5",
-      "publishedAt": "2026-11-30T07:47:39.000Z"
+      "title": "코스닥, 3%대 상승에 750선 회복...레인보우로보틱스, 심텍 등 상승",
+      "source": "이코노뉴스",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE16S2Y5aFlfNkgydmFzTm1PTUFqd1lJcVZoSC03STNfcjBkZHFsTk5TRmpaUTk1RG5rRWUxV2RPWkh1NlpETG5VSG5RdzlqZVd6XzEzUy01eHdEaGQxRS1UN0dmTF9lQlQzbHYxSHF4Yw?oc=5",
+      "publishedAt": "2026-12-03T12:30:00.000Z"
     },
     {
-      "title": "반도체 기판 투자 다시 살아나나… 태성·심텍·티엘비도 러브콜 봇물",
+      "title": "[특징주] 심텍홀딩스, AI 가속기 기판 수요 기대감·테마 강세에 11%대 급등",
+      "source": "와이드경제",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBUYldSeWZZaVAxbkdSV3VZMjQ1ajFjaHg3aVA2SVAwYkxNcndxTUsxZjFwREl5Q2dnbF9aSXRpd3BvY3ZPTEFDT2tkcWVWd3IwMXMyaFRGblo1VzRBNElJaTRxa3ZHMUpQY0JwWg?oc=5",
+      "publishedAt": "2026-12-03T04:32:06.000Z"
+    },
+    {
+      "title": "이수페타시스·심텍홀딩스 주가 급등… AI 가속기 기판 수요 기대 확산",
       "source": "핀포인트뉴스",
-      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE0xczBCQzRaclIzMW12d2JxWUFzZEphVVJVOXprMVlvSWlsc3gwT0pSUzIxbnl3a3d1QUJfRmNjRU9CT2VScE51SFI4TnlZb1o3NzVJdUtja3doQ2h2NVdjR2RHQ3JYS3VWNnBVQmh3YWFmZDTSAXdBVV95cUxPUmlINmN1UWFpazNLRms4TF9iTHRKc3M2cG55T2NSY25WSDhaVVNZeW9icVVQQUVObHpYUVBaTDBkcVk1S184aHVhbWJiS3NmZFdIak85RUpOQmhzX1RNVTRobVFsc21ZM1hYQXpjM004M0pMVUp1OA?oc=5",
-      "publishedAt": "2026-11-30T00:56:18.000Z"
+      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5ndnloRG1ORlYxYWdnSmxncXQ3Mk51eTE4VmFibF9fY3M0WnlHMFZlRjI1dm92b0NTOVNsZjVjUnVhTWlMMjFOMzRENWd2NGttTHN4R21PWFh1cDRiTnkyVTdqbkp5dEtnM1Vwd2Q4eWpRbXFLbG930gF3QVVfeXFMTmd2eWhEbU5GVjFhZ2dKbGdxdDcyTnV5MThWYWJsX19jczRaeUcwVmVGMjV2b3ZvQ1M5U2xmNWNSdWFNaUwyMU4zNEQ1Z3Y0a21Mc3hHbU9YWHVwNGJOeTJVN2puSnl0S2czVXB3ZDh5alFtcUtsb3c?oc=5",
+      "publishedAt": "2026-12-03T03:37:29.000Z"
     },
     {
-      "title": "차세대 메모리 모듈 시장 열린다… ISC·심텍도 '기세등등'",
+      "title": "[장중수급포착] 심텍, 외국인 7일 연속 순매수행진... 주가 +3.49%",
+      "source": "뉴스핌",
+      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBiRjJ2SHJHeGYyWHJPNU5KdUhCY0xCRFRHamZXbkdVd3ItYUZaR0JhcG5WUjNsWWttUmhjajVnV3l2T0JEVy1kYWFnS2h1dWtnTndSZ1FfMkJUeW1K?oc=5",
+      "publishedAt": "2026-12-03T01:17:00.000Z"
+    },
+    {
+      "title": "이수페타시스·삼성전기·심텍 폭풍랠리…AI 기판 수요 기대 확산",
       "source": "핀포인트뉴스",
-      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFB1aDhRaGRvUWs2a09ZbnJJUGhZMnRtZmdobW1mZHJqOEVYYUVlUjRRSFluZnUwNm1rZVAyclBQZkwxWHN3cURIYlhaVWR5cDY4ME81QUpBOUtHYzFtRU4yRXVqMHhCbEswRE5McDBzejlTLTBMU0Nr0gF3QVVfeXFMUHVoOFFoZG9RazZrT1lucklQaFkydG1mZ2htbWZkcmo4RVhhRWVSNFFIWW5mdTA2bWtlUDJyUFBmTDFYc3dxREhiWFpVZHlwNjgwTzVBSkE5S0djMW1FTjJFdWoweEJsSzBETkxwMHN6OVMtMExTQ2s?oc=5",
-      "publishedAt": "2026-11-30T01:10:44.000Z"
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE8wN2VIcHphRFQya0ZqQngzV010Q08wMEFrdVVFb2tjMzJCenBxYTFKYVJKMEVmUmh6OTBhTVFfdkluWlk3SVJxOUlCdHF6TFBhVl9Ea05NV3A1ejQtS2JjeVpiWGd1MTlRNENqeEJTMmZqOVHSAXdBVV95cUxPRjVlVTduampUVFB3V1pSMWc3NVZ6RjBaNHNHQVkwaDNWU1g0LTFONlpabWNlM3dCWGwzanFuNVVXMHlKQUZMS0VEOFJudlh3SFp6d0tVdFRxenNRVDNKSzVuMUdvUUMybmVGcS1VNTFodzRGaEI0OA?oc=5",
+      "publishedAt": "2026-12-03T06:01:49.000Z"
     },
     {
-      "title": "하정우 국가AI전략위 부위원장, ㈜심텍 청주공장·충북대 등 찾아",
-      "source": "충북메이커스",
-      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBwTGh5eTF2endFZTJmMlM0b0U3Tlg4RlZJN2Q1c0doa19fM1NUWjBVUEtZWk5Wc0NvbVRLd2lzVTY1aERiR2g0WDg4LS1BeF9VcktJaV9UcWlVVDFTdlBGWmp3X3hDQ1Byby0w0gFvQVVfeXFMTVpFcURfdkxuSV80WnRRVlhhOWZYSmV1TjByUF92bGRrNWl0NjRyOEU3TS1yOHdrV09IMmlOTEVGS2FIRktEZE1MZU91Q1ZlZUNpeTlzbWQ3aVk1SFpDWHF2ZlB2U2paSXZ1bzI4bktJ?oc=5",
-      "publishedAt": "2026-11-30T09:45:40.000Z"
-    },
-    {
-      "title": "하정우 부위원장, 충북 제조 AX 현장 점검…중소기업 확산 방안 논의",
-      "source": "지디넷코리아",
-      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE8wMGFmbTlyaHoxUjJsNXBuWXpXVDVBa1lIbUtuTmlVZDU2UHpHbkxoSWtpLUlxVGFXNUtJUWRKN05acWJUVHNpa2J2RTFOWVpXLXhYS1ZB?oc=5",
-      "publishedAt": "2026-11-30T06:00:01.000Z"
-    },
-    {
-      "title": "국가AI전략위, 충북 제조 AX 현장 점검…반도체·배터리 인프라 연계",
-      "source": "테크월드",
-      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9IaDNzRzJ4Ny0xQXhsUWhJcWNvaTM0N3d5dGo0NjE5RUZTLURrVF9wc3A5blAzdDZvcW1pQ1VfTXJIOE9CQWxtczROWnF3TzJJOC1GbHRhU3NtMmpuakFvRVJGc2xzVU5K?oc=5",
-      "publishedAt": "2026-11-30T06:41:15.000Z"
-    },
-    {
-      "title": "[심층분석] 마이크론 내달 17일 실적 발표와 내년 상반기 차세대 패키징 양산…기판주 심텍 수급 전환 ‘5대 체크리스트’",
-      "source": "더페어",
-      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9QcWZDQTY0MV9VbzROdlNRRmI3cW1vMVNUc2hlaWxaMWRtMVdpVFJWendPa2J3TFgwa1lIaVZSNTRpeTJrUThJaG0wUGFQNkNCLVJJOVhaMmEzaUdTbmF6Y2dQUkhhR1otY0FzaFpkYm_SAXRBVV95cUxNZFNTcXlyZWZ4YXRRTmswbG16Mm1ILWd1OXplVFNWUUhTSzBxYjdZR01mVWtCck9Ic3ZESm4xRFp0NEFISDhGOWwyLThVX2JhN0RpSTF5SmdfeWUwZEZSdEU5aGtFSzRrSE1mTTR5TV9mZVhXdw?oc=5",
-      "publishedAt": "2026-11-29T15:00:00.000Z"
-    },
-    {
-      "title": "국가AI전략위 하정우 부위원장, 충북 제조업 AX 현장 점검",
-      "source": "동양일보",
-      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE4yTm4zOXI5Yjg3cGUwSEQycnExX1M2cGZwY1ROdldqTHRzSEw5amJlSzNQX2ZDcFBCUnEzbk5Zb3l0aFFmV1M3UXdsRTdTTmZ4Z0tfc192ZW8yYmtsMWJtUDdFVmZidXlfc0xN?oc=5",
-      "publishedAt": "2026-11-30T06:11:46.000Z"
+      "title": "KB운용, 500억 심텍 CB 전량 주식 전환…1년 반 만에 5배 '잭팟'",
+      "source": "이투데이",
+      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9fTzJVMmlmcTBPaEpNNXY0V2MxWU9NRklZcDdFdlhKbGV6NmQ5UW8xS1Vpd0RDUEcxTGFsek04NjhKbzBmUzVFTHpCUk5DTU83Z2tMag?oc=5",
+      "publishedAt": "2026-12-03T01:31:00.000Z"
     }
   ],
   "dart": [],
@@ -181,23 +169,14 @@
       "sharesAfter": 12696094,
       "sharesChange": -81571,
       "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261001000429"
-    },
-    {
-      "kind": "major",
-      "date": "20260901",
-      "holder": "미래에셋자산운용",
-      "ratio": 4.84,
-      "ratioChange": -0.52,
-      "reason": "지분율 변동",
-      "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260901000189"
     }
   ],
   "ownershipWindowDays": 90,
   "marketIndex": {
     "name": "코스닥",
-    "clpr": 736.55,
-    "vs": 27.56,
-    "fltRt": 3.89
+    "clpr": 756.13,
+    "vs": 23.93,
+    "fltRt": 3.27
   },
   "sources": {
     "price": "data.go.kr 금융위원회_주식시세정보",
@@ -206,7 +185,7 @@
     "ownership": "DART 지분공시 (대량보유·임원주요주주)",
     "marketIndex": "data.go.kr 금융위원회_지수시세정보"
   },
-  "builtAt": "2026-12-01T18:18:33.507Z",
+  "builtAt": "2026-12-04T02:41:34.801Z",
   "archiveDays": 120,
-  "archiveFrom": "20260608"
+  "archiveFrom": "20260611"
 }

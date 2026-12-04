@@ -2,53 +2,29 @@
   "code": "058470",
   "name": "리노공업",
   "market": "KOSDAQ",
-  "basDt": "20261130",
+  "basDt": "20261203",
   "price": {
     "code": "058470",
     "name": "리노공업",
     "market": "KOSDAQ",
-    "basDt": "20261130",
-    "close": 53900,
-    "vs": 1500,
-    "fltRt": 2.86,
-    "open": 53100,
-    "high": 53900,
-    "low": 52100,
-    "prevClose": 52400,
-    "volume": 553328,
-    "tradeValue": 29398497200,
+    "basDt": "20261203",
+    "close": 56300,
+    "vs": 2700,
+    "fltRt": 5.04,
+    "open": 53500,
+    "high": 56600,
+    "low": 53400,
+    "prevClose": 53600,
+    "volume": 418969,
+    "tradeValue": 23367543600,
     "week52": {
       "low": 44700,
       "high": 127000,
-      "position": 0.1117861482381531,
-      "days": 244,
-      "from": "20251130"
+      "position": 0.14094775212636695,
+      "days": 245,
+      "from": "20251203"
     },
     "recent5": [
-      {
-        "basDt": "20261124",
-        "fltRt": 8.5,
-        "open": 47600,
-        "high": 49300,
-        "low": 47300,
-        "close": 48500
-      },
-      {
-        "basDt": "20261125",
-        "fltRt": -5.67,
-        "open": 46750,
-        "high": 46800,
-        "low": 45400,
-        "close": 45750
-      },
-      {
-        "basDt": "20261126",
-        "fltRt": 2.19,
-        "open": 47550,
-        "high": 49550,
-        "low": 46750,
-        "close": 46750
-      },
       {
         "basDt": "20261127",
         "fltRt": 12.09,
@@ -64,41 +40,57 @@
         "high": 53900,
         "low": 52100,
         "close": 53900
+      },
+      {
+        "basDt": "20261201",
+        "fltRt": -1.3,
+        "open": 54000,
+        "high": 54400,
+        "low": 52700,
+        "close": 53200
+      },
+      {
+        "basDt": "20261202",
+        "fltRt": 0.75,
+        "open": 54300,
+        "high": 55200,
+        "low": 53300,
+        "close": 53600
+      },
+      {
+        "basDt": "20261203",
+        "fltRt": 5.04,
+        "open": 53500,
+        "high": 56600,
+        "low": 53400,
+        "close": 56300
       }
     ],
     "volumeVs20d": {
-      "avg20": 619614,
-      "ratio": 0.89
+      "avg20": 627618,
+      "ratio": 0.67
     },
     "source": {
       "api": "data.go.kr 금융위원회_주식시세정보",
-      "rows": 532,
-      "rows52w": 244
+      "rows": 533,
+      "rows52w": 245
     },
-    "generatedAt": "2026-12-01T18:17:31.629Z"
+    "generatedAt": "2026-12-04T02:40:37.861Z"
   },
   "facts": [
-    "코스닥보다 1.03%p 낮았어요.",
-    "거래량은 20일 평균의 0.9배예요.",
-    "시가보다 800원 높게 마감했어요."
+    "코스닥보다 1.77%p 높았어요.",
+    "거래량은 20일 평균의 0.7배예요.",
+    "시가보다 2,800원 높게 마감했어요."
   ],
   "news": [
     {
-      "title": "리노공업 5만3200원…3분기 별도 영업익 394억원",
-      "source": "잡포스트",
-      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFA1bnZ4bk95dFp5TUNPMnotZzVkM0w2NTJNQnJwRnJveXlIbXVfWGVYbzk1ZG9pZjZGR01Ec1YtWXU5TFM1cl9TMkVGd3Ywb0VwYnRETHNnajk3MXo1OWtGRXdxU1NfbWljajBVa1J30gFyQVVfeXFMTnh4LWd5dHNzSWNYdWpvRHV2VGZKUEdhaE5zMkpYZlptdy10WmJfUUtQS1I0MmRHWDBRbWkzNFJDcHQ5aENNXzhPdFBCeWxZUWloRVJEbG5Vd0k3RnUteHE1dmFRbnF5ZE5WSVJrZ01sX1R3?oc=5",
-      "publishedAt": "2026-11-30T05:45:36.000Z"
+      "title": "프리미엄 회원에게만 제공되는 기사입니다",
+      "source": "파이낸스스코프",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1xWlBuMThITVdlNHJ6QndnWW1pZ2daX1BsMXlZRGw0WHliakUyekVjVU4wQXBzY2M0XzFiVHl2V0ZwckUzX0M1VWg3SENpbTRjTW1SZXdoV1BNQXBsUTdDVDlJaHljNklUYUE?oc=5",
+      "publishedAt": "2026-12-03T00:05:00.000Z"
     }
   ],
-  "dart": [
-    {
-      "title": "[기재정정]신규시설투자등              ",
-      "filer": "리노공업",
-      "receiptNo": "20261130901213",
-      "date": "20261130",
-      "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261130901213"
-    }
-  ],
+  "dart": [],
   "ownership": [
     {
       "kind": "major",
@@ -122,9 +114,9 @@
   "ownershipWindowDays": 90,
   "marketIndex": {
     "name": "코스닥",
-    "clpr": 736.55,
-    "vs": 27.56,
-    "fltRt": 3.89
+    "clpr": 756.13,
+    "vs": 23.93,
+    "fltRt": 3.27
   },
   "sources": {
     "price": "data.go.kr 금융위원회_주식시세정보",
@@ -133,7 +125,7 @@
     "ownership": "DART 지분공시 (대량보유·임원주요주주)",
     "marketIndex": "data.go.kr 금융위원회_지수시세정보"
   },
-  "builtAt": "2026-12-01T18:18:33.510Z",
+  "builtAt": "2026-12-04T02:41:34.820Z",
   "archiveDays": 120,
-  "archiveFrom": "20260608"
+  "archiveFrom": "20260611"
 }

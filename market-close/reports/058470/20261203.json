@@ -1,0 +1,131 @@
+{
+  "code": "058470",
+  "name": "리노공업",
+  "market": "KOSDAQ",
+  "basDt": "20261203",
+  "price": {
+    "code": "058470",
+    "name": "리노공업",
+    "market": "KOSDAQ",
+    "basDt": "20261203",
+    "close": 56300,
+    "vs": 2700,
+    "fltRt": 5.04,
+    "open": 53500,
+    "high": 56600,
+    "low": 53400,
+    "prevClose": 53600,
+    "volume": 418969,
+    "tradeValue": 23367543600,
+    "week52": {
+      "low": 44700,
+      "high": 127000,
+      "position": 0.14094775212636695,
+      "days": 245,
+      "from": "20251203"
+    },
+    "recent5": [
+      {
+        "basDt": "20261127",
+        "fltRt": 12.09,
+        "open": 46800,
+        "high": 52600,
+        "low": 46700,
+        "close": 52400
+      },
+      {
+        "basDt": "20261130",
+        "fltRt": 2.86,
+        "open": 53100,
+        "high": 53900,
+        "low": 52100,
+        "close": 53900
+      },
+      {
+        "basDt": "20261201",
+        "fltRt": -1.3,
+        "open": 54000,
+        "high": 54400,
+        "low": 52700,
+        "close": 53200
+      },
+      {
+        "basDt": "20261202",
+        "fltRt": 0.75,
+        "open": 54300,
+        "high": 55200,
+        "low": 53300,
+        "close": 53600
+      },
+      {
+        "basDt": "20261203",
+        "fltRt": 5.04,
+        "open": 53500,
+        "high": 56600,
+        "low": 53400,
+        "close": 56300
+      }
+    ],
+    "volumeVs20d": {
+      "avg20": 627618,
+      "ratio": 0.67
+    },
+    "source": {
+      "api": "data.go.kr 금융위원회_주식시세정보",
+      "rows": 533,
+      "rows52w": 245
+    },
+    "generatedAt": "2026-12-04T02:40:37.861Z"
+  },
+  "facts": [
+    "코스닥보다 1.77%p 높았어요.",
+    "거래량은 20일 평균의 0.7배예요.",
+    "시가보다 2,800원 높게 마감했어요."
+  ],
+  "news": [
+    {
+      "title": "프리미엄 회원에게만 제공되는 기사입니다",
+      "source": "파이낸스스코프",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1xWlBuMThITVdlNHJ6QndnWW1pZ2daX1BsMXlZRGw0WHliakUyekVjVU4wQXBzY2M0XzFiVHl2V0ZwckUzX0M1VWg3SENpbTRjTW1SZXdoV1BNQXBsUTdDVDlJaHljNklUYUE?oc=5",
+      "publishedAt": "2026-12-03T00:05:00.000Z"
+    }
+  ],
+  "dart": [],
+  "ownership": [
+    {
+      "kind": "major",
+      "date": "20261007",
+      "holder": "삼성자산운용",
+      "ratio": 8.64,
+      "ratioChange": 2.22,
+      "reason": "매매로 인한 변동보고의무 발생(삼성액티브자산운용의 위탁운용분 포함)",
+      "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261007000297"
+    },
+    {
+      "kind": "major",
+      "date": "20261001",
+      "holder": "미래에셋자산운용",
+      "ratio": 6.95,
+      "ratioChange": 1.04,
+      "reason": "지분율 변동",
+      "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261001000503"
+    }
+  ],
+  "ownershipWindowDays": 90,
+  "marketIndex": {
+    "name": "코스닥",
+    "clpr": 756.13,
+    "vs": 23.93,
+    "fltRt": 3.27
+  },
+  "sources": {
+    "price": "data.go.kr 금융위원회_주식시세정보",
+    "news": "구글 뉴스 RSS",
+    "dart": "DART OpenAPI",
+    "ownership": "DART 지분공시 (대량보유·임원주요주주)",
+    "marketIndex": "data.go.kr 금융위원회_지수시세정보"
+  },
+  "builtAt": "2026-12-04T02:41:34.820Z",
+  "archiveDays": 120,
+  "archiveFrom": "20260611"
+}

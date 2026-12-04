@@ -1,0 +1,101 @@
+{
+  "code": "086520",
+  "name": "에코프로",
+  "market": "KOSDAQ",
+  "basDt": "20261201",
+  "price": {
+    "code": "086520",
+    "name": "에코프로",
+    "market": "KOSDAQ",
+    "basDt": "20261201",
+    "close": 73900,
+    "vs": -1400,
+    "fltRt": -1.86,
+    "open": 75500,
+    "high": 77500,
+    "low": 73600,
+    "prevClose": 75300,
+    "volume": 650210,
+    "tradeValue": 49037138050,
+    "week52": {
+      "low": 60600,
+      "high": 185000,
+      "position": 0.10691318327974277,
+      "days": 245,
+      "from": "20251201"
+    },
+    "recent5": [
+      {
+        "basDt": "20261125",
+        "fltRt": -5.01,
+        "open": 67300,
+        "high": 68900,
+        "low": 65500,
+        "close": 66300
+      },
+      {
+        "basDt": "20261126",
+        "fltRt": -3.47,
+        "open": 68200,
+        "high": 70000,
+        "low": 63800,
+        "close": 64000
+      },
+      {
+        "basDt": "20261127",
+        "fltRt": 13.91,
+        "open": 65100,
+        "high": 73700,
+        "low": 65100,
+        "close": 72900
+      },
+      {
+        "basDt": "20261130",
+        "fltRt": 3.29,
+        "open": 74700,
+        "high": 77400,
+        "low": 73600,
+        "close": 75300
+      },
+      {
+        "basDt": "20261201",
+        "fltRt": -1.86,
+        "open": 75500,
+        "high": 77500,
+        "low": 73600,
+        "close": 73900
+      }
+    ],
+    "volumeVs20d": {
+      "avg20": 875277,
+      "ratio": 0.74
+    },
+    "source": {
+      "api": "data.go.kr 금융위원회_주식시세정보",
+      "rows": 533,
+      "rows52w": 245
+    },
+    "generatedAt": "2026-12-04T02:41:34.788Z"
+  },
+  "facts": [
+    "코스닥보다 1.2%p 낮았어요.",
+    "거래량은 20일 평균의 0.7배예요.",
+    "시가보다 1,600원 낮게 마감했어요."
+  ],
+  "news": [],
+  "dart": [],
+  "priceOnly": true,
+  "marketIndex": {
+    "name": "코스닥",
+    "clpr": 731.72,
+    "vs": -4.83,
+    "fltRt": -0.66
+  },
+  "sources": {
+    "price": "data.go.kr 금융위원회_주식시세정보",
+    "news": null,
+    "dart": null,
+    "marketIndex": "data.go.kr 금융위원회_지수시세정보"
+  },
+  "builtAt": "2026-12-04T02:41:34.788Z"
+}
