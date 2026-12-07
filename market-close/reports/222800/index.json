@@ -3,10 +3,18 @@
   "name": "심텍",
   "market": "KOSDAQ",
   "retainDays": 120,
-  "firstBasDt": "20260611",
-  "lastBasDt": "20261203",
+  "firstBasDt": "20260612",
+  "lastBasDt": "20261204",
   "count": 120,
   "days": [
+    {
+      "basDt": "20261204",
+      "close": 112500,
+      "fltRt": -9.64,
+      "headline": "코스닥보다 3.72%p 낮았어요.",
+      "newsCount": 4,
+      "dartCount": 2
+    },
     {
       "basDt": "20261203",
       "close": 124500,
@@ -1026,16 +1034,7 @@
       "newsCount": 0,
       "dartCount": 0,
       "priceOnly": true
-    },
-    {
-      "basDt": "20260611",
-      "close": 133300,
-      "fltRt": 21.74,
-      "headline": "코스닥이 4.76% 오른 날 21.74% 올랐어요.",
-      "newsCount": 0,
-      "dartCount": 0,
-      "priceOnly": true
     }
   ],
-  "updatedAt": "2026-12-04T13:46:12.034Z"
+  "updatedAt": "2026-12-07T10:44:10.133Z"
 }

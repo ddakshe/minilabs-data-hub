@@ -1,0 +1,153 @@
+{
+  "code": "207940",
+  "name": "삼성바이오로직스",
+  "market": "KOSPI",
+  "basDt": "20261204",
+  "price": {
+    "code": "207940",
+    "name": "삼성바이오로직스",
+    "market": "KOSPI",
+    "basDt": "20261204",
+    "close": 1314000,
+    "vs": 6000,
+    "fltRt": 0.46,
+    "open": 1304000,
+    "high": 1327000,
+    "low": 1293000,
+    "prevClose": 1308000,
+    "volume": 65697,
+    "tradeValue": 86076480500,
+    "week52": {
+      "low": 1182000,
+      "high": 1965000,
+      "position": 0.1685823754789272,
+      "days": 245,
+      "from": "20251204"
+    },
+    "recent5": [
+      {
+        "basDt": "20261130",
+        "fltRt": -0.81,
+        "open": 1347000,
+        "high": 1363000,
+        "low": 1327000,
+        "close": 1340000
+      },
+      {
+        "basDt": "20261201",
+        "fltRt": -2.99,
+        "open": 1333000,
+        "high": 1348000,
+        "low": 1296000,
+        "close": 1300000
+      },
+      {
+        "basDt": "20261202",
+        "fltRt": 0.38,
+        "open": 1304000,
+        "high": 1312000,
+        "low": 1281000,
+        "close": 1305000
+      },
+      {
+        "basDt": "20261203",
+        "fltRt": 0.23,
+        "open": 1320000,
+        "high": 1325000,
+        "low": 1291000,
+        "close": 1308000
+      },
+      {
+        "basDt": "20261204",
+        "fltRt": 0.46,
+        "open": 1304000,
+        "high": 1327000,
+        "low": 1293000,
+        "close": 1314000
+      }
+    ],
+    "volumeVs20d": {
+      "avg20": 62595,
+      "ratio": 1.05
+    },
+    "source": {
+      "api": "data.go.kr 금융위원회_주식시세정보",
+      "rows": 531,
+      "rows52w": 245
+    },
+    "generatedAt": "2026-12-07T10:42:38.273Z"
+  },
+  "facts": [
+    "코스피보다 5.47%p 높았어요.",
+    "거래량은 20일 평균의 1.1배예요.",
+    "시가보다 10,000원 높게 마감했어요."
+  ],
+  "news": [
+    {
+      "title": "[마감분석] 삼성바이오로직스 소폭 올라 131만4000원 마감",
+      "source": "شبكة تواصل الإخبارية",
+      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9pTUU2Rmhzd2lURGN6UHV1OW91NE1sTFEzNW42bkVHMnpxTjlNakV4ODFoMldkQTlqRjVMMG5zMWEtbXRVNUxpRWhhaF9vTjAtck5n?oc=5",
+      "publishedAt": "2026-12-04T07:41:20.000Z"
+    }
+  ],
+  "dart": [],
+  "ownership": [
+    {
+      "kind": "insider",
+      "date": "20261120",
+      "holder": "삼성물산",
+      "position": "-",
+      "role": "10%이상주주",
+      "sharesAfter": 20715168,
+      "sharesChange": 0,
+      "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261120000596"
+    },
+    {
+      "kind": "insider",
+      "date": "20261120",
+      "holder": "삼성전자",
+      "position": "-",
+      "role": "10%이상주주",
+      "sharesAfter": 15017447,
+      "sharesChange": 0,
+      "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261120000607"
+    },
+    {
+      "kind": "insider",
+      "date": "20261023",
+      "holder": "삼성전자",
+      "position": "-",
+      "role": "10%이상주주",
+      "sharesAfter": 15017447,
+      "sharesChange": 567503,
+      "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261023000467"
+    },
+    {
+      "kind": "insider",
+      "date": "20261023",
+      "holder": "삼성물산",
+      "position": "-",
+      "role": "10%이상주주",
+      "sharesAfter": 20715168,
+      "sharesChange": 782818,
+      "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261023000481"
+    }
+  ],
+  "ownershipWindowDays": 90,
+  "marketIndex": {
+    "name": "코스피",
+    "clpr": 5241.55,
+    "vs": -276.72,
+    "fltRt": -5.01
+  },
+  "sources": {
+    "price": "data.go.kr 금융위원회_주식시세정보",
+    "news": "구글 뉴스 RSS",
+    "dart": "DART OpenAPI",
+    "ownership": "DART 지분공시 (대량보유·임원주요주주)",
+    "marketIndex": "data.go.kr 금융위원회_지수시세정보"
+  },
+  "builtAt": "2026-12-07T10:44:10.067Z",
+  "archiveDays": 120,
+  "archiveFrom": "20260612"
+}

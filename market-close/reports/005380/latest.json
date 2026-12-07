@@ -2,37 +2,29 @@
   "code": "005380",
   "name": "현대차",
   "market": "KOSPI",
-  "basDt": "20261203",
+  "basDt": "20261204",
   "price": {
     "code": "005380",
     "name": "현대차",
     "market": "KOSPI",
-    "basDt": "20261203",
-    "close": 280000,
-    "vs": 6500,
-    "fltRt": 2.38,
-    "open": 273000,
-    "high": 282500,
-    "low": 271500,
-    "prevClose": 273500,
-    "volume": 463994,
-    "tradeValue": 129449784750,
+    "basDt": "20261204",
+    "close": 269500,
+    "vs": -10500,
+    "fltRt": -3.75,
+    "open": 292500,
+    "high": 296000,
+    "low": 267000,
+    "prevClose": 280000,
+    "volume": 853814,
+    "tradeValue": 238439914750,
     "week52": {
       "low": 247500,
       "high": 750000,
-      "position": 0.06467661691542288,
+      "position": 0.04378109452736319,
       "days": 245,
-      "from": "20251203"
+      "from": "20251204"
     },
     "recent5": [
-      {
-        "basDt": "20261127",
-        "fltRt": 3.86,
-        "open": 260000,
-        "high": 271000,
-        "low": 259500,
-        "close": 269000
-      },
       {
         "basDt": "20261130",
         "fltRt": 4.83,
@@ -64,72 +56,44 @@
         "high": 282500,
         "low": 271500,
         "close": 280000
+      },
+      {
+        "basDt": "20261204",
+        "fltRt": -3.75,
+        "open": 292500,
+        "high": 296000,
+        "low": 267000,
+        "close": 269500
       }
     ],
     "volumeVs20d": {
-      "avg20": 497167,
-      "ratio": 0.93
+      "avg20": 467626,
+      "ratio": 1.83
     },
     "source": {
       "api": "data.go.kr 금융위원회_주식시세정보",
-      "rows": 533,
+      "rows": 531,
       "rows52w": 245
     },
-    "generatedAt": "2026-12-04T13:44:31.781Z"
+    "generatedAt": "2026-12-07T10:42:40.821Z"
   },
   "facts": [
-    "코스피보다 0.79%p 낮았어요.",
-    "거래량은 20일 평균의 0.9배예요.",
-    "시가보다 7,000원 높게 마감했어요."
+    "코스피보다 1.26%p 높았어요.",
+    "거래량은 20일 평균의 1.8배예요.",
+    "시가보다 23,000원 낮게 마감했어요."
   ],
   "news": [
     {
-      "title": "현대차, 울산EV공장 준공식 개최 | 뉴스 | 현대자동차그룹",
-      "source": "Hyundai Motor Group",
-      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPQ0tCT1hXeEczd2RWRTQ2NnRvNWh1bXVBMlFqZHA4SkN5QTZkcFZjbVZxN2JIaHk0QnI4R1ZGYzFoYmRONTI1SWtOYWpQY1hrS0JGNVVNaXZLZHQ5LUhNeGlCb3k3bFd1Q28xdFcwQmx5cnhvdVpwZWg4bEpVMmlPd1V2bkFtM25TbTQ1cW8wQkdMbXZIRDRWbjg4WEFJdVE?oc=5",
-      "publishedAt": "2026-12-03T02:20:00.000Z"
+      "title": "[단독] 현대차 자율주행차, 임시운행허가 지연",
+      "source": "MTN 머니투데이방송",
+      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE55VFdEcmp3anRvTHlpUndNbFpYb29SU094ZUR5Zmg4SEZ3NFM0ckpaelVBMkFyWGwtUGRkRzRxeG8tTnRMV0ZGazN2YmM4OWszZEFrYjE5cU50bWNwN2gw?oc=5",
+      "publishedAt": "2026-12-04T02:39:12.000Z"
     },
     {
-      "title": "현대차 ‘더 뉴 싼타페’ 첫 공개…‘H-엣지 라이팅’으로 인상 바꿨다",
-      "source": "경향신문",
-      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFAtcUF2aXhrRHdSbGE0SEVoSmVxUXBNT0Z3SXp0S0RNdFZHenZ1MzN3OU9HajAtNnh2RFBmNzBxOHpsbDMwRUN4NEsydUI1YUpBT2pGUS1NNGpiQdIBX0FVX3lxTE5FNlZ1akRqWGNKcWRfaHh0OWl1QkYyMVVkUU9FYzFTWGxJUklvZWtzb2JiMGJKSWxLUmFhbkhYM2NYWW41U05hT25hWWRLZThVYlpoYUJtSzNQNUEyMUgw?oc=5",
-      "publishedAt": "2026-12-02T23:43:00.000Z"
-    },
-    {
-      "title": "현대차, 더 뉴 싼타페 티저 이미지 최초 공개 | 뉴스 | 현대자동차그룹",
-      "source": "Hyundai Motor Group",
-      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQbkx0YU5PZGI0RlFBdU1oQm1URWdPeHJVeUV0X0FWdlprQlE4eHd5cGhWODNzc2tjS2V5M0l1dURBRkpJOWdKWm12U3NPYTQtcVVITE8xdTZudVRRbjI0SmZIcHF3eHM5a2pKSjZEUnlsTlRDa2F2Z1Q0cnhnWTBPZnB3aUpUUnBvNTdRbVdWWVRBaTc0ZTM0TWlVMUtIT1B0SnF4Vw?oc=5",
-      "publishedAt": "2026-12-02T23:30:00.000Z"
-    },
-    {
-      "title": "현대차, 신형 싼타페 티저 공개… 이달 중 디자인 베일 벗는다",
-      "source": "IT조선",
-      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9Tb0FCalJpX0VHRFRFd1RjdmxZWnRZdl9fX0J3YlkxNnZGakNJYU9WLUhNQ0NzaENqbVZjbmduUmZ3OTJtUVlRREowdnhmSUJEdnp3MXR1RjVrV2pBSGJiTFk2YnVLY1h1YlNvZ0ZaVk_SAXRBVV95cUxNS2FROXN5Nk5BcVN5dzY4NE5BUUhMVUFCTUs4WXgwNnJxblFMZTlSdlg0VW42SE0xQVk4TEVOZkhnOGV5d2FZT2xmal90MFo3NjcwMXdRUzNOaWhLSU1wQ2tfeEIyWXJILVdaYmVXOTRlZ1BSTg?oc=5",
-      "publishedAt": "2026-12-03T04:47:37.000Z"
-    },
-    {
-      "title": "\"현대차그룹, 바뀐 규칙에 맞는 지배구조 설계 필요\"",
-      "source": "머니투데이",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1lZ3A1NnlFNmYyMTZSd0dXVXYwdlZOQ0RoRHBrcW44OTRabFNvU2VoNnNrXzB3NF85T21oVHBxb242UXViMG1hQk1zYnYtaW9Ka2F4a0NSbFZJZ2p4Y3haeUlNS3ctcmN5ajlHLdIBckFVX3lxTFBXOUxsVzJkbzU0NThUWUdIakZWUlQwY0tWN0VSNGJvRjBqSTM0bTVqRHVTYThLYTJ3X3FydUFvUFN3emJ0aHVUcjJjaUIwMmFnd1VLSG1MYVRHYTRkZTlYUGRfcXpXS2wxcWpzSElsMkVCUQ?oc=5",
-      "publishedAt": "2026-12-03T06:32:27.000Z"
-    },
-    {
-      "title": "'최첨단 자동화' 현대차 울산EV공장, '사람'이 먼저였다",
-      "source": "비즈워치",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9yTUhhdUN2RjY5WjFvOEtmQUFNVzVyUjk2Y0lmUXJneWZMZTE3U1RlajVBQjFBX0dWbHozOGsxVzlKOXRaaWtiNmVHbG1UZjdrbENqYmNEQ0l0dGVmNDdBRlIwT2hwSUh1S2p6cw?oc=5",
-      "publishedAt": "2026-12-03T06:00:03.000Z"
-    },
-    {
-      "title": "\"앞뒤 조명 새롭네\"…현대차 더 뉴 싼타페 티저 공개",
-      "source": "한국경제",
-      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBJdTNBZ0txdjBDSUh2SmZBZWMzTTFTUWs5NFI2Uy1ORnlNRDdXc0ZZczNidl9EcVpqT2FPZ1ZaLW9XQzRBbTdHLWlxc1diNFNaR3RfU3dyYzB6Zw?oc=5",
-      "publishedAt": "2026-12-02T23:48:53.000Z"
-    },
-    {
-      "title": "현대차, 30년만에 국내 새공장... 정의선이 울산에서 그리는 미래",
-      "source": "OhmyNews",
-      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9lUFc0cnYyMmZEalZ5dnlIdVlUT0FtSVhKLUJuZmloSE5kZW1fb3hfcl9QWVJWMFFfYUhCSVlTSm1kOXVxTzhIYy1vaUhhRVRzdHMyRjRkNUdMMG45VTg2RzNBLUJsbEtFTUtKUlFQY2xvSEw3ZjI00gF0QVVfeXFMTkdubW1kZS0xX04wMFNkTTlub19uWEM5R2d3THhvaEpPRFFnY0RUZmFwdnozbGpSOHhCZ0VpbHJxWnlUQzg5bk9ycmQtOVVuS2FSR2RGNEFjbS1IQnZiWlRHb2hqTkNPcDRGUWZzRWlib2xCd1Q?oc=5",
-      "publishedAt": "2026-12-03T02:20:00.000Z"
+      "title": "현대차 위기론보다 더 심각한 ‘중국화’",
+      "source": "한겨레",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9xMWZwWGNQUWhqT1VNdWlvNkREbmJyS1l0cG9OWUltZTNWVEc3OHVlNW84RXlyV0RlR1RUOXp0N2ROYUkzQWN2NXV1SUZYbW5Xa3BXRzA1amhJMlFKN0R5ODdsNFpIdjBBbFRGOUhQMHFwQQ?oc=5",
+      "publishedAt": "2026-12-04T05:05:00.000Z"
     }
   ],
   "dart": [],
@@ -147,9 +111,9 @@
   "ownershipWindowDays": 90,
   "marketIndex": {
     "name": "코스피",
-    "clpr": 5518.27,
-    "vs": 169.41,
-    "fltRt": 3.17
+    "clpr": 5241.55,
+    "vs": -276.72,
+    "fltRt": -5.01
   },
   "sources": {
     "price": "data.go.kr 금융위원회_주식시세정보",
@@ -158,7 +122,7 @@
     "ownership": "DART 지분공시 (대량보유·임원주요주주)",
     "marketIndex": "data.go.kr 금융위원회_지수시세정보"
   },
-  "builtAt": "2026-12-04T13:46:12.001Z",
+  "builtAt": "2026-12-07T10:44:10.076Z",
   "archiveDays": 120,
-  "archiveFrom": "20260611"
+  "archiveFrom": "20260612"
 }

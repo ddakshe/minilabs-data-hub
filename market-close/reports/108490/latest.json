@@ -2,37 +2,29 @@
   "code": "108490",
   "name": "로보티즈",
   "market": "KOSDAQ",
-  "basDt": "20261203",
+  "basDt": "20261204",
   "price": {
     "code": "108490",
     "name": "로보티즈",
     "market": "KOSDAQ",
-    "basDt": "20261203",
-    "close": 301500,
-    "vs": 6000,
-    "fltRt": 2.03,
-    "open": 293500,
-    "high": 302500,
-    "low": 291500,
-    "prevClose": 295500,
-    "volume": 262400,
-    "tradeValue": 78050057000,
+    "basDt": "20261204",
+    "close": 265500,
+    "vs": -36000,
+    "fltRt": -11.94,
+    "open": 300000,
+    "high": 300500,
+    "low": 262000,
+    "prevClose": 301500,
+    "volume": 504108,
+    "tradeValue": 139717090250,
     "week52": {
       "low": 158400,
       "high": 405000,
-      "position": 0.5802919708029197,
+      "position": 0.4343065693430657,
       "days": 245,
-      "from": "20251203"
+      "from": "20251204"
     },
     "recent5": [
-      {
-        "basDt": "20261127",
-        "fltRt": 7.84,
-        "open": 294500,
-        "high": 306000,
-        "low": 292500,
-        "close": 302500
-      },
       {
         "basDt": "20261130",
         "fltRt": 0.66,
@@ -64,33 +56,91 @@
         "high": 302500,
         "low": 291500,
         "close": 301500
+      },
+      {
+        "basDt": "20261204",
+        "fltRt": -11.94,
+        "open": 300000,
+        "high": 300500,
+        "low": 262000,
+        "close": 265500
       }
     ],
     "volumeVs20d": {
-      "avg20": 335669,
-      "ratio": 0.78
+      "avg20": 341162,
+      "ratio": 1.48
     },
     "source": {
       "api": "data.go.kr 금융위원회_주식시세정보",
-      "rows": 533,
+      "rows": 531,
       "rows52w": 245
     },
-    "generatedAt": "2026-12-04T13:45:01.616Z"
+    "generatedAt": "2026-12-07T10:43:11.485Z"
   },
   "facts": [
-    "코스닥보다 1.24%p 낮았어요.",
-    "거래량은 20일 평균의 0.8배예요.",
-    "시가보다 8,000원 높게 마감했어요."
+    "코스닥보다 6.02%p 낮았어요.",
+    "거래량은 20일 평균의 1.5배예요.",
+    "시가보다 34,500원 낮게 마감했어요."
   ],
   "news": [
     {
-      "title": "로보티즈, 인건비 찾아 우즈벡 갔는데…모터 조달난에 자동화로 원가 60% 깎은 中 가격경쟁까지",
-      "source": "뉴스퀘스트",
-      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1Tdm85eTF1QnYxc2hSWlkwU21UMVdlT19qUmd5UEE0WFUtVXNvZVdFSG81WU1RbWEwRjF3WGdxVVZmY0JEeFk5aGNjdm14UWdrRnUwNHBHSUxxaVZkQmxHNVgwUTZ2eGJyUmhxeDNmVQ?oc=5",
-      "publishedAt": "2026-12-03T07:03:12.000Z"
+      "title": "무빈, 로보티즈 휴머노이드 학습 데이터 라이브러리에 전신 모션 데이터 공급",
+      "source": "플래텀(Platum)",
+      "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBYUV8wUmE5dThvenRMVXZzc1U4bko5VHJFZmhnQk1xWGs2Ti1oQTVjTFdzZWFkVjBrVWI0ZWtYOEpXeWF1Si1scg?oc=5",
+      "publishedAt": "2026-12-03T23:47:47.000Z"
+    },
+    {
+      "title": "라이다 모션 데이터 무빈, 로보티즈와 휴머노이드 학습용 데이터 MOU",
+      "source": "와우테일",
+      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1tUXppNGNCS0FpaDd2N2VxQXd0dEZRT19uSGtQVzM1bjI0OTB5ZUlmNDFFcmNsWGNsb1RuWHRDVURpXzBCOHFNSXJmZVhYMVk?oc=5",
+      "publishedAt": "2026-12-04T00:41:46.000Z"
+    },
+    {
+      "title": "무빈·로보티즈, 휴머노이드 학습용 3D 모션 데이터 공동 구축",
+      "source": "스타트업엔(StartupN)",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5wdGdlcl9CemJYTm9JRzZrZWNKU1VDa2U3blJmSjFkMExjZEdJVTdUYlRJSE9jQ3IyV3ZyUDlTUkVOSTEwdnVoaTRKcTM2ckI2QWMwUXdWcGlDWmp0d25kMGJfdDB5Y09k0gFsQVVfeXFMT3poOXkzNVZnQTRoM2s3M3VjLThhY2tVUzZXYXNQOUtBQWZlVk9YR2gwWm8zTHR2M1ZFZHBwVzRDWjFhaUphQ19DbkNhTzdUU0FaT2xKNkhSbVBzWjFRZ3BQYU5tNFZqQ0VXc0I5?oc=5",
+      "publishedAt": "2026-12-04T05:46:56.000Z"
+    },
+    {
+      "title": "무빈, 사람의 움직임을 휴머노이드 학습 데이터로…로보티즈와 데이터셋 공동 구축",
+      "source": "벤처스퀘어",
+      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE4zVG1DWUJydnluYW1uWnZkRW5ydUFaZEVpMFJZbi02Y2FVWV94a25JNzM4THFENWxzU3drVFhtMWI1S2E0cU1ocWxRRmpIbGc?oc=5",
+      "publishedAt": "2026-12-04T04:01:00.000Z"
+    },
+    {
+      "title": "무빈·로보티즈, 휴머노이드 학습용 데이터셋 구축 MOU…‘Humanoids 2026’ 동반 참가",
+      "source": "beSUCCESS",
+      "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE9FelBvaEJSbkdjZ3cxVUVKN01fakJ0M0FpNXhaVHVyS2J4U1g0blBqTTVXT2tLWXlER25qb3plMmROZVNKZEE?oc=5",
+      "publishedAt": "2026-12-04T04:30:15.000Z"
+    },
+    {
+      "title": "무빈·로보티즈, 휴머노이드 학습 데이터 공동 구축",
+      "source": "이데일리",
+      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNcnF6RUpZRjhKMS1HclhsNFR6OUtodmc5Zmw3am81TmNIWlpQeVFQUWw2QUNCdzNqNG9PMzB6VzdJVVNPcGpidFQ5LXBZc2pTY252SEZoMTVqWjRDWkxqaWxrVEZsQjgzVzJlSE9yU3FNRGEtZ3ZxdWtMaE9QWFdnSw?oc=5",
+      "publishedAt": "2026-12-04T01:09:18.000Z"
+    },
+    {
+      "title": "사람의 움직임이 '로봇 교과서'로…무빈·로보티즈 '맞손'",
+      "source": "머니투데이",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBJY3ZwNVV5c0pqd3FLYzYtNEVWb19KZXdvODJvamt3UEZieURtc0RsclBxa0I2X3UyemRsS2djeGFXY25Bc2JnNFk2NGx6OTlydklrVkhRMW8wR2VwS29meERjc0xfbnhpX2fSAW9BVV95cUxPUmlQSGR1a0p2V3JmVnJ4ZUZKWWZXR09IQ3E1S2liMVozWWhTUDV4eTByUTN6eFlZb3p6bEhMdURrVjZST0NndUNWTVRDYzJtbzRtZkhOZjBRUGVQSjRSc3B5ejZycnRDN1pYU0hkaG8?oc=5",
+      "publishedAt": "2026-12-04T05:00:00.000Z"
+    },
+    {
+      "title": "코스닥, 6% 낙폭에 710선 위태...레인보우로보틱스, 로보티즈 등 하락",
+      "source": "이코노뉴스",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFA0RnpQOGdieWJfWXFvMF9STEdkNHoyTnlQN2lRSU5rcHB4eVlYaWRyNXhYN1RyMm42d19ZVzlHLVJZMUVtMEc2TWNLT1hoaGRlOTE1Nk1paldIS3otV1VRcjJFUHI2OVcyUXpfcEszRQ?oc=5",
+      "publishedAt": "2026-12-04T12:30:00.000Z"
     }
   ],
-  "dart": [],
+  "dart": [
+    {
+      "title": "임원ㆍ주요주주특정증권등소유상황보고서",
+      "filer": "김세형",
+      "receiptNo": "20261204000656",
+      "date": "20261204",
+      "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261204000656"
+    }
+  ],
   "ownership": [
     {
       "kind": "major",
@@ -115,9 +165,9 @@
   "ownershipWindowDays": 90,
   "marketIndex": {
     "name": "코스닥",
-    "clpr": 756.13,
-    "vs": 23.93,
-    "fltRt": 3.27
+    "clpr": 711.39,
+    "vs": -44.74,
+    "fltRt": -5.92
   },
   "sources": {
     "price": "data.go.kr 금융위원회_주식시세정보",
@@ -126,7 +176,7 @@
     "ownership": "DART 지분공시 (대량보유·임원주요주주)",
     "marketIndex": "data.go.kr 금융위원회_지수시세정보"
   },
-  "builtAt": "2026-12-04T13:46:12.040Z",
+  "builtAt": "2026-12-07T10:44:10.149Z",
   "archiveDays": 120,
-  "archiveFrom": "20260611"
+  "archiveFrom": "20260612"
 }

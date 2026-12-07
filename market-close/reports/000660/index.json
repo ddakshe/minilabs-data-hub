@@ -3,10 +3,18 @@
   "name": "SK하이닉스",
   "market": "KOSPI",
   "retainDays": 120,
-  "firstBasDt": "20260611",
-  "lastBasDt": "20261203",
+  "firstBasDt": "20260612",
+  "lastBasDt": "20261204",
   "count": 120,
   "days": [
+    {
+      "basDt": "20261204",
+      "close": 1253000,
+      "fltRt": -6.28,
+      "headline": "코스피보다 1.27%p 낮았어요.",
+      "newsCount": 6,
+      "dartCount": 0
+    },
     {
       "basDt": "20261203",
       "close": 1337000,
@@ -1021,16 +1029,7 @@
       "newsCount": 0,
       "dartCount": 0,
       "priceOnly": true
-    },
-    {
-      "basDt": "20260611",
-      "close": 2101000,
-      "fltRt": 2.59,
-      "headline": "시가 1,975,000원보다 126,000원 높게 마감했어요.",
-      "newsCount": 0,
-      "dartCount": 0,
-      "priceOnly": true
     }
   ],
-  "updatedAt": "2026-12-04T13:46:11.984Z"
+  "updatedAt": "2026-12-07T10:44:10.043Z"
 }

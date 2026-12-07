@@ -1,0 +1,128 @@
+{
+  "code": "005380",
+  "name": "현대차",
+  "market": "KOSPI",
+  "basDt": "20261204",
+  "price": {
+    "code": "005380",
+    "name": "현대차",
+    "market": "KOSPI",
+    "basDt": "20261204",
+    "close": 269500,
+    "vs": -10500,
+    "fltRt": -3.75,
+    "open": 292500,
+    "high": 296000,
+    "low": 267000,
+    "prevClose": 280000,
+    "volume": 853814,
+    "tradeValue": 238439914750,
+    "week52": {
+      "low": 247500,
+      "high": 750000,
+      "position": 0.04378109452736319,
+      "days": 245,
+      "from": "20251204"
+    },
+    "recent5": [
+      {
+        "basDt": "20261130",
+        "fltRt": 4.83,
+        "open": 273500,
+        "high": 282500,
+        "low": 273500,
+        "close": 282000
+      },
+      {
+        "basDt": "20261201",
+        "fltRt": -0.71,
+        "open": 279500,
+        "high": 283500,
+        "low": 277000,
+        "close": 280000
+      },
+      {
+        "basDt": "20261202",
+        "fltRt": -2.32,
+        "open": 281000,
+        "high": 284000,
+        "low": 269000,
+        "close": 273500
+      },
+      {
+        "basDt": "20261203",
+        "fltRt": 2.38,
+        "open": 273000,
+        "high": 282500,
+        "low": 271500,
+        "close": 280000
+      },
+      {
+        "basDt": "20261204",
+        "fltRt": -3.75,
+        "open": 292500,
+        "high": 296000,
+        "low": 267000,
+        "close": 269500
+      }
+    ],
+    "volumeVs20d": {
+      "avg20": 467626,
+      "ratio": 1.83
+    },
+    "source": {
+      "api": "data.go.kr 금융위원회_주식시세정보",
+      "rows": 531,
+      "rows52w": 245
+    },
+    "generatedAt": "2026-12-07T10:42:40.821Z"
+  },
+  "facts": [
+    "코스피보다 1.26%p 높았어요.",
+    "거래량은 20일 평균의 1.8배예요.",
+    "시가보다 23,000원 낮게 마감했어요."
+  ],
+  "news": [
+    {
+      "title": "[단독] 현대차 자율주행차, 임시운행허가 지연",
+      "source": "MTN 머니투데이방송",
+      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE55VFdEcmp3anRvTHlpUndNbFpYb29SU094ZUR5Zmg4SEZ3NFM0ckpaelVBMkFyWGwtUGRkRzRxeG8tTnRMV0ZGazN2YmM4OWszZEFrYjE5cU50bWNwN2gw?oc=5",
+      "publishedAt": "2026-12-04T02:39:12.000Z"
+    },
+    {
+      "title": "현대차 위기론보다 더 심각한 ‘중국화’",
+      "source": "한겨레",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9xMWZwWGNQUWhqT1VNdWlvNkREbmJyS1l0cG9OWUltZTNWVEc3OHVlNW84RXlyV0RlR1RUOXp0N2ROYUkzQWN2NXV1SUZYbW5Xa3BXRzA1amhJMlFKN0R5ODdsNFpIdjBBbFRGOUhQMHFwQQ?oc=5",
+      "publishedAt": "2026-12-04T05:05:00.000Z"
+    }
+  ],
+  "dart": [],
+  "ownership": [
+    {
+      "kind": "major",
+      "date": "20261130",
+      "holder": "현대모비스",
+      "ratio": 30.86,
+      "ratioChange": 0.19,
+      "reason": "특별관계 해소",
+      "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261130001504"
+    }
+  ],
+  "ownershipWindowDays": 90,
+  "marketIndex": {
+    "name": "코스피",
+    "clpr": 5241.55,
+    "vs": -276.72,
+    "fltRt": -5.01
+  },
+  "sources": {
+    "price": "data.go.kr 금융위원회_주식시세정보",
+    "news": "구글 뉴스 RSS",
+    "dart": "DART OpenAPI",
+    "ownership": "DART 지분공시 (대량보유·임원주요주주)",
+    "marketIndex": "data.go.kr 금융위원회_지수시세정보"
+  },
+  "builtAt": "2026-12-07T10:44:10.076Z",
+  "archiveDays": 120,
+  "archiveFrom": "20260612"
+}

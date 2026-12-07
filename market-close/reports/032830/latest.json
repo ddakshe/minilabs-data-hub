@@ -2,37 +2,29 @@
   "code": "032830",
   "name": "삼성생명",
   "market": "KOSPI",
-  "basDt": "20261203",
+  "basDt": "20261204",
   "price": {
     "code": "032830",
     "name": "삼성생명",
     "market": "KOSPI",
-    "basDt": "20261203",
-    "close": 280000,
-    "vs": 0,
-    "fltRt": 0,
-    "open": 279000,
-    "high": 285000,
-    "low": 277000,
+    "basDt": "20261204",
+    "close": 271000,
+    "vs": -9000,
+    "fltRt": -3.21,
+    "open": 281500,
+    "high": 287000,
+    "low": 270000,
     "prevClose": 280000,
-    "volume": 299448,
-    "tradeValue": 84349810500,
+    "volume": 328182,
+    "tradeValue": 91080122000,
     "week52": {
       "low": 151700,
       "high": 497000,
-      "position": 0.3715609614827686,
+      "position": 0.3454966695626991,
       "days": 245,
-      "from": "20251203"
+      "from": "20251204"
     },
     "recent5": [
-      {
-        "basDt": "20261127",
-        "fltRt": 5.13,
-        "open": 223000,
-        "high": 237000,
-        "low": 218000,
-        "close": 235500
-      },
       {
         "basDt": "20261130",
         "fltRt": 11.04,
@@ -64,54 +56,80 @@
         "high": 285000,
         "low": 277000,
         "close": 280000
+      },
+      {
+        "basDt": "20261204",
+        "fltRt": -3.21,
+        "open": 281500,
+        "high": 287000,
+        "low": 270000,
+        "close": 271000
       }
     ],
     "volumeVs20d": {
-      "avg20": 284965,
-      "ratio": 1.05
+      "avg20": 289320,
+      "ratio": 1.13
     },
     "source": {
       "api": "data.go.kr 금융위원회_주식시세정보",
-      "rows": 533,
+      "rows": 531,
       "rows52w": 245
     },
-    "generatedAt": "2026-12-04T13:44:34.470Z"
+    "generatedAt": "2026-12-07T10:42:43.393Z"
   },
   "facts": [
-    "코스피보다 3.17%p 낮았어요.",
+    "코스피보다 1.8%p 높았어요.",
     "거래량은 20일 평균의 1.1배예요.",
-    "시가보다 1,000원 높게 마감했어요."
+    "시가보다 10,500원 낮게 마감했어요."
   ],
   "news": [
     {
-      "title": "삼전 배당 잭팟에 뒤집힌 금융 대장주···삼성생명 몸값 어디까지",
-      "source": "뉴스웨이",
-      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE12bDEzLVppTkpMS2JtQjNuZm5jdDJyUFlmQ29LLXpFazRMNVVCbUJRTTZLWl9tYU1VQ1NvQzVsWWw3b1R0UDVBbVpudjNjdWZFQ0lObkpVQTBIWENlc3FkUW40dlpYTjlqTmc?oc=5",
-      "publishedAt": "2026-12-03T05:17:09.000Z"
+      "title": "이명관 19점 맹활약…우리은행, 삼성생명 격파",
+      "source": "연합뉴스TV",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBsN3VubWN6bW1oTU5pdVZRUE1NOFBUd1lfRFpxMXdpNFlvRUtNcHZ3bjBOcTRDZWF5RWxNTEZuX1NvT1JqYVNYRW83c05OdEI3WDloM2xSLWlaUWhNeXllV1MxN2IxNms?oc=5",
+      "publishedAt": "2026-12-04T14:43:00.000Z"
     },
     {
-      "title": "재부청도군향우회 김장수 회장·삼성생명 이일종 씨 부부, 발달장애인 위한 따뜻한 동행",
-      "source": "복지TV부울경방송",
-      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFB2YS15OHJ1UWhLZnhHMG9ybUc5emNJXy1NbXlnYm1iV245UmNybjlVdlNOemZUYzJZYlVFYnh1czd2R0FKdjFBeHBseEFTcGZTSzExUjZfaVdpbXJodE9kLVJCdHU5Z05u?oc=5",
-      "publishedAt": "2026-12-03T09:12:12.000Z"
+      "title": "[AI프리뷰] 4일 WKBL 용인 삼성생명-우리은행전, 강이슬 복귀한 우리은행 기세 올릴까",
+      "source": "뉴스핌",
+      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBoVURNNmxoRHROaWFQakpIdE1WbGsyY3Y3NXdpdmlScGYyZTJiQXN2ZGxsd1hzajNYU2pqVExla3FOeGdpYmF3aU9yRUd5YTNKbEZIdEpXVV9LNHN1?oc=5",
+      "publishedAt": "2026-12-04T00:00:00.000Z"
     },
     {
-      "title": "[마감분석] 삼성생명 28만원 보합 마감 확인된 호재 악재 부재",
-      "source": "شبكة تواصل الإخبارية",
-      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1BZm5yZGotZDc4T1QzYy00NkFCSmNJTlR2c1RMVkNLMmE0blpfd1JpRVhLZDJLTWRFNDA1SHl1STZEZUVDWGppelFlSnBRNHZHQ2Zr?oc=5",
-      "publishedAt": "2026-12-03T11:45:03.000Z"
+      "title": "우리은행, 삼성생명 완파하고 2위로 끌어내려…이명관 19점",
+      "source": "연합뉴스",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9rQl9xYkZ3TXZEUjhVOGlIaHdCSzROZ2NGbnNDUEJNNVA0OUcyeE9yeVBGdW5rV1NHSl9UTzRiWGV1Ni15bVB3ZUNtZjJ2MG90b2tVUmJvb2Q4dkXSAWBBVV95cUxOSEQ2ckNJQWU0Z1FOSXhHb0Vqc0dOR0ZoRVZsSDZmM1VvUFhldU8tT3lSazZiVktEc2J1MHpIU0V4NUVwN2o0TkxJazVLeWMtZmVKX2Ywc2xzN3BPSUVqSDk?oc=5",
+      "publishedAt": "2026-12-04T12:04:42.000Z"
     },
     {
-      "title": "[특징주] 삼성생명 장중 소폭 내림세 27만원대 거래",
-      "source": "شبكة تواصل الإخبارية",
-      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9UWm12a1hBa1B5UnRsMUVaaUFyM1NwZXNsc1M3enVxWklka3ZXZi1YRjJKV3REcFlYcGQwaGxHeHNZNUFWWl9ybml2VEx6cTREU2Fj?oc=5",
-      "publishedAt": "2026-12-03T01:23:02.000Z"
+      "title": "[AI그래픽] 4일 WKBL 삼성생명-우리은행전 기록, 우리은행 3점슛 성공률 41.9% 압도",
+      "source": "뉴스핌",
+      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1EZTg2LWExUTVjRW80dlZuVzVGNGRTd1lHMnNMaUg1bGxjbGJiNlJDaW1qeUV6MlRXdFBmVklCM3RqNHJQSktjYU9LQzFjdDY4bjN3UmRTS3BuSldt?oc=5",
+      "publishedAt": "2026-12-04T14:27:00.000Z"
     },
     {
-      "title": "삼성전자 반도체 호실적 나비효과… 삼성생명·화재 밸류업 언제쯤",
-      "source": "IT조선",
-      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1FUEhLYllfTWVnM2RKOFVMbUZNUzdJcFJYaHFLZW5zaFdaQU15YzJSOGR4alhfMlVFWmJodWxITnlsX2hGZVF0eEdkaFdqRmVMaHBaam1ueUpXZ3B3d0ZFaHc2eEtFdEZhMC02ZnY1eGjSAXRBVV95cUxPVFRQQ1BQQkh6MkQyQk1mQzh6YlM2ejE1eFVMUnNkNjdibC11NDg4THdZMktibnIzbTZnQTVPSUZFSjJwR0hpVnN5a2hrMjRadDJVWU1QSklHTHIyejNmYUJrOGZyaFRVdThqZUkzWmlIdm12Zg?oc=5",
-      "publishedAt": "2026-12-02T21:10:00.000Z"
+      "title": "여자농구 우리은행, 삼성생명에 77-58 승리…4연패 뒤 2연승",
+      "source": "뉴스1",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFA4dTBiRC1MXzBLQUtSQUZQcWZfZW50ZFlCbHZtb3F5dEREamZnUG9La3phZzZBQWFDZmRCTDlyXzZFWGF4TGJuWHR4NjNkcXVGQmN0NExMaHhRZw?oc=5",
+      "publishedAt": "2026-12-04T12:38:23.000Z"
+    },
+    {
+      "title": "[단독] '안정성' 내건 삼성생명 퇴직연금, 넉 달 만에 25% 손실",
+      "source": "세이프타임즈",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1QZndaNFhYZVlTcnBjb01FZERGYS1xdVJyVV9pOVZzVTBOSDdCM2lFZ3JlczVZUGxHY05Oem5fX1Z3OXE2NUx5WEFleWplSXJUeWVlQzhqNWZzbVBFazNiWUo1RUJaanFNSm5QQnlZNNIBc0FVX3lxTE9vTm1XMFFWSU5pRVZTSnhSa1VJSnZlZmpUdEhUdUJ1bEk4UDNTRTdBVG9WOFV3SkRONy0zZGRzSkRXQ2ludkliUWxxSmRob09yVHpnUmpXaTdHUGlnUmRqc2dzellNWFhSM01TYl9LZGs2YnM?oc=5",
+      "publishedAt": "2026-12-04T02:20:59.000Z"
+    },
+    {
+      "title": "[AI상보] '이명관 19점' 우리은행, 삼성생명 77-58 완파…2연승 단독 4위",
+      "source": "뉴스핌",
+      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9pZnRfZF9pUm1tMFp5SzUwNHFZZnV2SFJwR0M0ZDRNLXNORV9OT0tJOHFoYWNQd204UkQwMllzaTcyWFpua1A5dmZtUkxiWmNzdkl3akx1a0ZCd20y?oc=5",
+      "publishedAt": "2026-12-04T13:03:00.000Z"
+    },
+    {
+      "title": "[웜업터뷰] 헌팅에 강한 삼성생명, 하상윤 감독 ＂모모나로 강이슬 헌팅한다＂",
+      "source": "점프볼",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1KR1hMU3RjY1ZhWXpidGJyZm1Wd1FqUUthOXViMDZIeVJ3TW5LVUpVUjNGZlJUZ0gxQURhQno5OFpzdW4xbUdXNjRYYW9EekZ0b2ViaFFJMW1mcE81RlZTWlN1eU1UTG05ZEdHdS1EbUk?oc=5",
+      "publishedAt": "2026-12-04T08:41:12.000Z"
     }
   ],
   "dart": [],
@@ -138,9 +156,9 @@
   "ownershipWindowDays": 90,
   "marketIndex": {
     "name": "코스피",
-    "clpr": 5518.27,
-    "vs": 169.41,
-    "fltRt": 3.17
+    "clpr": 5241.55,
+    "vs": -276.72,
+    "fltRt": -5.01
   },
   "sources": {
     "price": "data.go.kr 금융위원회_주식시세정보",
@@ -149,7 +167,7 @@
     "ownership": "DART 지분공시 (대량보유·임원주요주주)",
     "marketIndex": "data.go.kr 금융위원회_지수시세정보"
   },
-  "builtAt": "2026-12-04T13:46:12.005Z",
+  "builtAt": "2026-12-07T10:44:10.083Z",
   "archiveDays": 120,
-  "archiveFrom": "20260611"
+  "archiveFrom": "20260612"
 }

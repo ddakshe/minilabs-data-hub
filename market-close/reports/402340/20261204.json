@@ -1,0 +1,132 @@
+{
+  "code": "402340",
+  "name": "SK스퀘어",
+  "market": "KOSPI",
+  "basDt": "20261204",
+  "price": {
+    "code": "402340",
+    "name": "SK스퀘어",
+    "market": "KOSPI",
+    "basDt": "20261204",
+    "close": 793000,
+    "vs": -58000,
+    "fltRt": -6.82,
+    "open": 873000,
+    "high": 902000,
+    "low": 787000,
+    "prevClose": 851000,
+    "volume": 748720,
+    "tradeValue": 634352971500,
+    "week52": {
+      "low": 281000,
+      "high": 1970000,
+      "position": 0.30313795145056244,
+      "days": 245,
+      "from": "20251204"
+    },
+    "recent5": [
+      {
+        "basDt": "20261130",
+        "fltRt": 12.08,
+        "open": 710000,
+        "high": 775500,
+        "low": 696000,
+        "close": 770000
+      },
+      {
+        "basDt": "20261201",
+        "fltRt": 4.55,
+        "open": 786000,
+        "high": 823000,
+        "low": 770000,
+        "close": 805000
+      },
+      {
+        "basDt": "20261202",
+        "fltRt": 3.85,
+        "open": 845000,
+        "high": 866000,
+        "low": 830000,
+        "close": 836000
+      },
+      {
+        "basDt": "20261203",
+        "fltRt": 1.79,
+        "open": 826000,
+        "high": 868000,
+        "low": 825000,
+        "close": 851000
+      },
+      {
+        "basDt": "20261204",
+        "fltRt": -6.82,
+        "open": 873000,
+        "high": 902000,
+        "low": 787000,
+        "close": 793000
+      }
+    ],
+    "volumeVs20d": {
+      "avg20": 652518,
+      "ratio": 1.15
+    },
+    "source": {
+      "api": "data.go.kr 금융위원회_주식시세정보",
+      "rows": 531,
+      "rows52w": 245
+    },
+    "generatedAt": "2026-12-07T10:42:30.746Z"
+  },
+  "facts": [
+    "코스피보다 1.81%p 낮았어요.",
+    "거래량은 20일 평균의 1.1배예요.",
+    "시가보다 80,000원 낮게 마감했어요."
+  ],
+  "news": [
+    {
+      "title": "SK스퀘어, 11번가 재매각설에 \"미확정\"…성장방안 검토 [공시pick]",
+      "source": "조세일보",
+      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBuVFR3VHNfRk51NC1nVUpaY2o3U0dNR2xXRWo1cVgwVmh2ckxhYVdzYUZESUlyN2lQZ3lTV3ZTT18tekhUdDRrWFhPLVJvQ1RBbzU5MFUwYXBEdl9sdVpF?oc=5",
+      "publishedAt": "2026-12-04T07:36:17.000Z"
+    },
+    {
+      "title": "SK하이닉스 140만원 돌파…코스피 장 초반 5600선 회복",
+      "source": "비즈워치",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5fWjZpckZuUnhtbWVaLXB0OWhLam9qZ2QyNUVrTzFaT2o5UUNmdjdrWWxnY1B1U0JTOFFsZ3BvcUY2LURYdkF0Vm82S2tHZmxaRUxZQmFqczhJRzVrTjd2RHVlcHZpejQyZEE?oc=5",
+      "publishedAt": "2026-12-04T00:53:02.000Z"
+    },
+    {
+      "title": "SK스퀘어 79만 3000원 마감, 전일 대비 6.82% 하락",
+      "source": "شبكة تواصل الإخبارية",
+      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1pbVlzdHNNdFNkWTN6ZjFVT0xrOERaY0ZJSGdnY2pBbVJubjJPV3BSQ0hILVZOM01YcnNUU2Fwakp5NVdFOGYtZW9zOVRKSmRSTmhZ?oc=5",
+      "publishedAt": "2026-12-04T07:46:02.000Z"
+    }
+  ],
+  "dart": [
+    {
+      "title": "풍문또는보도에대한해명(미확정)(자회사의 주요경영사항)              ",
+      "filer": "SK스퀘어",
+      "receiptNo": "20261204800157",
+      "date": "20261204",
+      "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261204800157"
+    }
+  ],
+  "ownership": [],
+  "ownershipWindowDays": 90,
+  "marketIndex": {
+    "name": "코스피",
+    "clpr": 5241.55,
+    "vs": -276.72,
+    "fltRt": -5.01
+  },
+  "sources": {
+    "price": "data.go.kr 금융위원회_주식시세정보",
+    "news": "구글 뉴스 RSS",
+    "dart": "DART OpenAPI",
+    "ownership": "DART 지분공시 (대량보유·임원주요주주)",
+    "marketIndex": "data.go.kr 금융위원회_지수시세정보"
+  },
+  "builtAt": "2026-12-07T10:44:10.049Z",
+  "archiveDays": 120,
+  "archiveFrom": "20260612"
+}
