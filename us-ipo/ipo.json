@@ -1,13 +1,13 @@
 {
-  "generatedAt": "2026-12-07T00:00:00Z",
+  "generatedAt": "2026-12-08T00:00:00Z",
   "source": "SEC EDGAR",
   "sourceUrl": "https://www.sec.gov/edgar",
-  "usdKrw": 1319.85,
+  "usdKrw": 1312.32,
   "listed": [
     {
       "cik": "0002137779",
       "name": "Research Alliance Corp V",
-      "ticker": null,
+      "ticker": "RACV",
       "exchange": "나스닥",
       "offerPrice": 10.0,
       "priceBandLow": null,
@@ -126,6 +126,71 @@
     }
   ],
   "upcoming": [
+    {
+      "cik": "0002160422",
+      "name": "Kartoon Studios Acquisition Corp",
+      "ticker": "KACQ",
+      "filedAt": "2026-12-07",
+      "isSpac": true,
+      "sic": "6770",
+      "industry": "SPAC",
+      "financials": null,
+      "secUrl": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0002160422&type=S-1"
+    },
+    {
+      "cik": "0002093536",
+      "name": "Arxis, Inc.",
+      "ticker": "ARXS",
+      "filedAt": "2026-12-07",
+      "isSpac": false,
+      "sic": "3728",
+      "industry": "제조",
+      "financials": {
+        "fiscalEnd": "2025-12-31",
+        "revenue": 1591020000,
+        "netIncome": 45989000,
+        "assets": 6596434000
+      },
+      "secUrl": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0002093536&type=S-1"
+    },
+    {
+      "cik": "0002155673",
+      "name": "Cashlin",
+      "ticker": null,
+      "filedAt": "2026-12-07",
+      "isSpac": false,
+      "sic": "7372",
+      "industry": "소프트웨어·IT",
+      "financials": null,
+      "secUrl": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0002155673&type=S-1"
+    },
+    {
+      "cik": "0002065636",
+      "name": "SOLV Energy, Inc.",
+      "ticker": "MWH",
+      "filedAt": "2026-12-07",
+      "isSpac": false,
+      "sic": "1600",
+      "industry": "건설",
+      "financials": null,
+      "secUrl": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0002065636&type=S-1"
+    },
+    {
+      "cik": "0002064307",
+      "name": "ContextLogic Holdings Inc.",
+      "ticker": "LOGC",
+      "filedAt": "2026-12-07",
+      "isSpac": false,
+      "sic": "1400",
+      "industry": "광업·자원",
+      "financials": {
+        "fiscalEnd": "2025-12-31",
+        "revenue": 0,
+        "netIncome": -23000000,
+        "assets": 218000000
+      },
+      "secUrl": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0002064307&type=S-1"
+    },
     {
       "cik": "0002107904",
       "name": "LIBERTYSTREAM INFRASTRUCTURE PARTNERS INC.",
@@ -479,17 +544,6 @@
       "secUrl": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0002135148&type=S-1"
     },
     {
-      "cik": "0002160422",
-      "name": "Kartoon Studios Acquisition Corp",
-      "ticker": "KACQ",
-      "filedAt": "2026-11-25",
-      "isSpac": true,
-      "sic": "6770",
-      "industry": "SPAC",
-      "financials": null,
-      "secUrl": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0002160422&type=S-1"
-    },
-    {
       "cik": "0002158099",
       "name": "Compute AI Acquisition Corp.",
       "ticker": "AICP",
@@ -683,22 +737,6 @@
         "assets": 36170124
       },
       "secUrl": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001895249&type=S-1"
-    },
-    {
-      "cik": "0002064307",
-      "name": "ContextLogic Holdings Inc.",
-      "ticker": "LOGC",
-      "filedAt": "2026-11-20",
-      "isSpac": false,
-      "sic": "1400",
-      "industry": "광업·자원",
-      "financials": {
-        "fiscalEnd": "2025-12-31",
-        "revenue": 0,
-        "netIncome": -23000000,
-        "assets": 218000000
-      },
-      "secUrl": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0002064307&type=S-1"
     },
     {
       "cik": "0002133037",
@@ -1672,17 +1710,6 @@
       "secUrl": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0002136571&type=S-1"
     },
     {
-      "cik": "0002155673",
-      "name": "Cashlin",
-      "ticker": null,
-      "filedAt": "2026-10-15",
-      "isSpac": false,
-      "sic": null,
-      "industry": "기타",
-      "financials": null,
-      "secUrl": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0002155673&type=S-1"
-    },
-    {
       "cik": "0002138170",
       "name": "Spring Valley Acquisition Corp. V",
       "ticker": null,
@@ -1752,22 +1779,6 @@
       "industry": "기타",
       "financials": null,
       "secUrl": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0002156779&type=S-1"
-    },
-    {
-      "cik": "0002093536",
-      "name": "Arxis, Inc.",
-      "ticker": "ARXS",
-      "filedAt": "2026-10-13",
-      "isSpac": false,
-      "sic": "3728",
-      "industry": "제조",
-      "financials": {
-        "fiscalEnd": "2025-12-31",
-        "revenue": 1591020000,
-        "netIncome": 45989000,
-        "assets": 6596434000
-      },
-      "secUrl": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0002093536&type=S-1"
     },
     {
       "cik": "0001834868",
@@ -2616,49 +2627,6 @@
       "industry": "금융·부동산",
       "financials": null,
       "secUrl": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0002080215&type=S-1"
-    },
-    {
-      "cik": "0002104277",
-      "name": "Holtec Nuclear Corp",
-      "ticker": null,
-      "filedAt": "2026-09-08",
-      "isSpac": false,
-      "sic": "1700",
-      "industry": "건설",
-      "financials": null,
-      "secUrl": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0002104277&type=S-1"
-    },
-    {
-      "cik": "0001736243",
-      "name": "Acurx Pharmaceuticals, Inc.",
-      "ticker": "ACXP",
-      "filedAt": "2026-09-08",
-      "isSpac": false,
-      "sic": "2834",
-      "industry": "제약·바이오",
-      "financials": {
-        "fiscalEnd": "2025-12-31",
-        "revenue": null,
-        "netIncome": -7966538,
-        "assets": 7689535
-      },
-      "secUrl": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001736243&type=S-1"
-    },
-    {
-      "cik": "0001896212",
-      "name": "CDT Equity Inc.",
-      "ticker": "CDT",
-      "filedAt": "2026-09-08",
-      "isSpac": false,
-      "sic": "2834",
-      "industry": "제약·바이오",
-      "financials": {
-        "fiscalEnd": "2025-12-31",
-        "revenue": null,
-        "netIncome": -39224000,
-        "assets": 5650000
-      },
-      "secUrl": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001896212&type=S-1"
     }
   ]
 }
