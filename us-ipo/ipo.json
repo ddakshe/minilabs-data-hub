@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-09T00:00:00Z",
+  "generatedAt": "2026-12-10T00:00:00Z",
   "source": "SEC EDGAR",
   "sourceUrl": "https://www.sec.gov/edgar",
-  "usdKrw": 1318.96,
+  "usdKrw": 1319.41,
   "listed": [
     {
       "cik": "0002137779",
@@ -127,6 +127,55 @@
   ],
   "upcoming": [
     {
+      "cik": "0002135148",
+      "name": "Kalohexis, Inc.",
+      "ticker": null,
+      "filedAt": "2026-12-09",
+      "isSpac": false,
+      "sic": "2834",
+      "industry": "제약·바이오",
+      "financials": null,
+      "secUrl": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0002135148&type=S-1"
+    },
+    {
+      "cik": "0002163649",
+      "name": "Judys Acquisition",
+      "ticker": null,
+      "filedAt": "2026-12-09",
+      "isSpac": true,
+      "sic": null,
+      "industry": "기타",
+      "financials": null,
+      "secUrl": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0002163649&type=S-1"
+    },
+    {
+      "cik": "0002032341",
+      "name": "CYABRA, INC.",
+      "ticker": "CYAB",
+      "filedAt": "2026-12-09",
+      "isSpac": false,
+      "sic": "7372",
+      "industry": "소프트웨어·IT",
+      "financials": {
+        "fiscalEnd": "2025-12-31",
+        "revenue": 5707000,
+        "netIncome": -156348,
+        "assets": 1458000
+      },
+      "secUrl": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0002032341&type=S-1"
+    },
+    {
+      "cik": "0001795851",
+      "name": "Stewards, Inc.",
+      "ticker": "SWRD",
+      "filedAt": "2026-12-09",
+      "isSpac": false,
+      "sic": "6153",
+      "industry": "금융·부동산",
+      "financials": null,
+      "secUrl": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001795851&type=S-1"
+    },
+    {
       "cik": "0002107904",
       "name": "LIBERTYSTREAM INFRASTRUCTURE PARTNERS INC.",
       "ticker": "LSTM",
@@ -168,6 +217,17 @@
         "assets": 4635319
       },
       "secUrl": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001527352&type=S-1"
+    },
+    {
+      "cik": "0002081284",
+      "name": "CPL Biopharma, Inc. NY",
+      "ticker": null,
+      "filedAt": "2026-12-08",
+      "isSpac": false,
+      "sic": null,
+      "industry": "기타",
+      "financials": null,
+      "secUrl": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0002081284&type=S-1"
     },
     {
       "cik": "0002160422",
@@ -552,28 +612,6 @@
         "assets": 8353000
       },
       "secUrl": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0002093101&type=S-1"
-    },
-    {
-      "cik": "0001795851",
-      "name": "Stewards, Inc.",
-      "ticker": "SWRD",
-      "filedAt": "2026-11-27",
-      "isSpac": false,
-      "sic": "6153",
-      "industry": "금융·부동산",
-      "financials": null,
-      "secUrl": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001795851&type=S-1"
-    },
-    {
-      "cik": "0002135148",
-      "name": "Kalohexis, Inc.",
-      "ticker": null,
-      "filedAt": "2026-11-25",
-      "isSpac": false,
-      "sic": "2834",
-      "industry": "제약·바이오",
-      "financials": null,
-      "secUrl": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0002135148&type=S-1"
     },
     {
       "cik": "0002158099",
@@ -1123,9 +1161,9 @@
       "name": "Blue Laser Fusion, Inc.",
       "ticker": null,
       "filedAt": "2026-11-09",
-      "isSpac": true,
-      "sic": "6770",
-      "industry": "SPAC",
+      "isSpac": false,
+      "sic": "8731",
+      "industry": "제약·바이오",
       "financials": {
         "fiscalEnd": "2025-12-31",
         "revenue": 56000,
@@ -1824,17 +1862,6 @@
       "secUrl": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0002141983&type=S-1"
     },
     {
-      "cik": "0002131124",
-      "name": "Elevation Acquisition Group Inc.",
-      "ticker": "ELEV",
-      "filedAt": "2026-10-09",
-      "isSpac": true,
-      "sic": "6770",
-      "industry": "SPAC",
-      "financials": null,
-      "secUrl": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0002131124&type=S-1"
-    },
-    {
       "cik": "0002143850",
       "name": "CITY THERAPEUTICS, INC.",
       "ticker": "CTY",
@@ -1844,6 +1871,17 @@
       "industry": "제약·바이오",
       "financials": null,
       "secUrl": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0002143850&type=S-1"
+    },
+    {
+      "cik": "0002131124",
+      "name": "Elevation Acquisition Group Inc.",
+      "ticker": "ELEV",
+      "filedAt": "2026-10-09",
+      "isSpac": true,
+      "sic": "6770",
+      "industry": "SPAC",
+      "financials": null,
+      "secUrl": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0002131124&type=S-1"
     },
     {
       "cik": "0002142855",
@@ -1888,22 +1926,6 @@
       "industry": "제조",
       "financials": null,
       "secUrl": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0002141616&type=S-1"
-    },
-    {
-      "cik": "0002032341",
-      "name": "CYABRA, INC.",
-      "ticker": "CYAB",
-      "filedAt": "2026-10-08",
-      "isSpac": false,
-      "sic": "7372",
-      "industry": "소프트웨어·IT",
-      "financials": {
-        "fiscalEnd": "2025-12-31",
-        "revenue": 5707000,
-        "netIncome": -156348,
-        "assets": 1458000
-      },
-      "secUrl": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0002032341&type=S-1"
     },
     {
       "cik": "0002132065",
