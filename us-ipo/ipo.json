@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-11T00:00:00Z",
+  "generatedAt": "2026-12-12T00:00:00Z",
   "source": "SEC EDGAR",
   "sourceUrl": "https://www.sec.gov/edgar",
-  "usdKrw": 1322.24,
+  "usdKrw": 1325.5,
   "listed": [
     {
       "cik": "0002137779",
@@ -127,6 +127,17 @@
   ],
   "upcoming": [
     {
+      "cik": "0002140589",
+      "name": "Laris Growth Acquisition Corp.",
+      "ticker": "LARS",
+      "filedAt": "2026-12-11",
+      "isSpac": true,
+      "sic": "6770",
+      "industry": "SPAC",
+      "financials": null,
+      "secUrl": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0002140589&type=S-1"
+    },
+    {
       "cik": "0002049977",
       "name": "Starton Holdings, Inc.",
       "ticker": null,
@@ -136,6 +147,66 @@
       "industry": "제약·바이오",
       "financials": null,
       "secUrl": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0002049977&type=S-1"
+    },
+    {
+      "cik": "0002162540",
+      "name": "American Barrick Gold Corp",
+      "ticker": "ABGC",
+      "filedAt": "2026-12-11",
+      "isSpac": false,
+      "sic": "1040",
+      "industry": "광업·자원",
+      "financials": null,
+      "secUrl": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0002162540&type=S-1"
+    },
+    {
+      "cik": "0002045151",
+      "name": "Tailored Brands, Inc.   DE",
+      "ticker": null,
+      "filedAt": "2026-12-11",
+      "isSpac": false,
+      "sic": "5600",
+      "industry": "유통·소매",
+      "financials": null,
+      "secUrl": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0002045151&type=S-1"
+    },
+    {
+      "cik": "0001554818",
+      "name": "AUDDIA INC.",
+      "ticker": "AUUD",
+      "filedAt": "2026-12-11",
+      "isSpac": false,
+      "sic": "7374",
+      "industry": "소프트웨어·IT",
+      "financials": {
+        "fiscalEnd": "2025-12-31",
+        "revenue": 0,
+        "netIncome": -7693197,
+        "assets": 5202455
+      },
+      "secUrl": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001554818&type=S-1"
+    },
+    {
+      "cik": "0002158764",
+      "name": "Ja-Lika Corp",
+      "ticker": null,
+      "filedAt": "2026-12-11",
+      "isSpac": false,
+      "sic": "7371",
+      "industry": "소프트웨어·IT",
+      "financials": null,
+      "secUrl": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0002158764&type=S-1"
+    },
+    {
+      "cik": "0002168935",
+      "name": "KeySavings Bancorp, Inc.",
+      "ticker": null,
+      "filedAt": "2026-12-11",
+      "isSpac": false,
+      "sic": null,
+      "industry": "기타",
+      "financials": null,
+      "secUrl": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0002168935&type=S-1"
     },
     {
       "cik": "0002135148",
@@ -591,22 +662,6 @@
       "industry": "SPAC",
       "financials": null,
       "secUrl": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0002152050&type=S-1"
-    },
-    {
-      "cik": "0001554818",
-      "name": "AUDDIA INC.",
-      "ticker": "AUUD",
-      "filedAt": "2026-11-27",
-      "isSpac": false,
-      "sic": "7374",
-      "industry": "소프트웨어·IT",
-      "financials": {
-        "fiscalEnd": "2025-12-31",
-        "revenue": 0,
-        "netIncome": -7693197,
-        "assets": 5202455
-      },
-      "secUrl": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001554818&type=S-1"
     },
     {
       "cik": "0002093101",
@@ -1092,17 +1147,6 @@
       "secUrl": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0002113640&type=S-1"
     },
     {
-      "cik": "0002162540",
-      "name": "American Barrick Gold Corp",
-      "ticker": null,
-      "filedAt": "2026-11-10",
-      "isSpac": false,
-      "sic": null,
-      "industry": "기타",
-      "financials": null,
-      "secUrl": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0002162540&type=S-1"
-    },
-    {
       "cik": "0002108121",
       "name": "Ionetix Corp   DE",
       "ticker": null,
@@ -1269,17 +1313,6 @@
       "industry": "기타",
       "financials": null,
       "secUrl": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0002128984&type=S-1"
-    },
-    {
-      "cik": "0002158764",
-      "name": "Ja-Lika Corp",
-      "ticker": null,
-      "filedAt": "2026-11-02",
-      "isSpac": false,
-      "sic": null,
-      "industry": "기타",
-      "financials": null,
-      "secUrl": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0002158764&type=S-1"
     },
     {
       "cik": "0001838987",
@@ -2121,17 +2154,6 @@
         "assets": 22413019
       },
       "secUrl": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001864531&type=S-1"
-    },
-    {
-      "cik": "0002140589",
-      "name": "Laris Growth Acquisition Corp.",
-      "ticker": "LARS",
-      "filedAt": "2026-09-30",
-      "isSpac": true,
-      "sic": "6770",
-      "industry": "SPAC",
-      "financials": null,
-      "secUrl": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0002140589&type=S-1"
     },
     {
       "cik": "0001891856",
