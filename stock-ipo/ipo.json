@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-14T19:28:21+09:00",
+  "generatedAt": "2026-12-16T01:24:21+09:00",
   "items": [
     {
       "corpCode": "02038432",
@@ -159,7 +159,7 @@
       "paymentDate": "2026-11-17",
       "noticeDate": "2026-11-12",
       "allotmentDate": "2026-11-17",
-      "shareCount": 4300000,
+      "shareCount": 3860000,
       "totalAmount": null,
       "faceValue": 500,
       "offerMethod": "일반공모",
@@ -169,8 +169,22 @@
         {
           "name": "대신증권",
           "role": "대표",
+          "shareCount": 2895000,
+          "amount": 60795000000,
+          "method": "총액인수"
+        },
+        {
+          "name": "대신증권",
+          "role": "대표",
           "shareCount": 3225000,
           "amount": 85140000000,
+          "method": "총액인수"
+        },
+        {
+          "name": "NH투자증권",
+          "role": "공동",
+          "shareCount": 965000,
+          "amount": 20265000000,
           "method": "총액인수"
         },
         {
@@ -187,8 +201,16 @@
           "amount": 68079000000
         },
         {
+          "purpose": "시설자금",
+          "amount": 59501650739
+        },
+        {
           "purpose": "운영자금",
           "amount": 17803000000
+        },
+        {
+          "purpose": "발행제비용",
+          "amount": 1558348261
         },
         {
           "purpose": "발행제비용",
@@ -202,6 +224,20 @@
           "before": 8652780,
           "sold": 450000,
           "after": 8202780
+        },
+        {
+          "holder": "장재원",
+          "relation": "최대주주(대표이사)",
+          "before": 8652780,
+          "sold": 450000,
+          "after": 8202780
+        },
+        {
+          "holder": "장윤정",
+          "relation": "최대주주의특수관계인",
+          "before": 2541665,
+          "sold": 550000,
+          "after": 1991665
         },
         {
           "holder": "장윤정",
@@ -228,9 +264,9 @@
       "businessSummary": "당사는 신재생에너지 산업에 적용되는 핵심 소재·부품을 개발·제조하는 기업으로 주요 사업은 에너지저장장치(Energy Storage System, ESS)용 비리튬계 이차전지 소재 사업과 수소 생산 및 활용 분야에 적용되는 수소산업용 소재ㆍ부품 사업으로 구성되어 있습니다. 주요 제품은 비리튬계 ESS 탄소전극, 연료전지용 기체확산층, 수전해ㆍ분산발전용 탄소기재 등 입니다. 당사의 주요 사업인 ESS 소재 사업은 비리튬계 이차전지에 적용되는 탄소 전극 소재를 개발·제조하여 공급하는 사업입니다.…",
       "products": "당사는 ESS용 비리튬계 이차전지 소재 및 수소산업용 소재·부품 사업을 영위하고 있으며, 당사가 판매하는 탄소전극, 기체확산층 및 탄소기재 등의 제품은 고객사별 적용 시스템, 요구성능 및 제품 사양에 따라 두께, 밀도, 표면처리, 가공조건 등 세부 제원과 판매가격이 상이합니다. 이에 따라 제품별 매출액을 단순히 판매수량으로 나누어 산출한 평균단가는 실제 제품의 판매가격을 적절하게 나타내지 못하여 제품단가에 대한 이해가능성을 저해할 수 있습니다. 또한 제품별 세부 판매가격은 고객사와의 거래조건 및 영업상 기밀에 해당하여 보호할 필요가 있으므로 제품별 단가는 별도로 기재하지 않았습니다.",
       "totalShares": 17676538,
-      "sharesAfterListing": 20976538,
+      "sharesAfterListing": 19536538,
       "estimatedMarketCap": null,
-      "floatRatio": 0.205,
+      "floatRatio": 0.1976,
       "listDate": null,
       "symbol": null
     },
@@ -1123,7 +1159,7 @@
       "corpCode": "01912128",
       "corpName": "태석광학",
       "isSpac": false,
-      "receiptNo": "20261202000378",
+      "receiptNo": "20261215000287",
       "subscriptionStart": "2027-01-18",
       "subscriptionEnd": "2027-01-19",
       "paymentDate": "2027-01-21",
@@ -1188,7 +1224,7 @@
         "englishName": "TAESEOK OPTICAL",
         "homepage": "https://www.taeseokoptical.com"
       },
-      "dartUrl": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261202000378",
+      "dartUrl": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261215000287",
       "offerPrice": null,
       "priceBandLow": 17500,
       "priceBandHigh": 20200,
