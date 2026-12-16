@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-15T00:00:00Z",
+  "generatedAt": "2026-12-16T00:00:00Z",
   "source": "SEC EDGAR",
   "sourceUrl": "https://www.sec.gov/edgar",
   "usdKrw": 1341.55,
@@ -138,6 +138,17 @@
       "secUrl": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001490171&type=S-1"
     },
     {
+      "cik": "0002162540",
+      "name": "American Barrick Gold Corp",
+      "ticker": "ABGC",
+      "filedAt": "2026-12-15",
+      "isSpac": false,
+      "sic": "1040",
+      "industry": "광업·자원",
+      "financials": null,
+      "secUrl": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0002162540&type=S-1"
+    },
+    {
       "cik": "0001880995",
       "name": "Alopexx, Inc.",
       "ticker": null,
@@ -147,6 +158,33 @@
       "industry": "제약·바이오",
       "financials": null,
       "secUrl": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001880995&type=S-1"
+    },
+    {
+      "cik": "0001670747",
+      "name": "BirchBioMed Inc.",
+      "ticker": "BRBM",
+      "filedAt": "2026-12-15",
+      "isSpac": false,
+      "sic": "2834",
+      "industry": "제약·바이오",
+      "financials": null,
+      "secUrl": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001670747&type=S-1"
+    },
+    {
+      "cik": "0001756064",
+      "name": "Our Bond, Inc.",
+      "ticker": "OBAI",
+      "filedAt": "2026-12-15",
+      "isSpac": false,
+      "sic": "4899",
+      "industry": "운수·통신",
+      "financials": {
+        "fiscalEnd": "2025-12-31",
+        "revenue": 9972000,
+        "netIncome": -10549000,
+        "assets": 2501000
+      },
+      "secUrl": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001756064&type=S-1"
     },
     {
       "cik": "0002160342",
@@ -239,17 +277,6 @@
       "industry": "제약·바이오",
       "financials": null,
       "secUrl": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0002049977&type=S-1"
-    },
-    {
-      "cik": "0002162540",
-      "name": "American Barrick Gold Corp",
-      "ticker": "ABGC",
-      "filedAt": "2026-12-11",
-      "isSpac": false,
-      "sic": "1040",
-      "industry": "광업·자원",
-      "financials": null,
-      "secUrl": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0002162540&type=S-1"
     },
     {
       "cik": "0002045151",
@@ -658,22 +685,6 @@
       "secUrl": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000720762&type=S-1"
     },
     {
-      "cik": "0001756064",
-      "name": "Our Bond, Inc.",
-      "ticker": "OBAI",
-      "filedAt": "2026-12-01",
-      "isSpac": false,
-      "sic": "4899",
-      "industry": "운수·통신",
-      "financials": {
-        "fiscalEnd": "2025-12-31",
-        "revenue": 9972000,
-        "netIncome": -10549000,
-        "assets": 2501000
-      },
-      "secUrl": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001756064&type=S-1"
-    },
-    {
       "cik": "0002123380",
       "name": "Gravity Acquisition Corp.",
       "ticker": "GVAC",
@@ -927,17 +938,6 @@
       "industry": "에너지·유틸리티",
       "financials": null,
       "secUrl": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0002133037&type=S-1"
-    },
-    {
-      "cik": "0001670747",
-      "name": "BirchBioMed Inc.",
-      "ticker": null,
-      "filedAt": "2026-11-19",
-      "isSpac": false,
-      "sic": "2834",
-      "industry": "제약·바이오",
-      "financials": null,
-      "secUrl": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001670747&type=S-1"
     },
     {
       "cik": "0001620704",
@@ -2501,28 +2501,6 @@
         "assets": 40424
       },
       "secUrl": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0002112634&type=S-1"
-    },
-    {
-      "cik": "0002147457",
-      "name": "Lower Cross Acquisitions Corp",
-      "ticker": "LCAC",
-      "filedAt": "2026-09-16",
-      "isSpac": true,
-      "sic": "6770",
-      "industry": "SPAC",
-      "financials": null,
-      "secUrl": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0002147457&type=S-1"
-    },
-    {
-      "cik": "0002067111",
-      "name": "Bitwise NEAR ETF",
-      "ticker": "NRR",
-      "filedAt": "2026-09-16",
-      "isSpac": false,
-      "sic": "6221",
-      "industry": "금융·부동산",
-      "financials": null,
-      "secUrl": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0002067111&type=S-1"
     }
   ]
 }
