@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-17",
-  "week": "261217",
+  "updatedAt": "2026-12-18",
+  "week": "261218",
   "period": {
     "start": "2026-12-16",
     "end": "2026-12-22"
@@ -81,7 +81,7 @@
   ],
   "leaflets": [
     {
-      "id": "emart-261217",
+      "id": "emart-261218",
       "mart": "emart",
       "store": "이마트",
       "region": "national",
@@ -108,7 +108,7 @@
       "sourceUrl": "https://eapp.emart.com/leaflet/leafletView_EL.do"
     },
     {
-      "id": "homeplus-261217-805",
+      "id": "homeplus-261218-805",
       "mart": "homeplus",
       "store": "홈플러스 익스프레스",
       "region": null,
@@ -3504,7 +3504,7 @@
       ]
     },
     {
-      "id": "homeplus-261217-591",
+      "id": "homeplus-261218-591",
       "mart": "homeplus",
       "store": "홈플러스",
       "region": null,
@@ -4789,7 +4789,7 @@
       ]
     },
     {
-      "id": "traders-261217",
+      "id": "traders-261218",
       "mart": "traders",
       "store": "트레이더스",
       "region": "national",
@@ -4807,7 +4807,7 @@
       "sourceUrl": "https://eapp.emart.com/tradersclub/flyerImgView.do"
     },
     {
-      "id": "emartSeason-261217",
+      "id": "emartSeason-261218",
       "mart": "emart",
       "store": "이마트 명절 선물세트",
       "season": true,
@@ -4875,6 +4875,22 @@
       "sourceUrl": "https://store.emart.com/news/leaflet.do?division=6"
     },
     {
+      "id": "costco-FY27P5MVM",
+      "mart": "costco",
+      "store": "코스트코",
+      "region": "national",
+      "coords": null,
+      "regionGrade": "national",
+      "period": {
+        "start": "2026-12-16",
+        "end": "2026-12-22"
+      },
+      "pages": [
+        "https://azure-na-images.contentstack.com/v3/assets/bltfc0c2adf9ebb4217/blt0b95dede017bcf2b/6b2231d2b92b7a4ab8078482/FY27_P5_MVM_WebCoupon_150dpi_1216.jpg"
+      ],
+      "sourceUrl": "https://www.costco.co.kr/FY27P5MVM"
+    },
+    {
       "id": "lotte-2000578",
       "mart": "lotte",
       "store": "롯데마트 화정점",
@@ -4894,7 +4910,7 @@
       "coords": null
     },
     {
-      "id": "nobrand-261217",
+      "id": "nobrand-261218",
       "mart": "nobrand",
       "store": "노브랜드",
       "region": "national",
@@ -5047,7 +5063,7 @@
         "end": "2026-09-24"
       },
       "pages": [
-        "hanaro-daejeon-261217-1.jpg"
+        "hanaro-daejeon-261218-1.jpg"
       ],
       "hosted": true,
       "sourceUrl": "https://www.nhhanaro.co.kr/user/boardList.do?handle=61&siteId=nahh001&id=nahh001_020200000000",
@@ -5067,8 +5083,8 @@
         "end": "2026-09-24"
       },
       "pages": [
-        "hanaro-busan-261217-1.jpg",
-        "hanaro-busan-261217-2.jpg"
+        "hanaro-busan-261218-1.jpg",
+        "hanaro-busan-261218-2.jpg"
       ],
       "hosted": true,
       "sourceUrl": "https://www.nhhanaro.co.kr/user/boardList.do?handle=61&siteId=nahh001&id=nahh001_020200000000",
@@ -5088,8 +5104,8 @@
         "end": "2026-09-24"
       },
       "pages": [
-        "hanaro-jeonbuk-261217-1.jpg",
-        "hanaro-jeonbuk-261217-2.jpg"
+        "hanaro-jeonbuk-261218-1.jpg",
+        "hanaro-jeonbuk-261218-2.jpg"
       ],
       "hosted": true,
       "sourceUrl": "https://www.nhhanaro.co.kr/user/boardList.do?handle=61&siteId=nahh001&id=nahh001_020200000000",
@@ -5109,8 +5125,8 @@
         "end": "2026-09-24"
       },
       "pages": [
-        "hanaro-chungbuk-261217-1.jpg",
-        "hanaro-chungbuk-261217-2.jpg"
+        "hanaro-chungbuk-261218-1.jpg",
+        "hanaro-chungbuk-261218-2.jpg"
       ],
       "hosted": true,
       "sourceUrl": "https://www.nhhanaro.co.kr/user/boardList.do?handle=61&siteId=nahh001&id=nahh001_020200000000",
@@ -5130,8 +5146,8 @@
         "end": "2026-09-24"
       },
       "pages": [
-        "hanaro-seoul-261217-1.jpg",
-        "hanaro-seoul-261217-2.jpg"
+        "hanaro-seoul-261218-1.jpg",
+        "hanaro-seoul-261218-2.jpg"
       ],
       "hosted": true,
       "sourceUrl": "https://www.nhhanaro.co.kr/user/boardList.do?handle=61&siteId=nahh001&id=nahh001_020200000000",
@@ -5141,8 +5157,5 @@
         "lng": 127.048
       }
     }
-  ],
-  "failed": [
-    "costco: 현재 MVM 페이지 ID 를 못 찾았다 — /events 구조 변경 의심"
   ]
 }
