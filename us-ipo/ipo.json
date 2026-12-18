@@ -1,9 +1,36 @@
 {
-  "generatedAt": "2026-12-17T00:00:00Z",
+  "generatedAt": "2026-12-18T00:00:00Z",
   "source": "SEC EDGAR",
   "sourceUrl": "https://www.sec.gov/edgar",
-  "usdKrw": 1351.5,
+  "usdKrw": 1344.58,
   "listed": [
+    {
+      "cik": "0001973276",
+      "name": "LIS Technologies Inc",
+      "ticker": "LIS",
+      "exchange": "뉴욕증권거래소",
+      "offerPrice": 6.0,
+      "priceBandLow": null,
+      "priceBandHigh": null,
+      "bandPosition": null,
+      "sharesOffered": null,
+      "sharesAfterListing": null,
+      "grossProceeds": null,
+      "marketCap": null,
+      "filedAt": "2026-12-17",
+      "isSpac": false,
+      "sic": "2810",
+      "industry": "제조",
+      "underwriters": [],
+      "businessSummary": "We are an early-stage uranium enrichment company focused on the development of patented and other proprietary laser-based uranium enrichment technologies and related capabilities for the production of enriched uranium to service the growing needs of the U.",
+      "useOfProceeds": "We intend to use the net proceeds of this offering as follows: approximately 67.",
+      "netResult": null,
+      "netResultYear": null,
+      "lockupDays": null,
+      "location": "NEW YORK, NY",
+      "financials": null,
+      "secUrl": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001973276&type=424B4"
+    },
     {
       "cik": "0002137779",
       "name": "Research Alliance Corp V",
@@ -67,6 +94,60 @@
     }
   ],
   "upcoming": [
+    {
+      "cik": "0002140589",
+      "name": "Laris Growth Acquisition Corp.",
+      "ticker": "LARS",
+      "filedAt": "2026-12-17",
+      "isSpac": true,
+      "sic": "6770",
+      "industry": "SPAC",
+      "financials": null,
+      "secUrl": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0002140589&type=S-1"
+    },
+    {
+      "cik": "0002116517",
+      "name": "MNBS Acquisition Corp.",
+      "ticker": "MNBS",
+      "filedAt": "2026-12-17",
+      "isSpac": true,
+      "sic": "6770",
+      "industry": "SPAC",
+      "financials": null,
+      "secUrl": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0002116517&type=S-1"
+    },
+    {
+      "cik": "0001569744",
+      "name": "ConsumerDirect, Inc",
+      "ticker": null,
+      "filedAt": "2026-12-17",
+      "isSpac": false,
+      "sic": "7374",
+      "industry": "소프트웨어·IT",
+      "financials": {
+        "fiscalEnd": "2025-12-31",
+        "revenue": 139989787,
+        "netIncome": -6683922,
+        "assets": 45737487
+      },
+      "secUrl": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001569744&type=S-1"
+    },
+    {
+      "cik": "0001756064",
+      "name": "Our Bond, Inc.",
+      "ticker": "OBAI",
+      "filedAt": "2026-12-17",
+      "isSpac": false,
+      "sic": "4899",
+      "industry": "운수·통신",
+      "financials": {
+        "fiscalEnd": "2025-12-31",
+        "revenue": 9972000,
+        "netIncome": -10549000,
+        "assets": 2501000
+      },
+      "secUrl": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001756064&type=S-1"
+    },
     {
       "cik": "0001875655",
       "name": "AEI CapForce II Investment Corp",
@@ -161,22 +242,6 @@
       "secUrl": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001670747&type=S-1"
     },
     {
-      "cik": "0001756064",
-      "name": "Our Bond, Inc.",
-      "ticker": "OBAI",
-      "filedAt": "2026-12-15",
-      "isSpac": false,
-      "sic": "4899",
-      "industry": "운수·통신",
-      "financials": {
-        "fiscalEnd": "2025-12-31",
-        "revenue": 9972000,
-        "netIncome": -10549000,
-        "assets": 2501000
-      },
-      "secUrl": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001756064&type=S-1"
-    },
-    {
       "cik": "0002160342",
       "name": "Fairmount Biotech Opportunities Corp.",
       "ticker": "FFM",
@@ -245,17 +310,6 @@
         "assets": 36170124
       },
       "secUrl": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001895249&type=S-1"
-    },
-    {
-      "cik": "0002140589",
-      "name": "Laris Growth Acquisition Corp.",
-      "ticker": "LARS",
-      "filedAt": "2026-12-11",
-      "isSpac": true,
-      "sic": "6770",
-      "industry": "SPAC",
-      "financials": null,
-      "secUrl": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0002140589&type=S-1"
     },
     {
       "cik": "0002049977",
@@ -950,17 +1004,6 @@
       "industry": "소프트웨어·IT",
       "financials": null,
       "secUrl": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0002136881&type=S-1"
-    },
-    {
-      "cik": "0001973276",
-      "name": "LIS Technologies Inc",
-      "ticker": "LIS",
-      "filedAt": "2026-11-18",
-      "isSpac": false,
-      "sic": "2810",
-      "industry": "제조",
-      "financials": null,
-      "secUrl": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001973276&type=S-1"
     },
     {
       "cik": "0001859836",
@@ -2194,17 +2237,6 @@
       "secUrl": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0002076561&type=S-1"
     },
     {
-      "cik": "0002116517",
-      "name": "MNBS Acquisition Corp.",
-      "ticker": "MNBS",
-      "filedAt": "2026-09-29",
-      "isSpac": true,
-      "sic": "6770",
-      "industry": "SPAC",
-      "financials": null,
-      "secUrl": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0002116517&type=S-1"
-    },
-    {
       "cik": "0002155556",
       "name": "Orange Street Acquisition Corp",
       "ticker": "OSAC",
@@ -2351,108 +2383,6 @@
       "industry": "기타",
       "financials": null,
       "secUrl": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0002109616&type=S-1"
-    },
-    {
-      "cik": "0001770069",
-      "name": "MapLight Therapeutics, Inc.",
-      "ticker": "MPLT",
-      "filedAt": "2026-09-18",
-      "isSpac": false,
-      "sic": "2834",
-      "industry": "제약·바이오",
-      "financials": {
-        "fiscalEnd": "2025-12-31",
-        "revenue": null,
-        "netIncome": -161152000,
-        "assets": 479512000
-      },
-      "secUrl": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001770069&type=S-1"
-    },
-    {
-      "cik": "0002115191",
-      "name": "Live Oak Acquisition Corp. VI",
-      "ticker": "LOVI",
-      "filedAt": "2026-09-18",
-      "isSpac": true,
-      "sic": "6770",
-      "industry": "SPAC",
-      "financials": null,
-      "secUrl": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0002115191&type=S-1"
-    },
-    {
-      "cik": "0001889123",
-      "name": "Fold Holdings, Inc.",
-      "ticker": "FLD",
-      "filedAt": "2026-09-18",
-      "isSpac": false,
-      "sic": "6199",
-      "industry": "금융·부동산",
-      "financials": {
-        "fiscalEnd": "2025-12-31",
-        "revenue": 31793673,
-        "netIncome": -69590462,
-        "assets": 153467654
-      },
-      "secUrl": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001889123&type=S-1"
-    },
-    {
-      "cik": "0002076148",
-      "name": "FullPAC, Inc.",
-      "ticker": "GOTV",
-      "filedAt": "2026-09-18",
-      "isSpac": false,
-      "sic": "7389",
-      "industry": "기타",
-      "financials": {
-        "fiscalEnd": "2025-12-31",
-        "revenue": 1455884,
-        "netIncome": -1923792,
-        "assets": 526395
-      },
-      "secUrl": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0002076148&type=S-1"
-    },
-    {
-      "cik": "0001131903",
-      "name": "SPECTRAL CAPITAL Corp",
-      "ticker": "FCCN",
-      "filedAt": "2026-09-18",
-      "isSpac": false,
-      "sic": "7374",
-      "industry": "소프트웨어·IT",
-      "financials": {
-        "fiscalEnd": "2025-12-31",
-        "revenue": 21839868,
-        "netIncome": 918355,
-        "assets": 150746000
-      },
-      "secUrl": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001131903&type=S-1"
-    },
-    {
-      "cik": "0002079272",
-      "name": "Lakewood-Amedex Biotherapeutics Inc.",
-      "ticker": "LABT",
-      "filedAt": "2026-09-18",
-      "isSpac": false,
-      "sic": "2834",
-      "industry": "제약·바이오",
-      "financials": {
-        "fiscalEnd": "2025-12-31",
-        "revenue": null,
-        "netIncome": -3847637,
-        "assets": 481598
-      },
-      "secUrl": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0002079272&type=S-1"
-    },
-    {
-      "cik": "0002061622",
-      "name": "21Shares Injective ETF",
-      "ticker": null,
-      "filedAt": "2026-09-18",
-      "isSpac": false,
-      "sic": "6221",
-      "industry": "금융·부동산",
-      "financials": null,
-      "secUrl": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0002061622&type=S-1"
     }
   ]
 }
