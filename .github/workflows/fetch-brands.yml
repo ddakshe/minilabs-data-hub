@@ -19,7 +19,9 @@ concurrency:
 
 jobs:
   fetch:
-    runs-on: ubuntu-latest
+    # 🚨 ubuntu-latest 로 되돌리지 말 것. 2026-11 에 latest 가 26.04 로 바뀌면서
+    #    Playwright 1.59 가 「does not support chromium on ubuntu26.04」 로 설치부터 죽었다.
+    runs-on: ubuntu-24.04
     steps:
       - name: Checkout
         uses: actions/checkout@v4

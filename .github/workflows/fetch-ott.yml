@@ -44,6 +44,9 @@ jobs:
           TZ=Asia/Seoul date "+KST: %Y-%m-%d %H:%M:%S"
 
       - name: Fetch OTT rankings
+        id: fetch
+        # 일부가 실패해도 성공한 것은 커밋한다. 실패는 맨 끝 「실패 알림」이 빨간불로 남긴다.
+        continue-on-error: true
         run: node scripts/fetch-ott.mjs
 
       - name: Check for changes
@@ -86,3 +89,10 @@ jobs:
             echo "- Changed: \`${{ steps.diff.outputs.changed || 'n/a' }}\`"
             echo "- KST: $(TZ=Asia/Seoul date '+%Y-%m-%d %H:%M:%S')"
           } >> "$GITHUB_STEP_SUMMARY"
+
+      # 받은 것은 위에서 이미 커밋했다. 일부라도 실패했으면 빨간불로 알린다.
+      - name: 실패 알림
+        if: steps.fetch.outcome == 'failure'
+        run: |
+          echo "::error::일부 서비스를 받지 못해 직전 순위를 유지했다. Fetch OTT rankings 로그의 ✗ 를 볼 것"
+          exit 1

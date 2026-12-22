@@ -729,15 +729,24 @@ async function buildCoupang() {
   const html = await fetchText(COUPANG_PAGE);
   const m = html.match(/<script id="__NEXT_DATA__"[^>]*>([\s\S]*?)<\/script>/);
   if (!m) throw new Error("__NEXT_DATA__ 를 찾지 못함");
-  const rail = JSON.parse(m[1])?.props?.pageProps?.top20Rail?.data ?? [];
+  const top20 = JSON.parse(m[1])?.props?.pageProps?.top20Rail;
+  const rail = top20?.data ?? [];
   if (rail.length === 0) throw new Error("top20Rail 을 찾지 못함");
+  // 2026-10 하순부터 항목별 "이번 주 랭킹 N위"(social)가 빈 문자열로 온다.
+  // 페이지는 rail 순서대로 1·2·3 을 매겨 그리므로 배열 순서가 곧 순위다.
+  // 다른 큐레이션으로 바뀐 걸 순위로 오인하지 않게 rail 이름은 확인한다.
+  const hasRankText = rail.some((it) => /이번 주 랭킹 \d+위/.test(it.social || ""));
+  if (!hasRankText && !/이번 주 TOP/i.test(top20.row_name || "")) {
+    throw new Error(`순위 rail 이 아님: ${top20.row_name}`);
+  }
 
   const items = [];
-  for (const it of rail) {
+  for (const [i, it] of rail.entries()) {
     const rk = (it.social || "").match(/이번 주 랭킹 (\d+)위/);
-    if (!rk || Number(rk[1]) > 10) continue;
+    const rank = hasRankText ? Number(rk?.[1]) : i + 1;
+    if (!(rank >= 1 && rank <= 10)) continue;
     items.push({
-      rank: Number(rk[1]),
+      rank,
       title: it.title,
       poster: it.images?.poster_url || undefined,
       watchUrl: `https://www.coupangplay.com/content/${it.id}`,

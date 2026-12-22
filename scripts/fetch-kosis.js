@@ -260,7 +260,8 @@ const indicators = [
       // Fetch 48 months so we can compute 36 monthly YoY rates.
       const rows = await kosis({
         orgId: '101',
-        tblId: 'DT_1J22003',
+        // 2025=100 기준. 기준년이 바뀌면 표 ID 가 통째로 바뀌고 옛 표는 사라진다(2020=100 은 DT_1J22003 이었다).
+        tblId: 'DT_1M25003',
         objL1: 'T10',
         itmId: 'T',
         prdSe: 'M',
@@ -327,7 +328,8 @@ const indicators = [
     async fetchValue() {
       const rows = await kosis({
         orgId: '408',
-        tblId: 'DT_30404_B013',
+        // 2026.6=100 기준. 옛 표 DT_30404_B013(2026.1=100)은 오류 없이 2026.06 에서 멈춰 있다.
+        tblId: 'DT_30404_C013',
         objL1: '00',
         objL2: 'a0',
         itmId: 'sales',
@@ -660,9 +662,9 @@ const indicators = [
     async fetchValue() {
       const rows = await kosis({
         orgId: '101',
-        tblId: 'DT_1YL20162E',
+        // 2026.6=100 기준. 옛 표 DT_1YL20162E 는 사라졌다. 이 표는 지역(objL1) 축 하나뿐이다.
+        tblId: 'DT_1YL20163E',
         objL1: 'a0',
-        objL2: '01',
         itmId: 'sales',
         prdSe: 'M',
         newEstPrdCnt: String(MONTHLY_HISTORY + 1),
@@ -772,6 +774,12 @@ async function main() {
   const stats = []
   const errors = []
 
+  // 실패한 지표는 직전 값을 그대로 싣는다 — 안 그러면 표 하나가 사라질 때 앱 화면에서 항목이 없어진다.
+  const previous = await fs
+    .readFile(OUTPUT_PATH, 'utf-8')
+    .then((t) => new Map(JSON.parse(t).stats.map((s) => [s.id, s])))
+    .catch(() => new Map())
+
   for (const ind of indicators) {
     try {
       const { value, changePct, prd, history } = await ind.fetchValue()
@@ -801,10 +809,17 @@ async function main() {
       )
     } catch (e) {
       errors.push({ title: ind.title, error: e.message })
-      console.error(`  ✗ ${ind.title.padEnd(22)} ${e.message}`)
+      const kept = previous.get(ind.id)
+      if (kept) stats.push(kept)
+      console.error(
+        `  ✗ ${ind.title.padEnd(22)} ${e.message}${kept ? ` → 직전 값 유지(${kept.period})` : ''}`,
+      )
     }
     await new Promise((r) => setTimeout(r, 120))
   }
+
+  // 전부 실패면 쓰지 않는다 — updatedAt 만 오늘로 바뀌어 새 데이터처럼 보이는 걸 막는다.
+  if (errors.length === indicators.length) throw new Error('모든 지표 실패 — 기존 파일 유지')
 
   for (const s of staticExtras) stats.push(s)
 
