@@ -5,6 +5,7 @@
 //   현대     — 차종별 최대할인 + 프로모션 내역. 제조사가 자체 계산한 "최대할인"을 그대로 쓴다.
 //   제네시스  — 이벤트 제목·기간만 공개. 금액이 없어 amount:null로 넣는다.
 //   KGM      — 차종별 할인액이 없고 전 차종 공통 혜택뿐. 브랜드 단위 카드 한 장으로 넣는다.
+//   르노     — 2026-12 홈페이지 개편으로 차종별 페이지가 JS 렌더링이 됐다(그전엔 cheerio 담당).
 //
 // Usage:
 //   node scripts/fetch-car-deals-pw.mjs            # 전체
@@ -78,7 +79,7 @@ async function newPage(browser) {
  *   strong             모델명
  *   span.start         "2,141 만원 부터"
  *   strong.point[0]    금리할인
- *   strong.point[1]    최대할인  ← 제조사가 직접 계산한 값
+ *   strong.point[1]    최대혜택  ← 제조사가 직접 계산한 값 (2026-11 까지는 '최대할인' 이었다)
  *   table tbody tr     [프로모션, 조건, 금액] 또는 [조건, 금액](직전 프로모션의 생산월 변형)
  *
  * 최대할인을 그대로 쓰는 이유: 그랜저 = 썸머페스타 200만(생산월 택일) + 전시차 30 + 세이브오토 50 = 280만.
@@ -116,7 +117,7 @@ async function hyundai(browser) {
       }
 
       const lis = [...document.querySelectorAll('li')].filter(
-        (li) => /최대할인/.test(li.textContent) && li.querySelector('strong.point')
+        (li) => /최대(할인|혜택)/.test(li.textContent) && li.querySelector('strong.point')
       )
       return lis.map((li) => {
         const table = li.querySelector('table')
@@ -187,7 +188,7 @@ async function hyundai(browser) {
           return [...document.querySelectorAll('li')]
             .filter(
               (li) =>
-                /최대할인/.test(li.textContent) &&
+                /최대(할인|혜택)/.test(li.textContent) &&
                 li.querySelector('strong.point') &&
                 li.offsetParent !== null
             )
@@ -294,9 +295,12 @@ async function genesis(browser) {
   const page = await newPage(browser)
   try {
     await page.goto('https://www.genesis.com/kr/ko/support/genesis-events.html', {
-      waitUntil: 'networkidle',
+      waitUntil: 'domcontentloaded',
       timeout: 60000,
     })
+    // 추적 요청이 끊이지 않아 networkidle 이 영영 안 올 수 있다(2026-12-01 KGM 60초 초과).
+    // 오면 좋고, 안 와도 아래에서 실제 내용으로 확인한다.
+    await page.waitForLoadState('networkidle', { timeout: 15000 }).catch(() => {})
     await page.waitForTimeout(2500)
 
     const events = await page.evaluate(() => {
@@ -372,9 +376,12 @@ async function kgm(browser) {
   const page = await newPage(browser)
   try {
     await page.goto('https://www.kg-mobility.com/od/promotion/monthly-benefits', {
-      waitUntil: 'networkidle',
+      waitUntil: 'domcontentloaded',
       timeout: 60000,
     })
+    // 추적 요청이 끊이지 않아 networkidle 이 영영 안 올 수 있다(2026-12-01 KGM 60초 초과).
+    // 오면 좋고, 안 와도 아래에서 실제 내용으로 확인한다.
+    await page.waitForLoadState('networkidle', { timeout: 15000 }).catch(() => {})
     await page.waitForSelector('.benefits-special__title', { timeout: 30000 })
     await page.waitForTimeout(1500)
 
@@ -425,7 +432,92 @@ async function kgm(browser) {
   }
 }
 
-const ADAPTERS = { hyundai, genesis, kgm }
+// ───────────────────────── 르노 ─────────────────────────
+
+/**
+ * 르노 — 이달의 구매 혜택. 목록 페이지에는 차종 링크만 있고 혜택은 차종별 페이지에 있다.
+ *
+ * 구조: h3.js-ct-group-title(섹션 제목) 다음 형제 .js-ct-group-desc 안에 li 하나가 혜택 하나.
+ *   "26년 4월까지 생산분 200만 원 할인 (iconic 트림 한정)" / "전시차 할인 20만 원"
+ *   "재구매 고객 최대 130만 원\n1. … 50만 원 …\n2. …"  ← 첫 줄이 합계, 아래는 내역
+ */
+async function renault(browser) {
+  const listUrl = 'https://www.renault.co.kr/purchase-benefits.html'
+  const page = await newPage(browser)
+  try {
+    await page.goto(listUrl, { waitUntil: 'domcontentloaded', timeout: 60000 })
+    const urls = await page.evaluate(() => [
+      ...new Set(
+        [...document.querySelectorAll('a[href*="services-and-finance"]')].map((a) => a.href)
+      ),
+    ])
+    if (urls.length === 0) throw new Error('차종별 혜택 링크 없음')
+
+    const items = []
+    for (const url of urls) {
+      await page.goto(url, { waitUntil: 'domcontentloaded', timeout: 60000 })
+      await page.waitForSelector('.js-ct-group-desc li', { state: 'attached', timeout: 30000 })
+
+      const raw = await page.evaluate(() => ({
+        text: document.body.innerText.replace(/\s+/g, ' '),
+        testDriveUrl:
+          [...document.querySelectorAll('main a, a')].find(
+            (a) => /^시승 신청$/.test(a.textContent.trim()) && /^https?:/.test(a.href)
+          )?.href ?? null,
+        groups: [...document.querySelectorAll('.js-ct-group-title')].map((h) => ({
+          title: h.textContent.trim(),
+          lines: [...(h.parentElement?.querySelectorAll('li') ?? [])].map((li) => li.textContent.trim()),
+        })),
+      }))
+
+      // "해당 혜택은 2026년 12월 1일 ~ 12월 31일 까지" — 지난달 내용이 남아 있으면 검증 단계에서 걸린다.
+      const until = raw.text.match(/해당 혜택은\s*(\d{4})년[^~]{0,20}~\s*(?:(\d{4})년\s*)?(\d{1,2})월\s*(\d{1,2})일/)
+      if (!until) throw new Error(`혜택 유효기간을 찾지 못함 (${url})`)
+      const endsAt = [until[2] ?? until[1], until[3].padStart(2, '0'), until[4].padStart(2, '0')].join('-')
+
+      // "차량가 안내 35,810,000 원¹ 부터 … 39,059,000 원² 부터" → 가장 낮은 시작가
+      const prices = [...raw.text.matchAll(/(\d{2,3},\d{3},\d{3})\s*원/g)].map((m) => Number(m[1].replace(/,/g, '')))
+
+      const benefits = []
+      const conditionalBenefits = []
+      for (const line of raw.groups.flatMap((g) => g.lines)) {
+        // 여러 줄이면 첫 줄이 합계다. 아래 내역까지 더하면 같은 돈을 두 번 센다.
+        const head = line.split(/\r?\n/)[0].replace(/\s+/g, ' ').trim()
+        const m = head.match(/^(.*?)\s*(?:최대\s*)?([\d,]+)\s*만\s*원\s*(.*)$/)
+        if (!m) continue // 금액 없는 안내(보증 연장 등)
+        const cond = m[3].match(/\([^)]*\)/)?.[0] ?? ''
+        const benefit = {
+          label: [m[1], cond].filter(Boolean).join(' '),
+          amount: Number(m[2].replace(/,/g, '')) * 10000,
+        }
+        if (/최대/.test(head)) benefit.note = head
+        // 생산월별 할인은 차 한 대에 하나만 적용된다
+        if (/생산분/.test(head)) benefit.exclusiveGroup = '생산분'
+        if (/전시차|재구매|노후차|침수|보유/.test(head)) conditionalBenefits.push(benefit)
+        else benefits.push(benefit)
+      }
+      if (benefits.length === 0 && conditionalBenefits.length === 0) continue
+
+      items.push({
+        brand: 'renault',
+        // …/hybrid-cars/grand-koleos/services-and-finance.jsp → "Grand Koleos"
+        model: new URL(url).pathname.split('/').at(-2).split('-')
+          .map((w) => w[0].toUpperCase() + w.slice(1)).join(' '),
+        basePrice: prices.length ? Math.min(...prices) : null,
+        benefits,
+        conditionalBenefits,
+        testDriveUrl: raw.testDriveUrl,
+        endsAt,
+        isEv: false,
+      })
+    }
+    return items
+  } finally {
+    await page.close()
+  }
+}
+
+const ADAPTERS = { hyundai, genesis, kgm, renault }
 
 const LINK_ONLY = []
 

@@ -21,7 +21,9 @@ concurrency:
 
 jobs:
   fetch:
-    runs-on: ubuntu-latest
+    # data.go.kr 은 GitHub 러너 IP 일부를 막아 실행마다 되다 안 되다 한다
+    # (2026-12-21 'hira p1: fetch failed', 같은 때 이 맥은 접속됨). fetch-market-close.yml 과 같은 이유로 맥에서 돈다.
+    runs-on: [self-hosted, macOS, ARM64]
     timeout-minutes: 40
     steps:
       - name: Checkout
@@ -43,10 +45,17 @@ jobs:
       # 스크립트가 표본 수(보조금24 독감 지원 20건 미만, 독감 가격 50행 미만)와
       # 심평원 수신 행 수(전체의 98% 미만)를 검사하고 어긋나면 exit 1 로 죽는다.
       # 그러면 아래 커밋 단계로 넘어가지 않는다.
+      # 예외 하나: 심평원 가격만 실패하면 직전 가격을 두고 지원 정보만 쓴 뒤 exit 3 으로 끝난다.
+      # 그때는 커밋까지 하고 맨 끝 '실패 알림' 이 실행을 빨갛게 남긴다.
       - name: Fetch vaccine data
+        id: fetch
         env:
           DATA_GO_KR_KEY: ${{ secrets.DATA_GO_KR_KEY }}
-        run: node scripts/fetch-vaccine.mjs
+        run: |
+          code=0
+          node scripts/fetch-vaccine.mjs || code=$?
+          echo "code=$code" >> "$GITHUB_OUTPUT"
+          [ "$code" -eq 0 ] || [ "$code" -eq 3 ]
 
       - name: Check for changes
         id: diff
@@ -92,3 +101,9 @@ jobs:
               echo '```'
             fi
           } >> "$GITHUB_STEP_SUMMARY"
+
+      - name: 실패 알림 (심평원 가격)
+        if: steps.fetch.outputs.code == '3'
+        run: |
+          echo "::error::심평원 가격을 받지 못해 직전 값을 유지했다. 지원 정보는 갱신됐다."
+          exit 1

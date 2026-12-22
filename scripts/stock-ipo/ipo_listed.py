@@ -20,8 +20,8 @@ from datetime import timedelta
 # 청약 종료 → 상장까지 약 1~2주 + 상장 후 3개월
 KEEP_DAYS = 100
 
-PRICE_BASE = ('https://apis.data.go.kr/1160100/service/'
-              'GetStockSecuritiesInfoService/getStockPriceInfo')
+PRICE_BASE = ('https://apis.data.go.kr/1160100/'
+              'GetStockSecuritiesInfoService_V2/getStockPriceInfo_V2')
 PRICE_GAP = 1.0
 # 🚨 DART 는 순차 + 간격. 동시 4개로 긁다가 IP 차단을 당했다 (2026-08-25, ../../CLAUDE.md)
 DART_GAP = 0.3

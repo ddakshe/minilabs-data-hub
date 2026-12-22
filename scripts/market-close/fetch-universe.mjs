@@ -21,7 +21,7 @@ import { OUT, p } from './paths.mjs';
 import { fetchRetry } from './net.mjs';
 
 const BASE =
-  'https://apis.data.go.kr/1160100/service/GetStockSecuritiesInfoService/getStockPriceInfo';
+  'https://apis.data.go.kr/1160100/GetStockSecuritiesInfoService_V2/getStockPriceInfo_V2';
 
 const MAX_CALLS = 8;        // 하드 캡 — 어떤 경로로도 넘지 않는다
 const PAGE_SIZE = 1000;     // 하루치 전종목 ~2,900건 → 3페이지

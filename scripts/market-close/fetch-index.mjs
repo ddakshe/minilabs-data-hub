@@ -32,7 +32,7 @@ import { OUT, p } from './paths.mjs';
 import { fetchRetry } from './net.mjs';
 
 const BASE =
-  'https://apis.data.go.kr/1160100/service/GetMarketIndexInfoService/getStockMarketIndex';
+  'https://apis.data.go.kr/1160100/GetMarketIndexInfoService_V2/getStockMarketIndex_V2';
 
 /** 앱의 `market` 값('KOSPI'|'KOSDAQ')과 짝을 맞춘다. 키를 여기서만 정의한다. */
 const INDEXES = [

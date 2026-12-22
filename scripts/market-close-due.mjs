@@ -16,7 +16,7 @@
 import { readFileSync } from 'node:fs';
 
 const HUB_MARKET = new URL('../market-close/market.json', import.meta.url);
-const API = 'https://apis.data.go.kr/1160100/service/GetStockSecuritiesInfoService/getStockPriceInfo';
+const API = 'https://apis.data.go.kr/1160100/GetStockSecuritiesInfoService_V2/getStockPriceInfo_V2';
 const LOOKBACK = 5;   // 연휴가 길어도 이 안에는 영업일이 있다
 
 function key() {

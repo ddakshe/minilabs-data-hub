@@ -23,7 +23,7 @@
 // - 시도명은 짧은 이름으로 오고 통합 행정구역은 '전남광주', 세종은 '세종시' 다(HIRA_SIDO).
 // - 제품명은 앱에 내보내지 않는다(전문의약품 제품명+가격 나열은 대중광고 소지) — meta 에만 남겨 검증용으로 쓴다.
 
-import { writeFileSync, mkdirSync } from 'node:fs'
+import { existsSync, readFileSync, writeFileSync, mkdirSync } from 'node:fs'
 import { dirname, resolve } from 'node:path'
 import { fileURLToPath } from 'node:url'
 
@@ -178,14 +178,23 @@ async function fetchHiraRows() {
   const BASE = 'https://apis.data.go.kr/B551182/nonPaymentDamtInfoService/getNonPaymentItemHospList2'
   const ROWS = 1000
   const page = async (n) => {
-    const json = await fetchJson(`${BASE}?serviceKey=${encKey}&pageNo=${n}&numOfRows=${ROWS}&_type=json`, `hira p${n}`)
-    const header = json?.response?.header
-    if (header?.resultCode !== '00') throw new Error(`hira p${n}: ${JSON.stringify(header).slice(0, 200)}`)
+    // 심평원이 붐비면 HTTP 200 에 resultCode 99("No resources currently available")로 답한다.
+    // 네트워크 오류가 아니라 fetchJson 이 다시 시도하지 않으므로 여기서 물러섰다 다시 부른다.
+    let json
+    for (let i = 1; ; i += 1) {
+      json = await fetchJson(`${BASE}?serviceKey=${encKey}&pageNo=${n}&numOfRows=${ROWS}&_type=json`, `hira p${n}`)
+      const header = json?.response?.header
+      if (header?.resultCode === '00') break
+      if (i >= 4) throw new Error(`hira p${n}: ${JSON.stringify(header).slice(0, 200)}`)
+      await sleep(3000 * i)
+    }
     const b = json.response.body
     const it = b.items?.item ?? []
     return { total: b.totalCount, rows: Array.isArray(it) ? it : [it] }
   }
   const first = await page(1)
+  // 2026-12 실측: 정상 코드(00)로 0건을 준다. 원본이 빈 것이지 백신이 없어진 게 아니다.
+  if (!(first.total > 0)) throw new Error('hira: 원본이 0건을 돌려줬다 (심평원 쪽 장애)')
   const pages = Math.ceil(first.total / ROWS)
   const keep = []
   const take = (rows) => {
@@ -287,34 +296,48 @@ async function main() {
   console.error(`  받은 서비스 ${gov.fetched} · 사람 대상 접종 지원 ${gov.items.length} · 독감 ${flu.length} · 지역 못 맞춤 ${gov.unmatched.length}`)
   if (gov.items.length < 20 || flu.length < 20) throw new Error('보조금24 결과가 너무 적습니다 — 키·필터를 확인하세요')
 
-  // 로컬 시험용: 이미 받아 둔 '예방접종료/' 행 파일을 주면 18만 행을 다시 긁지 않는다.
-  const rowsFile = process.env.HIRA_ROWS_FILE
+  // 두 원본은 서로 무관하다. 심평원이 죽었다고 지자체 지원 공고까지 멈추지 않게,
+  // 가격은 실패하면 **직전 값을 그대로 두고** 지원 정보만 갱신한다. 실패는 끝에서 exit 3 으로 알린다.
+  let prices = null
   let hira
-  if (rowsFile) {
-    const fs = await import('node:fs')
-    const rows = JSON.parse(fs.readFileSync(rowsFile, 'utf8'))
-    hira = { rows, total: Number(process.env.HIRA_TOTAL) || rows.length, pages: 0 }
-    console.error(`심평원 행 파일 사용: ${rowsFile} (${rows.length} 행)`)
-  } else {
-    console.error('심평원 비급여 병원별 가격 수집 중… (18만 행, 몇 분 걸림)')
-    hira = await fetchHiraRows()
+  let priceError = null
+  try {
+    // 로컬 시험용: 이미 받아 둔 '예방접종료/' 행 파일을 주면 18만 행을 다시 긁지 않는다.
+    const rowsFile = process.env.HIRA_ROWS_FILE
+    if (rowsFile) {
+      const rows = JSON.parse(readFileSync(rowsFile, 'utf8'))
+      hira = { rows, total: Number(process.env.HIRA_TOTAL) || rows.length, pages: 0 }
+      console.error(`심평원 행 파일 사용: ${rowsFile} (${rows.length} 행)`)
+    } else {
+      console.error('심평원 비급여 병원별 가격 수집 중… (18만 행, 몇 분 걸림)')
+      hira = await fetchHiraRows()
+    }
+    prices = buildPrices(hira)
+    console.error(`  전체 ${hira.total} 행 · 예방접종 ${hira.rows.length} 행 · 독감 일반 ${prices.groups.flu?.national.n ?? 0} · 고령자용 ${prices.groups['flu-senior']?.national.n ?? 0}`)
+    if (!prices.groups.flu || prices.groups.flu.national.n < 50) throw new Error('독감 가격 표본이 너무 적습니다')
+  } catch (e) {
+    prices = null
+    priceError = e.message
   }
-  const prices = buildPrices(hira)
-  console.error(`  전체 ${hira.total} 행 · 예방접종 ${hira.rows.length} 행 · 독감 일반 ${prices.groups.flu?.national.n ?? 0} · 고령자용 ${prices.groups['flu-senior']?.national.n ?? 0}`)
-  if (!prices.groups.flu || prices.groups.flu.national.n < 50) throw new Error('독감 가격 표본이 너무 적습니다')
+  const metaPath = resolve(OUT_DIR, 'meta.json')
+  const prevMeta = existsSync(metaPath) ? JSON.parse(readFileSync(metaPath, 'utf8')) : null
+  if (priceError && !(prevMeta?.prices && existsSync(resolve(OUT_DIR, 'prices.json')))) throw new Error(priceError)
 
   mkdirSync(OUT_DIR, { recursive: true })
   const note = '병원급 이상(상급종합·종합병원·병원·요양병원·한방병원 등)만 — 의원 가격은 없다. 값은 병원·제품별 (최저+최고)/2 의 분포, 100원 반올림.'
-  writeFileSync(resolve(OUT_DIR, 'prices.json'), `${JSON.stringify({ v: 1, scope: note, groups: prices.groups })}\n`)
+  if (prices) writeFileSync(resolve(OUT_DIR, 'prices.json'), `${JSON.stringify({ v: 1, scope: note, groups: prices.groups })}\n`)
   writeFileSync(resolve(OUT_DIR, 'local-support.json'), `${JSON.stringify({ v: 1, items: gov.items })}\n`)
   writeFileSync(
-    resolve(OUT_DIR, 'meta.json'),
+    metaPath,
     `${JSON.stringify(
       {
         fetchedAt: new Date().toISOString(),
         baseDate: today,
         localSupport: { fetched: gov.fetched, items: gov.items.length, flu: flu.length, orgs: new Set(gov.items.map((i) => i.org)).size, unmatched: gov.unmatched },
-        prices: { hospitalRows: hira.total, vaccineRows: hira.rows.length, products: prices.products },
+        // fetchedAt 은 가격을 마지막으로 제대로 받은 때다. 위의 fetchedAt 과 벌어지면 가격만 묵은 것이다.
+        prices: prices
+          ? { fetchedAt: new Date().toISOString(), hospitalRows: hira.total, vaccineRows: hira.rows.length, products: prices.products }
+          : { ...prevMeta.prices, fetchedAt: prevMeta.prices.fetchedAt ?? prevMeta.fetchedAt },
         sources: ['행정안전부 대한민국 공공서비스(혜택) 정보', '건강보험심사평가원 비급여진료비정보조회서비스'],
       },
       null,
@@ -322,6 +345,10 @@ async function main() {
     )}\n`,
   )
   console.error(`저장: ${OUT_DIR}`)
+  if (priceError) {
+    console.error(`⚠ 가격은 직전 값을 유지했다: ${priceError}`)
+    process.exitCode = 3
+  }
 }
 
 main().catch((e) => {

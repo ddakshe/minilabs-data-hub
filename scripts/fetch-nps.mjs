@@ -5,7 +5,10 @@
  *   node scripts/fetch-nps.mjs
  *
  * 소비자: nps-region-mini(우리동네 연금).
- *   regions.json      시도 17개의 1인당 월평균 수령액과 순위 (2-3 ÷ 2-11)
+ *   regions-v2.json   시도별 1인당 월평균 수령액과 순위 (2-3 ÷ 2-11). 지금 원본 그대로다
+ *                     (2026-08 기준부터 광주·전남이 '전남광주통합' 하나로 묶여 16개).
+ *   regions.json      시도 17개 시절의 같은 표. 이미 배포된 앱이 17개가 아니면 통째로 거부하므로
+ *                     17개가 아닐 때는 **건드리지 않고** 마지막 17개짜리(2026-06)를 남겨 둔다.
  *   distribution.json 월 수급금액 분포 × 성별 × 가입기간 (2-6-1) + 가입기간별 평균 (2-13)
  *   stats.json        21년 추이 (2-2·2-10) · 수급기간별 (2-4) · 연령대별 (2-5-1)
  *
@@ -61,6 +64,15 @@ const UA = 'Mozilla/5.0 (compatible; minilabs-data-hub/1.0)'
  *    문제가 없지만, 과거 게시물로 파서를 검증할 때는 2024 이후를 쓴다.
  */
 const SCHEMA_FROM = '2021-01'
+
+/**
+ * 원본에 나타난 시도 목록. 광주·전남 통합으로 2026-08 기준부터 16개다(그전까지 17개).
+ * 여기 없는 구성이면 죽는다 — 행이 빠진 표를 조용히 순위로 내보내지 않기 위해서다.
+ */
+const SIDO_16 = ['서울', '부산', '대구', '인천', '전남광주통합', '대전', '울산', '세종',
+  '경기', '강원', '충북', '충남', '전북', '경북', '경남', '제주']
+const SIDO_17 = [...SIDO_16.filter((n) => n !== '전남광주통합'), '광주', '전남']
+const SIDO_SETS = [SIDO_16, SIDO_17]
 
 const dec949 = new TextDecoder('euc-kr')
 
@@ -162,14 +174,14 @@ function parseCsv(text) {
 }
 
 /**
- * 지역별 표인지 내용으로 판별한다. 헤더에 급여종류 6열이 있고 17개 시도 행이 있으면 맞다.
+ * 지역별 표인지 내용으로 판별한다. 헤더에 급여종류 6열이 있고 시도 행이 있으면 맞다.
  * 2-3(수급자수)과 2-11(수급금액)은 **헤더도 행도 완전히 같아서** 이것만으로는 구분되지 않는다.
  */
 function isRegionTable(rows) {
-  if (rows.length !== 18) return false
+  if (!SIDO_SETS.some((set) => rows.length === set.length + 1)) return false
   const h = rows[0].map((v) => v.trim())
   if (!TYPES.every((t) => h.includes(t.label))) return false
-  return rows[1][0].trim() === '서울' && rows[17][0].trim() === '제주'
+  return rows[1][0].trim() === '서울' && rows[rows.length - 1][0].trim() === '제주'
 }
 
 /**
@@ -564,10 +576,11 @@ function validate(data) {
 
   if (!/^\d{4}-\d{2}$/.test(data.baseMonth)) fail(`baseMonth 형식 ${data.baseMonth}`)
   if (data.baseMonth < SCHEMA_FROM) fail(`baseMonth ${data.baseMonth} 가 스키마 시작 이전`)
-  if (data.regions.length !== 17) fail(`시도가 17개가 아니라 ${data.regions.length}개`)
-
   const names = new Set(data.regions.map((r) => r.name))
-  if (names.size !== 17) fail('지역명이 중복된다')
+  if (names.size !== data.regions.length) fail('지역명이 중복된다')
+  if (!SIDO_SETS.some((set) => set.length === names.size && set.every((n) => names.has(n)))) {
+    fail(`모르는 시도 구성 ${names.size}개: ${[...names].join(', ')}`)
+  }
 
   for (const r of data.regions) {
     if (r.old.count <= 0) fail(`${r.name} 노령 수급자수가 0 이하`)
@@ -581,7 +594,7 @@ function validate(data) {
   if (n < 400_000 || n > 1_200_000) fail(`전국 노령 평균이 ${n}원 — 범위 밖`)
 
   const ranks = data.regions.map((r) => r.rank).sort((a, b) => a - b)
-  if (ranks.some((v, i) => v !== i + 1)) fail('순위가 1..17 연속이 아니다')
+  if (ranks.some((v, i) => v !== i + 1)) fail('순위가 1부터 연속이 아니다')
 }
 
 /** 분포도 조용히 틀릴 수 있다. 합계와 단조성으로 막는다. */
@@ -639,7 +652,9 @@ async function main() {
   validateStats(stats, data.national.old.count)
 
   await fs.mkdir(OUT_DIR, { recursive: true })
-  await fs.writeFile(path.join(OUT_DIR, 'regions.json'), JSON.stringify(data, null, 1) + '\n')
+  const regionsJson = JSON.stringify(data, null, 1) + '\n'
+  await fs.writeFile(path.join(OUT_DIR, 'regions-v2.json'), regionsJson)
+  if (data.regions.length === 17) await fs.writeFile(path.join(OUT_DIR, 'regions.json'), regionsJson)
   await fs.writeFile(path.join(OUT_DIR, 'distribution.json'), JSON.stringify(dist, null, 1) + '\n')
   await fs.writeFile(path.join(OUT_DIR, 'stats.json'), JSON.stringify(stats, null, 1) + '\n')
 
@@ -664,10 +679,10 @@ async function main() {
   }
   await fs.writeFile(path.join(OUT_DIR, 'meta.json'), JSON.stringify(meta, null, 1) + '\n')
 
-  console.log(`✓ nps/regions.json — ${data.baseMonth} 기준, 시도 ${data.regions.length}개`)
+  console.log(`✓ nps/regions-v2.json — ${data.baseMonth} 기준, 시도 ${data.regions.length}개`)
   console.log(`  전국 노령 1인당 월평균 ${data.national.old.avg.toLocaleString()}원`)
   console.log(`  1위 ${data.regions[0].name} ${data.regions[0].old.avg.toLocaleString()}원 / ` +
-    `17위 ${data.regions[16].name} ${data.regions[16].old.avg.toLocaleString()}원`)
+    `${data.regions.length}위 ${data.regions.at(-1).name} ${data.regions.at(-1).old.avg.toLocaleString()}원`)
   const all = dist.groups.find((g) => g.key === 'all')
   console.log(`✓ nps/distribution.json — 비교군 ${dist.groups.length}개 × 구간 ${dist.bands.length}개`)
   console.log(`  전체 ${all.total.toLocaleString()}명 · 20년이상 평균 ${dist.byTerm['20년이상'].avg.toLocaleString()}원`)

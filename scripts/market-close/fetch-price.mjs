@@ -27,7 +27,7 @@ import { fetchRetry } from './net.mjs';
 import { resolveTargets } from './targets.mjs';
 
 const BASE =
-  'https://apis.data.go.kr/1160100/service/GetStockSecuritiesInfoService/getStockPriceInfo';
+  'https://apis.data.go.kr/1160100/GetStockSecuritiesInfoService_V2/getStockPriceInfo_V2';
 
 const ABS_MAX_CALLS = 60;   // 절대 상한 — 종목 수와 무관하게 넘지 않는다
 // 아카이브 backfill 때문에 1년치로는 부족하다. 120일 전 리포트도 '그날 기준 1년' 창이

@@ -6,7 +6,7 @@
 //   - 어댑터 실패/없음 → 직전 데이터 유지, 그마저 없으면 fallbacks에 링크전용 카드
 //     (틀린 금액을 보여주느니 링크로 넘긴다)
 //
-// ⚠ **2단계 파이프라인의 1단계다.** 현대·제네시스·KGM은 JS 렌더링이라
+// ⚠ **2단계 파이프라인의 1단계다.** 현대·제네시스·KGM·르노는 JS 렌더링이라
 //   fetch-car-deals-pw.mjs(2단계)가 같은 파일에 병합한다. 여기서 그 브랜드를 버리면
 //   2단계 결과가 매달 증발한다 — 어댑터가 없어도 직전 데이터를 반드시 물려준다.
 //   (2026-08-28 사고: 현대 36건이 이 경로로 통째로 사라졌다)
@@ -219,101 +219,9 @@ async function kia() {
   return items
 }
 
-/**
- * 르노코리아 — `.accordion_item` = 차종 1개.
- * 혜택이 시맨틱 클래스 없이 헤딩 텍스트로만 구분돼서, 텍스트 라인 단위로 섹션을 나눈다.
- *
- * 섹션:
- *   "한정 수량 현장 특별 할인" / "이달의 특별 혜택"  → benefits
- *   "기본 혜택"                                    → benefits (전시차 할인 등)
- *   "재구매 고객", "노후차", "침수 피해"             → conditionalBenefits (대상 한정)
- *
- * 생산분별 혜택("25년 생산분", "26년 1,2월 생산분")은 택일이므로 exclusiveGroup으로 묶는다.
- */
-async function renault() {
-  const url = 'https://www.renault.co.kr/ko/buy/tm_purchasing.jsp'
-  const $ = cheerio.load(await httpText(url))
-  const endsAt = endOfMonthKST()
-  const items = []
-
-  $('.accordion_item').each((_, el) => {
-    const $el = $(el)
-    const text = $el.text().replace(/\s+/g, ' ').trim()
-
-    const model = clean($el.find('h3, h2, .model_name, strong').first().text())
-      || text.split(/\s+/)[0]
-    if (!model) return
-
-    let section = ''
-
-    const basePrice = (() => {
-      // "차량가 4,763만 9천 원" / "가솔린 차량가 3,936만 원"
-      const m = text.match(/차량가\s*([\d,]+)만(?:\s*([\d,]+)천)?\s*원/)
-      if (!m) return null
-      return Number(m[1].replace(/,/g, '')) * 10000 + (m[2] ? Number(m[2]) * 1000 : 0)
-    })()
-
-    // 차종별 시승신청 링크(h_carsel로 차종이 구분된다). 상단·하단 공통 배너 링크는 제외한다.
-    const td = $el.find('a[href*="app_testdrive"][href*="h_carsel"]').first().attr('href')
-    const testDriveUrl = td ? new URL(td, 'https://www.renault.co.kr').toString() : null
-
-    const benefits = []
-    const conditionalBenefits = []
-
-    // .benefit_box.special_benefit 안에서 span=섹션 제목, li=개별 혜택.
-    // 문서 순서대로 훑으면서 현재 섹션을 추적한다. "유의 사항" 섹션은 통째로 버린다
-    // (트림 기준·금리 조건 같은 각주라 혜택이 아니다).
-    $el.find('.benefit_box.special_benefit').find('span, li').each((__, node) => {
-      const tag = node.tagName
-      const raw = clean($(node).text())
-      if (!raw) return
-
-      if (tag === 'span') {
-        section = /유의\s*사항/.test(raw) ? 'skip' : raw
-        return
-      }
-      if (section === 'skip') return
-
-      // 한 항목에 금액이 여럿이면("유류비 200만 원 지원 또는 옵션 최대 250만 원") 택일이므로 큰 쪽.
-      const amounts = [...raw.matchAll(/([\d,]+)\s*만\s*원/g)].map(
-        (mm) => Number(mm[1].replace(/,/g, '')) * 10000
-      )
-      if (amounts.length === 0) return
-      const amount = Math.max(...amounts)
-
-      // 라벨은 첫 금액 앞까지. 뒤쪽은 "~ 지원/증정" 같은 서술이라 잘라도 뜻이 산다.
-      const label = cleanLabel(raw.split(/[\d,]+\s*만\s*원/)[0]).replace(/[,\s]+$/, '') || raw.slice(0, 40)
-
-      const benefit = { label, amount }
-      if (amounts.length > 1) benefit.note = raw
-
-      if (/재구매|노후차|침수|보유\s*고객|중고차\s*보유/.test(raw)) {
-        conditionalBenefits.push(benefit)
-        return
-      }
-      benefits.push(tagExclusive(benefit))
-    })
-
-    if (benefits.length === 0 && conditionalBenefits.length === 0) return
-
-    items.push({
-      brand: 'renault',
-      model,
-      basePrice,
-      benefits,
-      conditionalBenefits,
-      testDriveUrl,
-      endsAt,
-      isEv: false,
-    })
-  })
-
-  return items
-}
-
 // 어댑터 레지스트리: 여기 추가하면 자동 수집 대상이 된다.
-// 현대·KGM은 JS 렌더링이라 fetch-car-deals-pw.mjs(Playwright)에서 처리한다.
-const ADAPTERS = { kia, renault }
+// 현대·제네시스·KGM·르노는 JS 렌더링이라 fetch-car-deals-pw.mjs(Playwright)에서 처리한다.
+const ADAPTERS = { kia }
 
 // ───────────────────────── 브랜드 메타 ─────────────────────────
 // 국산 5사. 수입차는 다루지 않는다.
@@ -322,7 +230,7 @@ const BRANDS = [
   { id: 'kia', name: '기아', url: 'https://www.kia.com/kr/buy/special-offers' },
   { id: 'genesis', name: '제네시스', url: 'https://www.genesis.com/kr/ko/support/genesis-events.html' },
   { id: 'kgm', name: 'KGM', url: 'https://www.kg-mobility.com/od/promotion/monthly-benefits' },
-  { id: 'renault', name: '르노코리아', url: 'https://www.renault.co.kr/ko/buy/tm_purchasing.jsp' },
+  { id: 'renault', name: '르노코리아', url: 'https://www.renault.co.kr/purchase-benefits.html' },
 ]
 
 async function readExisting() {

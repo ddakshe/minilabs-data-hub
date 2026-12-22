@@ -47,12 +47,13 @@ jobs:
       - name: Check for changes
         id: diff
         run: |
-          if git diff --quiet -- nps/; then
+          git add -A nps/   # 새로 생긴 파일(regions-v2.json)도 변경으로 센다
+          if git diff --cached --quiet -- nps/; then
             echo "changed=false" >> "$GITHUB_OUTPUT"
             echo "No changes — skipping commit."
           else
             echo "changed=true" >> "$GITHUB_OUTPUT"
-            git --no-pager diff --stat nps/
+            git --no-pager diff --cached --stat nps/
           fi
 
       # 기준월이 올라갔는지 남긴다. 앱은 이 기준월을 화면에 표시하므로
