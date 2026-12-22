@@ -19,9 +19,10 @@ concurrency:
 
 jobs:
   fetch:
-    # 🚨 ubuntu-latest 로 되돌리지 말 것. 2026-11 에 latest 가 26.04 로 바뀌면서
-    #    Playwright 1.59 가 「does not support chromium on ubuntu26.04」 로 설치부터 죽었다.
-    runs-on: ubuntu-24.04
+    # 🚨 롯데쇼핑은 해외 IP(GitHub 러너)에 빈 목록을 준다 — 12-22 에 6개 지점이 0건으로 덮였다.
+    #    국내 IP(이 맥)에서는 정상이라 fetch-kosis · fetch-ott 처럼 셀프호스티드를 쓴다.
+    runs-on: [self-hosted, macOS, ARM64]
+    timeout-minutes: 20
     steps:
       - name: Checkout
         uses: actions/checkout@v4
@@ -37,7 +38,7 @@ jobs:
         run: npm ci
 
       - name: Install Playwright browsers
-        run: npx playwright install chromium --with-deps
+        run: npx playwright install chromium
 
       - name: Show trigger context
         run: |

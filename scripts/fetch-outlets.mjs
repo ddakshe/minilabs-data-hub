@@ -252,6 +252,23 @@ async function scrapeMario(page) {
 
 // ───────────────────────── 메인 ─────────────────────────
 
+// 0건은 「행사 없음」보다 차단·페이지 변경일 때가 많다. 직전 행사가 남아 있으면 덮지 않고
+// 아직 안 끝난 것만 유지한다(updatedAt 도 그대로 둔다). 끝난 행사는 이렇게 자연히 빠진다.
+function applyEvents(outlet, events, today) {
+  const kept = (outlet.events ?? []).filter((e) => {
+    const dl = daysLeft(e.endDate)
+    return dl === null || dl >= 0
+  })
+  if (events.length === 0 && kept.length > 0) {
+    console.warn(`    ⚠ 0건 — 진행 중인 직전 행사 ${kept.length}건 유지`)
+    outlet.events = kept
+    return true
+  }
+  outlet.events = events
+  outlet.updatedAt = today
+  return true
+}
+
 async function main() {
   const outlets = JSON.parse(await fs.readFile(OUTPUT_PATH, 'utf-8'))
   const outletMap = Object.fromEntries(outlets.map(o => [o.id, o]))
@@ -273,9 +290,7 @@ async function main() {
           console.log(`  ${outlet.name} (${outlet.branchCd})...`)
           const events = await scrapeHyundaiBranch(page, outlet.branchCd)
           console.log(`    → 이벤트 ${events.length}건`)
-          outletMap[outlet.id].events = events
-          outletMap[outlet.id].updatedAt = today
-          anyUpdated = true
+          if (applyEvents(outletMap[outlet.id], events, today)) anyUpdated = true
         } catch (err) {
           console.error(`    ✗ ${outlet.name} 실패:`, err.message)
         }
@@ -293,9 +308,7 @@ async function main() {
           console.log(`  ${outlet.name} (${outlet.storeCode})...`)
           const events = await scrapeShinsegaeBranch(page, outlet.storeCode)
           console.log(`    → 이벤트 ${events.length}건`)
-          outletMap[outlet.id].events = events
-          outletMap[outlet.id].updatedAt = today
-          anyUpdated = true
+          if (applyEvents(outletMap[outlet.id], events, today)) anyUpdated = true
         } catch (err) {
           console.error(`    ✗ ${outlet.name} 실패:`, err.message)
         }
@@ -313,9 +326,7 @@ async function main() {
           console.log(`  ${outlet.name} (${outlet.cstrCd})...`)
           const events = await scrapeLotteBranch(page, outlet.cstrCd)
           console.log(`    → 이벤트 ${events.length}건`)
-          outletMap[outlet.id].events = events
-          outletMap[outlet.id].updatedAt = today
-          anyUpdated = true
+          if (applyEvents(outletMap[outlet.id], events, today)) anyUpdated = true
         } catch (err) {
           console.error(`    ✗ ${outlet.name} 실패:`, err.message)
         }
