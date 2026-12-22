@@ -1,0 +1,342 @@
+{
+ "baseMonth": "2026-08",
+ "unit": "원",
+ "note": "원본 CSV 의 수급금액은 백만원 단위다. 여기서는 원으로 환산했다.",
+ "types": [
+  {
+   "key": "old",
+   "ko": "노령연금"
+  },
+  {
+   "key": "disabled",
+   "ko": "장애연금"
+  },
+  {
+   "key": "survivor",
+   "ko": "유족연금"
+  }
+ ],
+ "national": {
+  "old": {
+   "count": 6702199,
+   "amount": 4199908000000,
+   "avg": 626646
+  },
+  "disabled": {
+   "count": 66607,
+   "amount": 37262000000,
+   "avg": 559431
+  },
+  "survivor": {
+   "count": 1131529,
+   "amount": 359482000000,
+   "avg": 317696
+  }
+ },
+ "regions": [
+  {
+   "name": "울산",
+   "old": {
+    "count": 144741,
+    "amount": 122639000000,
+    "avg": 847300
+   },
+   "disabled": {
+    "count": 1578,
+    "amount": 860000000,
+    "avg": 544994
+   },
+   "survivor": {
+    "count": 22511,
+    "amount": 9008000000,
+    "avg": 400160
+   },
+   "rank": 1
+  },
+  {
+   "name": "세종",
+   "old": {
+    "count": 30735,
+    "amount": 21165000000,
+    "avg": 688629
+   },
+   "disabled": {
+    "count": 332,
+    "amount": 224000000,
+    "avg": 674699
+   },
+   "survivor": {
+    "count": 4864,
+    "amount": 1573000000,
+    "avg": 323396
+   },
+   "rank": 2
+  },
+  {
+   "name": "경기",
+   "old": {
+    "count": 1582653,
+    "amount": 1047692000000,
+    "avg": 661985
+   },
+   "disabled": {
+    "count": 16634,
+    "amount": 9975000000,
+    "avg": 599675
+   },
+   "survivor": {
+    "count": 236122,
+    "amount": 79930000000,
+    "avg": 338511
+   },
+   "rank": 3
+  },
+  {
+   "name": "서울",
+   "old": {
+    "count": 1122200,
+    "amount": 737916000000,
+    "avg": 657562
+   },
+   "disabled": {
+    "count": 9168,
+    "amount": 5632000000,
+    "avg": 614311
+   },
+   "survivor": {
+    "count": 166445,
+    "amount": 58842000000,
+    "avg": 353522
+   },
+   "rank": 4
+  },
+  {
+   "name": "인천",
+   "old": {
+    "count": 372980,
+    "amount": 239919000000,
+    "avg": 643249
+   },
+   "disabled": {
+    "count": 4224,
+    "amount": 2267000000,
+    "avg": 536695
+   },
+   "survivor": {
+    "count": 57000,
+    "amount": 19018000000,
+    "avg": 333649
+   },
+   "rank": 5
+  },
+  {
+   "name": "경남",
+   "old": {
+    "count": 478047,
+    "amount": 302114000000,
+    "avg": 631976
+   },
+   "disabled": {
+    "count": 5289,
+    "amount": 2801000000,
+    "avg": 529590
+   },
+   "survivor": {
+    "count": 88004,
+    "amount": 27069000000,
+    "avg": 307588
+   },
+   "rank": 6
+  },
+  {
+   "name": "대전",
+   "old": {
+    "count": 167278,
+    "amount": 104056000000,
+    "avg": 622054
+   },
+   "disabled": {
+    "count": 1762,
+    "amount": 935000000,
+    "avg": 530647
+   },
+   "survivor": {
+    "count": 26227,
+    "amount": 8510000000,
+    "avg": 324475
+   },
+   "rank": 7
+  },
+  {
+   "name": "부산",
+   "old": {
+    "count": 492523,
+    "amount": 300776000000,
+    "avg": 610684
+   },
+   "disabled": {
+    "count": 4725,
+    "amount": 2673000000,
+    "avg": 565714
+   },
+   "survivor": {
+    "count": 86299,
+    "amount": 28487000000,
+    "avg": 330097
+   },
+   "rank": 8
+  },
+  {
+   "name": "충북",
+   "old": {
+    "count": 229687,
+    "amount": 137287000000,
+    "avg": 597713
+   },
+   "disabled": {
+    "count": 2315,
+    "amount": 1192000000,
+    "avg": 514903
+   },
+   "survivor": {
+    "count": 40669,
+    "amount": 11891000000,
+    "avg": 292385
+   },
+   "rank": 9
+  },
+  {
+   "name": "경북",
+   "old": {
+    "count": 427548,
+    "amount": 254708000000,
+    "avg": 595741
+   },
+   "disabled": {
+    "count": 4066,
+    "amount": 2224000000,
+    "avg": 546975
+   },
+   "survivor": {
+    "count": 85742,
+    "amount": 24857000000,
+    "avg": 289905
+   },
+   "rank": 10
+  },
+  {
+   "name": "대구",
+   "old": {
+    "count": 326943,
+    "amount": 190799000000,
+    "avg": 583585
+   },
+   "disabled": {
+    "count": 3379,
+    "amount": 1702000000,
+    "avg": 503699
+   },
+   "survivor": {
+    "count": 55967,
+    "amount": 17452000000,
+    "avg": 311827
+   },
+   "rank": 11
+  },
+  {
+   "name": "강원",
+   "old": {
+    "count": 227657,
+    "amount": 131276000000,
+    "avg": 576639
+   },
+   "disabled": {
+    "count": 2362,
+    "amount": 1149000000,
+    "avg": 486452
+   },
+   "survivor": {
+    "count": 41666,
+    "amount": 12143000000,
+    "avg": 291437
+   },
+   "rank": 12
+  },
+  {
+   "name": "제주",
+   "old": {
+    "count": 82075,
+    "amount": 46882000000,
+    "avg": 571209
+   },
+   "disabled": {
+    "count": 834,
+    "amount": 444000000,
+    "avg": 532374
+   },
+   "survivor": {
+    "count": 15492,
+    "amount": 4679000000,
+    "avg": 302027
+   },
+   "rank": 13
+  },
+  {
+   "name": "충남",
+   "old": {
+    "count": 299181,
+    "amount": 170788000000,
+    "avg": 570852
+   },
+   "disabled": {
+    "count": 2964,
+    "amount": 1600000000,
+    "avg": 539811
+   },
+   "survivor": {
+    "count": 55830,
+    "amount": 15510000000,
+    "avg": 277808
+   },
+   "rank": 14
+  },
+  {
+   "name": "전남광주통합",
+   "old": {
+    "count": 448405,
+    "amount": 248665000000,
+    "avg": 554554
+   },
+   "disabled": {
+    "count": 4402,
+    "amount": 2329000000,
+    "avg": 529078
+   },
+   "survivor": {
+    "count": 95559,
+    "amount": 26417000000,
+    "avg": 276447
+   },
+   "rank": 15
+  },
+  {
+   "name": "전북",
+   "old": {
+    "count": 269546,
+    "amount": 143226000000,
+    "avg": 531360
+   },
+   "disabled": {
+    "count": 2573,
+    "amount": 1255000000,
+    "avg": 487757
+   },
+   "survivor": {
+    "count": 53132,
+    "amount": 14096000000,
+    "avg": 265302
+   },
+   "rank": 16
+  }
+ ]
+}
