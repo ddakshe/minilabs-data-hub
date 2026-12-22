@@ -148,7 +148,15 @@ jobs:
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           DATE_KST=$(TZ=Asia/Seoul date "+%Y-%m-%d")
           git commit -m "chore(market-close): refresh ($DATE_KST)"
-          git push
+          # 🔴 09-11 에 푸시 경합으로 수집한 데이터를 통째로 잃었다 — 15:50:52 푸시가
+          #    20초 전 들어간 다른 커밋에 밀려 튕겼는데, 이 워크플로만 재시도가 없었다.
+          #    같은 시간대에 사람 커밋·다른 수집 커밋이 몰리므로 되받아 3번까지 다시 민다.
+          for i in 1 2 3; do
+            git push && break
+            [ "$i" = 3 ] && exit 1
+            sleep $((i * 5))
+            git pull --rebase origin main
+          done
 
       - name: Summary
         if: always()
