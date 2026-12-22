@@ -1,0 +1,101 @@
+{
+  "code": "310210",
+  "name": "보로노이",
+  "market": "KOSDAQ",
+  "basDt": "20260716",
+  "price": {
+    "code": "310210",
+    "name": "보로노이",
+    "market": "KOSDAQ",
+    "basDt": "20260716",
+    "close": 145600,
+    "vs": -4400,
+    "fltRt": -2.93,
+    "open": 150100,
+    "high": 152300,
+    "low": 141000,
+    "prevClose": 150000,
+    "volume": 56334,
+    "tradeValue": 8138587400,
+    "week52": {
+      "low": 108500,
+      "high": 363500,
+      "position": 0.14549019607843136,
+      "days": 245,
+      "from": "20250716"
+    },
+    "recent5": [
+      {
+        "basDt": "20260710",
+        "fltRt": -1.66,
+        "open": 164000,
+        "high": 172800,
+        "low": 160600,
+        "close": 166200
+      },
+      {
+        "basDt": "20260713",
+        "fltRt": -10.29,
+        "open": 161400,
+        "high": 169500,
+        "low": 147700,
+        "close": 149100
+      },
+      {
+        "basDt": "20260714",
+        "fltRt": -2.82,
+        "open": 150500,
+        "high": 151000,
+        "low": 135200,
+        "close": 144900
+      },
+      {
+        "basDt": "20260715",
+        "fltRt": 3.52,
+        "open": 145500,
+        "high": 154400,
+        "low": 145500,
+        "close": 150000
+      },
+      {
+        "basDt": "20260716",
+        "fltRt": -2.93,
+        "open": 150100,
+        "high": 152300,
+        "low": 141000,
+        "close": 145600
+      }
+    ],
+    "volumeVs20d": {
+      "avg20": 85507,
+      "ratio": 0.66
+    },
+    "source": {
+      "api": "data.go.kr 금융위원회_주식시세정보",
+      "rows": 535,
+      "rows52w": 244
+    },
+    "generatedAt": "2026-12-22T05:23:25.862Z"
+  },
+  "facts": [
+    "코스닥보다 1.6%p 높았어요.",
+    "거래량은 20일 평균의 0.7배예요.",
+    "시가보다 4,500원 낮게 마감했어요."
+  ],
+  "news": [],
+  "dart": [],
+  "priceOnly": true,
+  "marketIndex": {
+    "name": "코스닥",
+    "clpr": 791.84,
+    "vs": -37.59,
+    "fltRt": -4.53
+  },
+  "sources": {
+    "price": "data.go.kr 금융위원회_주식시세정보",
+    "news": null,
+    "dart": null,
+    "marketIndex": "data.go.kr 금융위원회_지수시세정보"
+  },
+  "builtAt": "2026-12-22T05:23:25.862Z"
+}

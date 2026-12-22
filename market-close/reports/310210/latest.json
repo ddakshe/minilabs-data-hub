@@ -1,0 +1,140 @@
+{
+  "code": "310210",
+  "name": "보로노이",
+  "market": "KOSDAQ",
+  "basDt": "20261221",
+  "price": {
+    "code": "310210",
+    "name": "보로노이",
+    "market": "KOSDAQ",
+    "basDt": "20261221",
+    "close": 212500,
+    "vs": 4000,
+    "fltRt": 1.92,
+    "open": 212000,
+    "high": 221000,
+    "low": 210000,
+    "prevClose": 208500,
+    "volume": 143634,
+    "tradeValue": 30848124000,
+    "week52": {
+      "low": 95300,
+      "high": 363500,
+      "position": 0.4369873228933632,
+      "days": 244,
+      "from": "20251221"
+    },
+    "recent5": [
+      {
+        "basDt": "20261215",
+        "fltRt": 0.05,
+        "open": 188400,
+        "high": 191800,
+        "low": 182100,
+        "close": 189100
+      },
+      {
+        "basDt": "20261216",
+        "fltRt": -1.75,
+        "open": 187300,
+        "high": 197500,
+        "low": 184100,
+        "close": 185800
+      },
+      {
+        "basDt": "20261217",
+        "fltRt": 8.18,
+        "open": 191000,
+        "high": 212500,
+        "low": 191000,
+        "close": 201000
+      },
+      {
+        "basDt": "20261218",
+        "fltRt": 3.73,
+        "open": 200000,
+        "high": 221000,
+        "low": 197700,
+        "close": 208500
+      },
+      {
+        "basDt": "20261221",
+        "fltRt": 1.92,
+        "open": 212000,
+        "high": 221000,
+        "low": 210000,
+        "close": 212500
+      }
+    ],
+    "volumeVs20d": {
+      "avg20": 155657,
+      "ratio": 0.92
+    },
+    "source": {
+      "api": "data.go.kr 금융위원회_주식시세정보",
+      "rows": 535,
+      "rows52w": 244
+    },
+    "generatedAt": "2026-12-22T05:22:24.671Z"
+  },
+  "facts": [
+    "코스닥보다 0.28%p 높았어요.",
+    "거래량은 20일 평균의 0.9배예요.",
+    "시가보다 500원 높게 마감했어요."
+  ],
+  "news": [
+    {
+      "title": "앤스로픽이 불 지핀 'AI 바이오' 혁명..보로노이, 온코크로스 등 들썩",
+      "source": "파이낸스스코프",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5zZ2RuaXdsMDI0QzFGLUx6SWlMb1JhWjB3ZzhmOEk3N2JRcWtadGpEYm9nNWE2Vm1tVnVXSTQ0TlE0bDRrWlp6NmxtQlQ1bDdMRVFiRmJsT3lnNko4Yl9RbUdYdFI5LTE1N2c?oc=5",
+      "publishedAt": "2026-12-21T04:40:00.000Z"
+    }
+  ],
+  "dart": [],
+  "ownership": [
+    {
+      "kind": "major",
+      "date": "20261214",
+      "holder": "김현태",
+      "ratio": 40.37,
+      "ratioChange": 0,
+      "reason": "보유주식등에 관한 계약 변경(주식담보대출 연장)",
+      "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261214000474"
+    },
+    {
+      "kind": "major",
+      "date": "20261207",
+      "holder": "김현태",
+      "ratio": 40.37,
+      "ratioChange": 0,
+      "reason": "보유주식등에 관한 계약 변경(주식담보대출 상환 및 대환 대출)",
+      "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261207000242"
+    },
+    {
+      "kind": "major",
+      "date": "20261123",
+      "holder": "김현태",
+      "ratio": 40.37,
+      "ratioChange": -0.2,
+      "reason": "보유주식등에 관한 계약 변경(주식담보대출 일부 상환 및 연장) · 보유주식등에 관한 계약 변경(주식담보대출 대환 대출)",
+      "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261123000078"
+    }
+  ],
+  "ownershipWindowDays": 90,
+  "marketIndex": {
+    "name": "코스닥",
+    "clpr": 759.19,
+    "vs": 12.27,
+    "fltRt": 1.64
+  },
+  "sources": {
+    "price": "data.go.kr 금융위원회_주식시세정보",
+    "news": "구글 뉴스 RSS",
+    "dart": "DART OpenAPI",
+    "ownership": "DART 지분공시 (대량보유·임원주요주주)",
+    "marketIndex": "data.go.kr 금융위원회_지수시세정보"
+  },
+  "builtAt": "2026-12-22T05:23:25.873Z",
+  "archiveDays": 120,
+  "archiveFrom": "20260629"
+}

@@ -1,0 +1,101 @@
+{
+  "code": "058470",
+  "name": "리노공업",
+  "market": "KOSDAQ",
+  "basDt": "20261216",
+  "price": {
+    "code": "058470",
+    "name": "리노공업",
+    "market": "KOSDAQ",
+    "basDt": "20261216",
+    "close": 52800,
+    "vs": 400,
+    "fltRt": 0.76,
+    "open": 51000,
+    "high": 53200,
+    "low": 50700,
+    "prevClose": 52400,
+    "volume": 312031,
+    "tradeValue": 16281989200,
+    "week52": {
+      "low": 44700,
+      "high": 127000,
+      "position": 0.09842041312272175,
+      "days": 245,
+      "from": "20251216"
+    },
+    "recent5": [
+      {
+        "basDt": "20261210",
+        "fltRt": 3.44,
+        "open": 54300,
+        "high": 55200,
+        "low": 52600,
+        "close": 54100
+      },
+      {
+        "basDt": "20261211",
+        "fltRt": -7.02,
+        "open": 51700,
+        "high": 51800,
+        "low": 49600,
+        "close": 50300
+      },
+      {
+        "basDt": "20261214",
+        "fltRt": 3.38,
+        "open": 51500,
+        "high": 52400,
+        "low": 50900,
+        "close": 52000
+      },
+      {
+        "basDt": "20261215",
+        "fltRt": 0.77,
+        "open": 51600,
+        "high": 52700,
+        "low": 50200,
+        "close": 52400
+      },
+      {
+        "basDt": "20261216",
+        "fltRt": 0.76,
+        "open": 51000,
+        "high": 53200,
+        "low": 50700,
+        "close": 52800
+      }
+    ],
+    "volumeVs20d": {
+      "avg20": 655197,
+      "ratio": 0.48
+    },
+    "source": {
+      "api": "data.go.kr 금융위원회_주식시세정보",
+      "rows": 535,
+      "rows52w": 244
+    },
+    "generatedAt": "2026-12-22T05:23:25.849Z"
+  },
+  "facts": [
+    "코스닥보다 1.84%p 높았어요.",
+    "거래량은 20일 평균의 0.5배예요.",
+    "시가보다 1,800원 높게 마감했어요."
+  ],
+  "news": [],
+  "dart": [],
+  "priceOnly": true,
+  "marketIndex": {
+    "name": "코스닥",
+    "clpr": 732.52,
+    "vs": -8,
+    "fltRt": -1.08
+  },
+  "sources": {
+    "price": "data.go.kr 금융위원회_주식시세정보",
+    "news": null,
+    "dart": null,
+    "marketIndex": "data.go.kr 금융위원회_지수시세정보"
+  },
+  "builtAt": "2026-12-22T05:23:25.849Z"
+}

@@ -1,0 +1,101 @@
+{
+  "code": "086520",
+  "name": "에코프로",
+  "market": "KOSDAQ",
+  "basDt": "20261208",
+  "price": {
+    "code": "086520",
+    "name": "에코프로",
+    "market": "KOSDAQ",
+    "basDt": "20261208",
+    "close": 75300,
+    "vs": 6000,
+    "fltRt": 8.66,
+    "open": 67700,
+    "high": 75300,
+    "low": 67600,
+    "prevClose": 69300,
+    "volume": 721968,
+    "tradeValue": 52584249500,
+    "week52": {
+      "low": 60600,
+      "high": 185000,
+      "position": 0.11816720257234727,
+      "days": 245,
+      "from": "20251208"
+    },
+    "recent5": [
+      {
+        "basDt": "20261202",
+        "fltRt": -1.89,
+        "open": 75600,
+        "high": 76700,
+        "low": 72100,
+        "close": 72500
+      },
+      {
+        "basDt": "20261203",
+        "fltRt": 3.45,
+        "open": 74400,
+        "high": 75400,
+        "low": 73400,
+        "close": 75000
+      },
+      {
+        "basDt": "20261204",
+        "fltRt": -6.67,
+        "open": 75400,
+        "high": 76500,
+        "low": 69800,
+        "close": 70000
+      },
+      {
+        "basDt": "20261207",
+        "fltRt": -1,
+        "open": 71100,
+        "high": 72000,
+        "low": 67600,
+        "close": 69300
+      },
+      {
+        "basDt": "20261208",
+        "fltRt": 8.66,
+        "open": 67700,
+        "high": 75300,
+        "low": 67600,
+        "close": 75300
+      }
+    ],
+    "volumeVs20d": {
+      "avg20": 738079,
+      "ratio": 0.98
+    },
+    "source": {
+      "api": "data.go.kr 금융위원회_주식시세정보",
+      "rows": 535,
+      "rows52w": 244
+    },
+    "generatedAt": "2026-12-22T05:23:25.825Z"
+  },
+  "facts": [
+    "코스닥보다 5.51%p 높았어요.",
+    "거래량은 20일 평균의 1.0배예요.",
+    "시가보다 7,600원 높게 마감했어요."
+  ],
+  "news": [],
+  "dart": [],
+  "priceOnly": true,
+  "marketIndex": {
+    "name": "코스닥",
+    "clpr": 729.53,
+    "vs": 22.26,
+    "fltRt": 3.15
+  },
+  "sources": {
+    "price": "data.go.kr 금융위원회_주식시세정보",
+    "news": null,
+    "dart": null,
+    "marketIndex": "data.go.kr 금융위원회_지수시세정보"
+  },
+  "builtAt": "2026-12-22T05:23:25.825Z"
+}

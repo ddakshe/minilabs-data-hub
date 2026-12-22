@@ -1,0 +1,101 @@
+{
+  "code": "000150",
+  "name": "두산",
+  "market": "KOSPI",
+  "basDt": "20261028",
+  "price": {
+    "code": "000150",
+    "name": "두산",
+    "market": "KOSPI",
+    "basDt": "20261028",
+    "close": 1013000,
+    "vs": 61000,
+    "fltRt": 6.41,
+    "open": 977000,
+    "high": 1033000,
+    "low": 949000,
+    "prevClose": 952000,
+    "volume": 100844,
+    "tradeValue": 101227187500,
+    "week52": {
+      "low": 747000,
+      "high": 2203000,
+      "position": 0.18269230769230768,
+      "days": 245,
+      "from": "20251028"
+    },
+    "recent5": [
+      {
+        "basDt": "20261022",
+        "fltRt": -4.45,
+        "open": 1038000,
+        "high": 1057000,
+        "low": 993000,
+        "close": 1009000
+      },
+      {
+        "basDt": "20261023",
+        "fltRt": -4.46,
+        "open": 957000,
+        "high": 964000,
+        "low": 917000,
+        "close": 964000
+      },
+      {
+        "basDt": "20261026",
+        "fltRt": -6.54,
+        "open": 925000,
+        "high": 945000,
+        "low": 899000,
+        "close": 901000
+      },
+      {
+        "basDt": "20261027",
+        "fltRt": 5.66,
+        "open": 932000,
+        "high": 976000,
+        "low": 931000,
+        "close": 952000
+      },
+      {
+        "basDt": "20261028",
+        "fltRt": 6.41,
+        "open": 977000,
+        "high": 1033000,
+        "low": 949000,
+        "close": 1013000
+      }
+    ],
+    "volumeVs20d": {
+      "avg20": 99624,
+      "ratio": 1.01
+    },
+    "source": {
+      "api": "data.go.kr 금융위원회_주식시세정보",
+      "rows": 535,
+      "rows52w": 244
+    },
+    "generatedAt": "2026-12-22T05:23:25.892Z"
+  },
+  "facts": [
+    "코스피보다 0.22%p 낮았어요.",
+    "거래량은 20일 평균의 1.0배예요.",
+    "시가보다 36,000원 높게 마감했어요."
+  ],
+  "news": [],
+  "dart": [],
+  "priceOnly": true,
+  "marketIndex": {
+    "name": "코스피",
+    "clpr": 6012.44,
+    "vs": 374.1,
+    "fltRt": 6.63
+  },
+  "sources": {
+    "price": "data.go.kr 금융위원회_주식시세정보",
+    "news": null,
+    "dart": null,
+    "marketIndex": "data.go.kr 금융위원회_지수시세정보"
+  },
+  "builtAt": "2026-12-22T05:23:25.892Z"
+}
