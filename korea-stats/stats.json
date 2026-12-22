@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-11",
+  "updatedAt": "2026-12-22",
   "source": "KOSIS Open API",
   "categories": [
     {
@@ -32,11 +32,11 @@
       "category": "society"
     },
     {
-      "id": "i_eco_export",
-      "emoji": "📈",
-      "title": "수출액 · 36개월 최고",
-      "description": "2026.09 기준",
-      "category": "economy"
+      "id": "i_hea_smoke",
+      "emoji": "📉",
+      "title": "현재 흡연율 · 10년 최저",
+      "description": "2024년 기준",
+      "category": "health"
     }
   ],
   "stats": [
@@ -44,17 +44,13 @@
       "id": "pop_total",
       "category": "population",
       "title": "총인구",
-      "value": 51075282,
+      "value": 51064455,
       "unit": "명",
       "changePct": -0.1,
       "frequency": "M",
       "source": "통계청 주민등록인구",
-      "period": "2026.10",
+      "period": "2026.11",
       "history": [
-        {
-          "prd": "202311",
-          "value": 51337076
-        },
         {
           "prd": "202312",
           "value": 51325329
@@ -194,6 +190,10 @@
         {
           "prd": "202610",
           "value": 51075282
+        },
+        {
+          "prd": "202611",
+          "value": 51064455
         }
       ]
     },
@@ -255,9 +255,9 @@
       "id": "pop_elderly",
       "category": "population",
       "title": "고령인구 비율",
-      "value": 21.6,
+      "value": 21.5,
       "unit": "%",
-      "changePct": 6.4,
+      "changePct": 5.9,
       "decimals": 1,
       "frequency": "Y",
       "source": "통계청 장래인구추계",
@@ -289,7 +289,7 @@
         },
         {
           "prd": "2023",
-          "value": 18.2
+          "value": 18.3
         },
         {
           "prd": "2024",
@@ -301,7 +301,7 @@
         },
         {
           "prd": "2026",
-          "value": 21.6
+          "value": 21.5
         }
       ]
     },
@@ -422,12 +422,8 @@
       "decimals": 1,
       "frequency": "M",
       "source": "통계청 소비자물가조사",
-      "period": "2026.10",
+      "period": "2026.11",
       "history": [
-        {
-          "prd": "202311",
-          "value": 3.3
-        },
         {
           "prd": "202312",
           "value": 3.2
@@ -482,11 +478,11 @@
         },
         {
           "prd": "202501",
-          "value": 2.2
+          "value": 2.5
         },
         {
           "prd": "202502",
-          "value": 2
+          "value": 2.2
         },
         {
           "prd": "202503",
@@ -502,19 +498,19 @@
         },
         {
           "prd": "202506",
-          "value": 2.2
+          "value": 2.1
         },
         {
           "prd": "202507",
-          "value": 2.1
+          "value": 2
         },
         {
           "prd": "202508",
-          "value": 1.7
+          "value": 1.6
         },
         {
           "prd": "202509",
-          "value": 2.1
+          "value": 2
         },
         {
           "prd": "202510",
@@ -522,19 +518,19 @@
         },
         {
           "prd": "202511",
-          "value": 2.4
+          "value": 2.5
         },
         {
           "prd": "202512",
-          "value": 2.3
+          "value": 2.4
         },
         {
           "prd": "202601",
-          "value": 2
+          "value": 1.9
         },
         {
           "prd": "202602",
-          "value": 2
+          "value": 1.9
         },
         {
           "prd": "202603",
@@ -546,26 +542,30 @@
         },
         {
           "prd": "202605",
-          "value": 3.1
+          "value": 3.3
         },
         {
           "prd": "202606",
-          "value": 3.2
+          "value": 3.3
         },
         {
           "prd": "202607",
-          "value": 2.8
-        },
-        {
-          "prd": "202608",
-          "value": 3.1
-        },
-        {
-          "prd": "202609",
           "value": 2.9
         },
         {
+          "prd": "202608",
+          "value": 3.2
+        },
+        {
+          "prd": "202609",
+          "value": 3
+        },
+        {
           "prd": "202610",
+          "value": 2.9
+        },
+        {
+          "prd": "202611",
           "value": 2.8
         }
       ]
@@ -580,12 +580,8 @@
       "decimals": 1,
       "frequency": "M",
       "source": "통계청 경제활동인구조사",
-      "period": "2026.10",
+      "period": "2026.11",
       "history": [
-        {
-          "prd": "202311",
-          "value": 2.3
-        },
         {
           "prd": "202312",
           "value": 3.3
@@ -725,6 +721,10 @@
         {
           "prd": "202610",
           "value": 2
+        },
+        {
+          "prd": "202611",
+          "value": 2
         }
       ]
     },
@@ -732,157 +732,157 @@
       "id": "soc_house",
       "category": "society",
       "title": "전세가격지수",
-      "value": 101.6,
+      "value": 101.4,
       "unit": "pt",
-      "changePct": 2.7,
+      "changePct": 3.8,
       "decimals": 1,
       "frequency": "M",
       "source": "한국부동산원 전국주택가격동향",
-      "period": "2026.06",
+      "period": "2026.10",
       "history": [
         {
-          "prd": "202307",
-          "value": 96.4
-        },
-        {
-          "prd": "202308",
-          "value": 96.6
-        },
-        {
-          "prd": "202309",
-          "value": 96.9
-        },
-        {
-          "prd": "202310",
-          "value": 97.2
-        },
-        {
           "prd": "202311",
-          "value": 97.5
+          "value": 96
         },
         {
           "prd": "202312",
-          "value": 97.6
+          "value": 96.1
         },
         {
           "prd": "202401",
-          "value": 97.6
+          "value": 96.1
         },
         {
           "prd": "202402",
-          "value": 97.7
+          "value": 96.2
         },
         {
           "prd": "202403",
-          "value": 97.7
+          "value": 96.2
         },
         {
           "prd": "202404",
-          "value": 97.8
+          "value": 96.3
         },
         {
           "prd": "202405",
-          "value": 97.9
+          "value": 96.4
         },
         {
           "prd": "202406",
-          "value": 98
+          "value": 96.5
         },
         {
           "prd": "202407",
-          "value": 98.2
+          "value": 96.7
         },
         {
           "prd": "202408",
-          "value": 98.4
+          "value": 96.9
         },
         {
           "prd": "202409",
-          "value": 98.6
+          "value": 97
         },
         {
           "prd": "202410",
-          "value": 98.7
+          "value": 97.2
         },
         {
           "prd": "202411",
-          "value": 98.8
+          "value": 97.3
         },
         {
           "prd": "202412",
-          "value": 98.8
+          "value": 97.3
         },
         {
           "prd": "202501",
-          "value": 98.8
+          "value": 97.3
         },
         {
           "prd": "202502",
-          "value": 98.8
+          "value": 97.3
         },
         {
           "prd": "202503",
-          "value": 98.8
+          "value": 97.3
         },
         {
           "prd": "202504",
-          "value": 98.8
+          "value": 97.3
         },
         {
           "prd": "202505",
-          "value": 98.8
+          "value": 97.3
         },
         {
           "prd": "202506",
-          "value": 98.9
+          "value": 97.3
         },
         {
           "prd": "202507",
-          "value": 98.9
+          "value": 97.4
         },
         {
           "prd": "202508",
-          "value": 98.9
+          "value": 97.4
         },
         {
           "prd": "202509",
-          "value": 99
+          "value": 97.5
         },
         {
           "prd": "202510",
-          "value": 99.2
+          "value": 97.7
         },
         {
           "prd": "202511",
-          "value": 99.5
+          "value": 97.9
         },
         {
           "prd": "202512",
-          "value": 99.7
+          "value": 98.2
         },
         {
           "prd": "202601",
-          "value": 100
+          "value": 98.5
         },
         {
           "prd": "202602",
-          "value": 100.2
+          "value": 98.7
         },
         {
           "prd": "202603",
-          "value": 100.5
+          "value": 99
         },
         {
           "prd": "202604",
-          "value": 100.8
+          "value": 99.3
         },
         {
           "prd": "202605",
-          "value": 101.2
+          "value": 99.6
         },
         {
           "prd": "202606",
-          "value": 101.6
+          "value": 100
+        },
+        {
+          "prd": "202607",
+          "value": 100.4
+        },
+        {
+          "prd": "202608",
+          "value": 100.7
+        },
+        {
+          "prd": "202609",
+          "value": 101.1
+        },
+        {
+          "prd": "202610",
+          "value": 101.4
         }
       ]
     },
@@ -1017,18 +1017,14 @@
       "id": "hea_life",
       "category": "health",
       "title": "기대수명",
-      "value": 83.7,
+      "value": 84,
       "unit": "세",
-      "changePct": 0.2,
+      "changePct": 0.4,
       "decimals": 1,
       "frequency": "Y",
       "source": "통계청 생명표",
-      "period": "2024년",
+      "period": "2025년",
       "history": [
-        {
-          "prd": "2015",
-          "value": 82.1
-        },
         {
           "prd": "2016",
           "value": 82.4
@@ -1064,6 +1060,10 @@
         {
           "prd": "2024",
           "value": 83.7
+        },
+        {
+          "prd": "2025",
+          "value": 84
         }
       ]
     },
@@ -1233,18 +1233,14 @@
       "id": "soc_youth_unemp",
       "category": "society",
       "title": "청년 실업률",
-      "value": 5.2,
+      "value": 4.8,
       "unit": "%",
-      "changePct": -1.9,
+      "changePct": -12.7,
       "decimals": 1,
       "frequency": "M",
       "source": "통계청 경제활동인구조사 (15~29세)",
-      "period": "2026.10",
+      "period": "2026.11",
       "history": [
-        {
-          "prd": "202311",
-          "value": 5.3
-        },
         {
           "prd": "202312",
           "value": 5.5
@@ -1384,6 +1380,10 @@
         {
           "prd": "202610",
           "value": 5.2
+        },
+        {
+          "prd": "202611",
+          "value": 4.8
         }
       ]
     },
@@ -1391,17 +1391,13 @@
       "id": "eco_export",
       "category": "economy",
       "title": "수출액",
-      "value": 121050,
+      "value": 115410,
       "unit": "백만$",
-      "changePct": 83.7,
+      "changePct": 93.9,
       "frequency": "M",
       "source": "통계청 시도별 수출입 현황",
-      "period": "2026.09",
+      "period": "2026.10",
       "history": [
-        {
-          "prd": "202310",
-          "value": 54990
-        },
         {
           "prd": "202311",
           "value": 55561
@@ -1512,35 +1508,39 @@
         },
         {
           "prd": "202602",
-          "value": 67640
+          "value": 67645
         },
         {
           "prd": "202603",
-          "value": 87364
+          "value": 87365
         },
         {
           "prd": "202604",
-          "value": 85738
+          "value": 85736
         },
         {
           "prd": "202605",
-          "value": 87551
+          "value": 87524
         },
         {
           "prd": "202606",
-          "value": 101958
+          "value": 101960
         },
         {
           "prd": "202607",
-          "value": 99205
+          "value": 99217
         },
         {
           "prd": "202608",
-          "value": 98374
+          "value": 98249
         },
         {
           "prd": "202609",
-          "value": 121050
+          "value": 121254
+        },
+        {
+          "prd": "202610",
+          "value": 115410
         }
       ]
     },
@@ -1654,17 +1654,13 @@
       "id": "pop_birth",
       "category": "population",
       "title": "출생아 수",
-      "value": 23703,
+      "value": 25113,
       "unit": "명",
-      "changePct": 13,
+      "changePct": 12.2,
       "frequency": "M",
       "source": "통계청 인구동향조사",
-      "period": "2026.08",
+      "period": "2026.09",
       "history": [
-        {
-          "prd": "202309",
-          "value": 18706
-        },
         {
           "prd": "202310",
           "value": 18878
@@ -1804,6 +1800,10 @@
         {
           "prd": "202608",
           "value": 23703
+        },
+        {
+          "prd": "202609",
+          "value": 25113
         }
       ]
     },
@@ -1811,17 +1811,13 @@
       "id": "soc_marriage",
       "category": "society",
       "title": "혼인 건수",
-      "value": 19218,
+      "value": 16299,
       "unit": "건",
-      "changePct": -1.2,
+      "changePct": -11.7,
       "frequency": "M",
       "source": "통계청 인구동향조사",
-      "period": "2026.08",
+      "period": "2026.09",
       "history": [
-        {
-          "prd": "202309",
-          "value": 12940
-        },
         {
           "prd": "202310",
           "value": 15983
@@ -1961,6 +1957,10 @@
         {
           "prd": "202608",
           "value": 19218
+        },
+        {
+          "prd": "202609",
+          "value": 16299
         }
       ]
     },
@@ -1968,17 +1968,13 @@
       "id": "soc_divorce",
       "category": "society",
       "title": "이혼 건수",
-      "value": 7510,
+      "value": 7476,
       "unit": "건",
-      "changePct": 4.4,
+      "changePct": -6,
       "frequency": "M",
       "source": "통계청 인구동향조사",
-      "period": "2026.08",
+      "period": "2026.09",
       "history": [
-        {
-          "prd": "202309",
-          "value": 7503
-        },
         {
           "prd": "202310",
           "value": 7916
@@ -2118,6 +2114,10 @@
         {
           "prd": "202608",
           "value": 7510
+        },
+        {
+          "prd": "202609",
+          "value": 7476
         }
       ]
     },
@@ -2125,157 +2125,157 @@
       "id": "soc_apartment",
       "category": "society",
       "title": "아파트 매매가격지수",
-      "value": 101.6,
+      "value": 101.5,
       "unit": "pt",
-      "changePct": 1.5,
+      "changePct": 3.8,
       "decimals": 1,
       "frequency": "M",
       "source": "한국부동산원 전국주택가격동향",
-      "period": "2026.01",
+      "period": "2026.10",
       "history": [
         {
-          "prd": "202302",
-          "value": 101.4
-        },
-        {
-          "prd": "202303",
-          "value": 100.2
-        },
-        {
-          "prd": "202304",
-          "value": 99.6
-        },
-        {
-          "prd": "202305",
-          "value": 99.4
-        },
-        {
-          "prd": "202306",
-          "value": 99.4
-        },
-        {
-          "prd": "202307",
-          "value": 99.4
-        },
-        {
-          "prd": "202308",
-          "value": 99.7
-        },
-        {
-          "prd": "202309",
-          "value": 100
-        },
-        {
-          "prd": "202310",
-          "value": 100.3
-        },
-        {
           "prd": "202311",
-          "value": 100.3
+          "value": 97.5
         },
         {
           "prd": "202312",
-          "value": 100.2
+          "value": 97.3
         },
         {
           "prd": "202401",
-          "value": 100
+          "value": 97.1
         },
         {
           "prd": "202402",
-          "value": 99.8
+          "value": 96.9
         },
         {
           "prd": "202403",
-          "value": 99.6
+          "value": 96.7
         },
         {
           "prd": "202404",
-          "value": 99.5
+          "value": 96.7
         },
         {
           "prd": "202405",
-          "value": 99.5
+          "value": 96.6
         },
         {
           "prd": "202406",
-          "value": 99.5
+          "value": 96.7
         },
         {
           "prd": "202407",
-          "value": 99.7
+          "value": 96.9
         },
         {
           "prd": "202408",
-          "value": 100
+          "value": 97.2
         },
         {
           "prd": "202409",
-          "value": 100.3
+          "value": 97.4
         },
         {
           "prd": "202410",
-          "value": 100.4
+          "value": 97.5
         },
         {
           "prd": "202411",
-          "value": 100.4
+          "value": 97.5
         },
         {
           "prd": "202412",
-          "value": 100.2
+          "value": 97.4
         },
         {
           "prd": "202501",
-          "value": 100.1
+          "value": 97.2
         },
         {
           "prd": "202502",
-          "value": 100
+          "value": 97.2
         },
         {
           "prd": "202503",
-          "value": 100
+          "value": 97.2
         },
         {
           "prd": "202504",
-          "value": 99.9
+          "value": 97.1
         },
         {
           "prd": "202505",
-          "value": 99.9
+          "value": 97.1
         },
         {
           "prd": "202506",
-          "value": 100.1
+          "value": 97.2
         },
         {
           "prd": "202507",
-          "value": 100.2
+          "value": 97.4
         },
         {
           "prd": "202508",
-          "value": 100.3
+          "value": 97.4
         },
         {
           "prd": "202509",
-          "value": 100.4
+          "value": 97.5
         },
         {
           "prd": "202510",
-          "value": 100.7
+          "value": 97.8
         },
         {
           "prd": "202511",
-          "value": 101
+          "value": 98.1
         },
         {
           "prd": "202512",
-          "value": 101.3
+          "value": 98.4
         },
         {
           "prd": "202601",
-          "value": 101.6
+          "value": 98.7
+        },
+        {
+          "prd": "202602",
+          "value": 99
+        },
+        {
+          "prd": "202603",
+          "value": 99.2
+        },
+        {
+          "prd": "202604",
+          "value": 99.4
+        },
+        {
+          "prd": "202605",
+          "value": 99.6
+        },
+        {
+          "prd": "202606",
+          "value": 100
+        },
+        {
+          "prd": "202607",
+          "value": 100.4
+        },
+        {
+          "prd": "202608",
+          "value": 100.8
+        },
+        {
+          "prd": "202609",
+          "value": 101.2
+        },
+        {
+          "prd": "202610",
+          "value": 101.5
         }
       ]
     },
