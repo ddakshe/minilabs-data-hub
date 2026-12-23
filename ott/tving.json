@@ -2,7 +2,7 @@
   "service": "tving",
   "serviceName": "티빙",
   "brandColor": "#FF153C",
-  "updatedAt": "2026-12-22",
+  "updatedAt": "2026-12-23",
   "estimated": false,
   "layout": "grid",
   "subscribeUrl": "https://www.tving.com/",
@@ -19,7 +19,7 @@
             "synopsis": "&quot;무전은 다시 시작될 거예요.&quot; 시그널, 그 두 번째 이야기",
             "source": "tving"
           },
-          "prevRank": null
+          "prevRank": 1
         },
         {
           "rank": 2,
@@ -30,10 +30,21 @@
             "synopsis": "나가고 싶다, 미친듯이! 겁은 많지만 누구보다 탈출에 진심인 6인의 탈출러들, 이번엔 괴담이다! 익스트림 탈출 어드벤처",
             "source": "tving"
           },
-          "prevRank": null
+          "prevRank": 2
         },
         {
           "rank": 3,
+          "title": "대리수능",
+          "poster": "https://image.tving.com/ntgs/contents/CTC/caip/CAIP1110/ko/20261102/0414/P001793411.jpg",
+          "watchUrl": "https://www.tving.com/contents/P001793411",
+          "extra": {
+            "synopsis": "인생이 걸린 단 하루, 각자의 결핍과 욕망이 충돌하며 돌이킬 수 없는 범죄로 치닫는 통제 불능 범죄 스릴러",
+            "source": "tving"
+          },
+          "prevRank": 4
+        },
+        {
+          "rank": 4,
           "title": "기프트",
           "poster": "https://image.tving.com/ntgs/contents/CTC/caip/CAIP0900/ko/20261207/1102/P001793412.jpg",
           "watchUrl": "https://www.tving.com/contents/P001793412",
@@ -41,32 +52,10 @@
             "synopsis": "불의의 사고 이후 남다른 능력이 생긴 프로팀 야구 코치가 아마추어 꼴찌 팀인 덕천고 야구부 감독으로 부임하면서 벌어지는 뜨겁고 치열하고 눈물나는 한 시즌의 이야기",
             "source": "tving"
           },
-          "prevRank": 6
-        },
-        {
-          "rank": 4,
-          "title": "대리수능",
-          "poster": "https://image.tving.com/ntgs/contents/CTC/caip/CAIP0900/ko/20261130/0630/P001793411.jpg",
-          "watchUrl": "https://www.tving.com/contents/P001793411",
-          "extra": {
-            "synopsis": "인생이 걸린 단 하루, 각자의 결핍과 욕망이 충돌하며 돌이킬 수 없는 범죄로 치닫는 통제 불능 범죄 스릴러",
-            "source": "tving"
-          },
-          "prevRank": null
+          "prevRank": 3
         },
         {
           "rank": 5,
-          "title": "신인감독 김연경2",
-          "poster": "https://image.tving.com/ntgs/contents/CTC/caip/CAIP0900/ko/20260922/2152/P001792268.jpg",
-          "watchUrl": "https://www.tving.com/contents/P001792268",
-          "extra": {
-            "synopsis": "&#x27;신인감독&#x27; 김연경 이제는 &#x27;경력감독&#x27;이 되어 돌아왔다! 더 막강해진 상대와 치열하게 맞서 원더독스의 가치를 세상에 증명하라!",
-            "source": "tving"
-          },
-          "prevRank": 7
-        },
-        {
-          "rank": 6,
           "title": "그냥사람친구",
           "poster": "https://image.tving.com/ntgs/contents/CTC/caip/CAIP0900/ko/20261201/0259/P001794074.jfif",
           "watchUrl": "https://www.tving.com/contents/P001794074",
@@ -74,7 +63,18 @@
             "synopsis": "세대도, 성별도, 직업도 제각각인 여섯 사람! 이들의 공통점은 단 하나, 오래된 찐친이 있다는 것~ 뜻밖의 인연들과 새로운 추억을 쌓으러 떠난다! 우정 경력 도합 85년째, 아무 사이도 아닌 친구들의 &#x27;따로 또 같이&#x27; 우정 여행기",
             "source": "tving"
           },
-          "prevRank": null
+          "prevRank": 6
+        },
+        {
+          "rank": 6,
+          "title": "신인감독 김연경2",
+          "poster": "https://image.tving.com/ntgs/contents/CTC/caip/CAIP0900/ko/20260922/2152/P001792268.jpg",
+          "watchUrl": "https://www.tving.com/contents/P001792268",
+          "extra": {
+            "synopsis": "&#x27;신인감독&#x27; 김연경 이제는 &#x27;경력감독&#x27;이 되어 돌아왔다! 더 막강해진 상대와 치열하게 맞서 원더독스의 가치를 세상에 증명하라!",
+            "source": "tving"
+          },
+          "prevRank": 5
         },
         {
           "rank": 7,
@@ -85,7 +85,7 @@
             "synopsis": "시골 바다 마을에 찾아온 특별한 미용실! 머리도 마음도 새로 단장해 주는 정 많은 형제들의 헤어샵 운영기",
             "source": "tving"
           },
-          "prevRank": null
+          "prevRank": 7
         },
         {
           "rank": 8,
@@ -96,7 +96,7 @@
             "synopsis": "다시 돌아온 원조 국민 쿡방!\r\n대한민국 스타셰프들이 펼치는 극한의 15분 요리대결!",
             "source": "tving"
           },
-          "prevRank": 6
+          "prevRank": 8
         },
         {
           "rank": 9,
@@ -118,7 +118,7 @@
             "synopsis": "예능 베테랑 유재석, 하하, 허경환, 주우재 웃음을 위해선 다짜고짜 뭐든지 하는 버라이어티",
             "source": "tving"
           },
-          "prevRank": null
+          "prevRank": 10
         }
       ]
     },
@@ -127,18 +127,18 @@
       "items": [
         {
           "rank": 1,
-          "title": "미스터트롯4",
-          "poster": "https://framerusercontent.com/images/6dwPfEX8Vn9DDHrDKIjFYTnnk8.jpg?width=480&height=693",
+          "title": "너의 그라운드",
+          "poster": "https://framerusercontent.com/images/Xhe1SYOphNJ7OlhjLdcXO5ezPM.jpg?width=480&height=693",
           "extra": {
-            "releaseDate": "2026-12-17",
+            "releaseDate": "2026-12-25",
             "source": "tving"
           },
-          "prevRank": null
+          "prevRank": 2
         },
         {
           "rank": 2,
-          "title": "너의 그라운드",
-          "poster": "https://framerusercontent.com/images/Xhe1SYOphNJ7OlhjLdcXO5ezPM.jpg?width=480&height=693",
+          "title": "연말특선예능 담합대회",
+          "poster": "https://framerusercontent.com/images/myl04k2Ik5jrEhfiNhBzPq9dClU.jpg?width=480&height=693",
           "extra": {
             "releaseDate": "2026-12-25",
             "source": "tving"
@@ -147,18 +147,48 @@
         },
         {
           "rank": 3,
-          "title": "무한상사 : 하와수 네버다이",
-          "poster": "https://framerusercontent.com/images/6lE1Qpq2shXldQKoI3Vi5JbK33I.webp?width=480&height=720",
+          "title": "구미호뎐 : 연의 시작",
+          "poster": "https://framerusercontent.com/images/FNUgGAyIzhaR6rTaESAN3H6BvNo.jpg?width=480&height=693",
           "extra": {
-            "releaseDate": "2026-12-31",
+            "releaseDate": "2026-12-28",
             "source": "tving"
           },
           "prevRank": null
         },
         {
           "rank": 4,
+          "title": "2026 MBC 방송연예대상",
+          "poster": "https://framerusercontent.com/images/M8x3HqVQaV7CxQSzrUFBUviIa2A.jpg?width=480&height=693",
+          "extra": {
+            "releaseDate": "2026-12-29",
+            "source": "tving"
+          },
+          "prevRank": null
+        },
+        {
+          "rank": 5,
+          "title": "무한상사 : 하와수 네버다이",
+          "poster": "https://framerusercontent.com/images/6lE1Qpq2shXldQKoI3Vi5JbK33I.webp?width=480&height=720",
+          "extra": {
+            "releaseDate": "2026-12-31",
+            "source": "tving"
+          },
+          "prevRank": 3
+        },
+        {
+          "rank": 6,
           "title": "은퇴요원+관리팀",
           "poster": "https://framerusercontent.com/images/c6nsL45EPOGUq9URXI7YtCV0OSg.webp?width=480&height=693",
+          "extra": {
+            "releaseDate": "2027-01-04",
+            "source": "tving"
+          },
+          "prevRank": 4
+        },
+        {
+          "rank": 7,
+          "title": "의원님이 보우하사",
+          "poster": "https://framerusercontent.com/images/whr120brRjcuiDjQvs3TLFoEE.webp?width=480&height=693",
           "extra": {
             "releaseDate": "2027-01-16",
             "source": "tving"
@@ -166,61 +196,35 @@
           "prevRank": null
         },
         {
-          "rank": 5,
-          "title": "여고생왕후",
-          "poster": "https://framerusercontent.com/images/BphSISETy89U2FJjynOJHfPemOk.webp?width=1600&height=2383",
-          "extra": {
-            "source": "tving"
-          },
-          "prevRank": null
-        },
-        {
-          "rank": 6,
-          "title": "러브 바이러스",
-          "poster": "https://framerusercontent.com/images/BphSISETy89U2FJjynOJHfPemOk.webp?width=1600&height=2383",
-          "extra": {
-            "source": "tving"
-          },
-          "prevRank": null
-        },
-        {
-          "rank": 7,
-          "title": "M:리부트",
-          "poster": "https://framerusercontent.com/images/BphSISETy89U2FJjynOJHfPemOk.webp?width=1600&height=2383",
-          "extra": {
-            "source": "tving"
-          },
-          "prevRank": 8
-        },
-        {
           "rank": 8,
-          "title": "궁전랜드",
+          "title": "환승연애5",
           "poster": "https://framerusercontent.com/images/BphSISETy89U2FJjynOJHfPemOk.webp?width=1600&height=2383",
           "extra": {
+            "releaseDate": "2027-01-27",
             "source": "tving"
           },
           "prevRank": null
         },
         {
           "rank": 9,
-          "title": "고분고분한 킬러",
+          "title": "여고생왕후",
           "poster": "https://framerusercontent.com/images/BphSISETy89U2FJjynOJHfPemOk.webp?width=1600&height=2383",
           "extra": {
             "source": "tving"
           },
-          "prevRank": null
+          "prevRank": 5
         },
         {
           "rank": 10,
-          "title": "피의 게임5",
+          "title": "러브 바이러스",
           "poster": "https://framerusercontent.com/images/BphSISETy89U2FJjynOJHfPemOk.webp?width=1600&height=2383",
           "extra": {
             "source": "tving"
           },
-          "prevRank": null
+          "prevRank": 6
         }
       ]
     }
   ],
-  "prevAt": "2026-10-15"
+  "prevAt": "2026-12-22"
 }
