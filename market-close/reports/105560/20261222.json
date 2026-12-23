@@ -1,0 +1,105 @@
+{
+  "code": "105560",
+  "name": "KB금융",
+  "market": "KOSPI",
+  "basDt": "20261222",
+  "price": {
+    "code": "105560",
+    "name": "KB금융",
+    "market": "KOSPI",
+    "basDt": "20261222",
+    "close": 140100,
+    "vs": -100,
+    "fltRt": -0.07,
+    "open": 141700,
+    "high": 143800,
+    "low": 140100,
+    "prevClose": 140200,
+    "volume": 572459,
+    "tradeValue": 81038926300,
+    "week52": {
+      "low": 123300,
+      "high": 186200,
+      "position": 0.2670906200317965,
+      "days": 245,
+      "from": "20251222"
+    },
+    "recent5": [
+      {
+        "basDt": "20261216",
+        "fltRt": 1.27,
+        "open": 131400,
+        "high": 136800,
+        "low": 128100,
+        "close": 135700
+      },
+      {
+        "basDt": "20261217",
+        "fltRt": 1.18,
+        "open": 136800,
+        "high": 138400,
+        "low": 135200,
+        "close": 137300
+      },
+      {
+        "basDt": "20261218",
+        "fltRt": 0.15,
+        "open": 137800,
+        "high": 140800,
+        "low": 137100,
+        "close": 137500
+      },
+      {
+        "basDt": "20261221",
+        "fltRt": 1.96,
+        "open": 141000,
+        "high": 141000,
+        "low": 138600,
+        "close": 140200
+      },
+      {
+        "basDt": "20261222",
+        "fltRt": -0.07,
+        "open": 141700,
+        "high": 143800,
+        "low": 140100,
+        "close": 140100
+      }
+    ],
+    "volumeVs20d": {
+      "avg20": 976802,
+      "ratio": 0.59
+    },
+    "source": {
+      "api": "data.go.kr 금융위원회_주식시세정보",
+      "rows": 536,
+      "rows52w": 245
+    },
+    "generatedAt": "2026-12-23T08:00:16.851Z"
+  },
+  "facts": [
+    "코스피보다 2.14%p 높았어요.",
+    "거래량은 20일 평균의 0.6배예요.",
+    "시가보다 1,600원 낮게 마감했어요."
+  ],
+  "news": [],
+  "dart": [],
+  "ownership": [],
+  "ownershipWindowDays": 90,
+  "marketIndex": {
+    "name": "코스피",
+    "clpr": 5173.41,
+    "vs": -116.93,
+    "fltRt": -2.21
+  },
+  "sources": {
+    "price": "data.go.kr 금융위원회_주식시세정보",
+    "news": null,
+    "dart": "DART OpenAPI",
+    "ownership": "DART 지분공시 (대량보유·임원주요주주)",
+    "marketIndex": "data.go.kr 금융위원회_지수시세정보"
+  },
+  "builtAt": "2026-12-23T08:01:49.872Z",
+  "archiveDays": 120,
+  "archiveFrom": "20260630"
+}

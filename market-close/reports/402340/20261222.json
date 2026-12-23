@@ -1,0 +1,118 @@
+{
+  "code": "402340",
+  "name": "SK스퀘어",
+  "market": "KOSPI",
+  "basDt": "20261222",
+  "price": {
+    "code": "402340",
+    "name": "SK스퀘어",
+    "market": "KOSPI",
+    "basDt": "20261222",
+    "close": 691000,
+    "vs": -43000,
+    "fltRt": -5.86,
+    "open": 722000,
+    "high": 734000,
+    "low": 684000,
+    "prevClose": 734000,
+    "volume": 390780,
+    "tradeValue": 274914157500,
+    "week52": {
+      "low": 315000,
+      "high": 1970000,
+      "position": 0.227190332326284,
+      "days": 245,
+      "from": "20251222"
+    },
+    "recent5": [
+      {
+        "basDt": "20261216",
+        "fltRt": 3.69,
+        "open": 657000,
+        "high": 714000,
+        "low": 643000,
+        "close": 703000
+      },
+      {
+        "basDt": "20261217",
+        "fltRt": 2.7,
+        "open": 738000,
+        "high": 742000,
+        "low": 715000,
+        "close": 722000
+      },
+      {
+        "basDt": "20261218",
+        "fltRt": -1.39,
+        "open": 728000,
+        "high": 743000,
+        "low": 707000,
+        "close": 712000
+      },
+      {
+        "basDt": "20261221",
+        "fltRt": 3.09,
+        "open": 727000,
+        "high": 742000,
+        "low": 705000,
+        "close": 734000
+      },
+      {
+        "basDt": "20261222",
+        "fltRt": -5.86,
+        "open": 722000,
+        "high": 734000,
+        "low": 684000,
+        "close": 691000
+      }
+    ],
+    "volumeVs20d": {
+      "avg20": 590450,
+      "ratio": 0.66
+    },
+    "source": {
+      "api": "data.go.kr 금융위원회_주식시세정보",
+      "rows": 536,
+      "rows52w": 245
+    },
+    "generatedAt": "2026-12-23T07:59:58.249Z"
+  },
+  "facts": [
+    "코스피보다 3.65%p 낮았어요.",
+    "거래량은 20일 평균의 0.7배예요.",
+    "시가보다 31,000원 낮게 마감했어요."
+  ],
+  "news": [
+    {
+      "title": "SK스퀘어, 티맵·FSK L&S 매각 추진으로 '리밸런싱' 넘어 'AI 투자사' 체질 전환",
+      "source": "스마트비즈",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBXLW5IOG0xT2ZHdjh4MkFSeEJzUEhlYUdQS3BHNGVNbEx4dE55UU4tUUxtOUFKZXFWa2Y3RFpUNElZNEZhNDQxR0hPdjAtSTRxcWhlTDdEUkZONU9IZF9YVUdrZTRNbTBOSzQ2Mg?oc=5",
+      "publishedAt": "2026-12-21T21:00:00.000Z"
+    },
+    {
+      "title": "IFRS18 착시효과 커질수록…지주사 체력 보려면 ‘숨은 배당수익’ 봐야",
+      "source": "한국경제",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1rR1dITU9Sa1R6cWRnaFNqemRYeGZoMmRRZDlCUXZXWk9OZDcyeEQ3YUoxdVZ0Nk42M05CUGV6VUdNbzFvTVJLYWc2cmZIa193ZzVhQnktVUZWZw?oc=5",
+      "publishedAt": "2026-12-21T23:56:38.000Z"
+    }
+  ],
+  "dart": [],
+  "ownership": [],
+  "ownershipWindowDays": 90,
+  "marketIndex": {
+    "name": "코스피",
+    "clpr": 5173.41,
+    "vs": -116.93,
+    "fltRt": -2.21
+  },
+  "sources": {
+    "price": "data.go.kr 금융위원회_주식시세정보",
+    "news": "구글 뉴스 RSS",
+    "dart": "DART OpenAPI",
+    "ownership": "DART 지분공시 (대량보유·임원주요주주)",
+    "marketIndex": "data.go.kr 금융위원회_지수시세정보"
+  },
+  "builtAt": "2026-12-23T08:01:49.821Z",
+  "archiveDays": 120,
+  "archiveFrom": "20260630"
+}

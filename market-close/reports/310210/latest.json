@@ -2,37 +2,29 @@
   "code": "310210",
   "name": "보로노이",
   "market": "KOSDAQ",
-  "basDt": "20261221",
+  "basDt": "20261222",
   "price": {
     "code": "310210",
     "name": "보로노이",
     "market": "KOSDAQ",
-    "basDt": "20261221",
-    "close": 212500,
-    "vs": 4000,
-    "fltRt": 1.92,
-    "open": 212000,
-    "high": 221000,
-    "low": 210000,
-    "prevClose": 208500,
-    "volume": 143634,
-    "tradeValue": 30848124000,
+    "basDt": "20261222",
+    "close": 219000,
+    "vs": 6500,
+    "fltRt": 3.06,
+    "open": 213000,
+    "high": 224500,
+    "low": 212000,
+    "prevClose": 212500,
+    "volume": 121431,
+    "tradeValue": 26687564750,
     "week52": {
       "low": 95300,
       "high": 363500,
-      "position": 0.4369873228933632,
-      "days": 244,
-      "from": "20251221"
+      "position": 0.46122296793437734,
+      "days": 245,
+      "from": "20251222"
     },
     "recent5": [
-      {
-        "basDt": "20261215",
-        "fltRt": 0.05,
-        "open": 188400,
-        "high": 191800,
-        "low": 182100,
-        "close": 189100
-      },
       {
         "basDt": "20261216",
         "fltRt": -1.75,
@@ -64,32 +56,33 @@
         "high": 221000,
         "low": 210000,
         "close": 212500
+      },
+      {
+        "basDt": "20261222",
+        "fltRt": 3.06,
+        "open": 213000,
+        "high": 224500,
+        "low": 212000,
+        "close": 219000
       }
     ],
     "volumeVs20d": {
-      "avg20": 155657,
-      "ratio": 0.92
+      "avg20": 157958,
+      "ratio": 0.77
     },
     "source": {
       "api": "data.go.kr 금융위원회_주식시세정보",
-      "rows": 535,
-      "rows52w": 244
+      "rows": 536,
+      "rows52w": 245
     },
-    "generatedAt": "2026-12-22T08:10:06.278Z"
+    "generatedAt": "2026-12-23T08:00:39.330Z"
   },
   "facts": [
-    "코스닥보다 0.28%p 높았어요.",
-    "거래량은 20일 평균의 0.9배예요.",
-    "시가보다 500원 높게 마감했어요."
+    "코스닥보다 5.03%p 높았어요.",
+    "거래량은 20일 평균의 0.8배예요.",
+    "시가보다 6,000원 높게 마감했어요."
   ],
-  "news": [
-    {
-      "title": "앤스로픽이 불 지핀 'AI 바이오' 혁명..보로노이, 온코크로스 등 들썩",
-      "source": "파이낸스스코프",
-      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5zZ2RuaXdsMDI0QzFGLUx6SWlMb1JhWjB3ZzhmOEk3N2JRcWtadGpEYm9nNWE2Vm1tVnVXSTQ0TlE0bDRrWlp6NmxtQlQ1bDdMRVFiRmJsT3lnNko4Yl9RbUdYdFI5LTE1N2c?oc=5",
-      "publishedAt": "2026-12-21T04:40:00.000Z"
-    }
-  ],
+  "news": [],
   "dart": [],
   "ownership": [
     {
@@ -123,18 +116,18 @@
   "ownershipWindowDays": 90,
   "marketIndex": {
     "name": "코스닥",
-    "clpr": 759.19,
-    "vs": 12.27,
-    "fltRt": 1.64
+    "clpr": 744.27,
+    "vs": -14.92,
+    "fltRt": -1.97
   },
   "sources": {
     "price": "data.go.kr 금융위원회_주식시세정보",
-    "news": "구글 뉴스 RSS",
+    "news": null,
     "dart": "DART OpenAPI",
     "ownership": "DART 지분공시 (대량보유·임원주요주주)",
     "marketIndex": "data.go.kr 금융위원회_지수시세정보"
   },
-  "builtAt": "2026-12-22T08:11:08.848Z",
+  "builtAt": "2026-12-23T08:01:49.930Z",
   "archiveDays": 120,
-  "archiveFrom": "20260629"
+  "archiveFrom": "20260630"
 }

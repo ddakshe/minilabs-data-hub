@@ -1,0 +1,105 @@
+{
+  "code": "196170",
+  "name": "알테오젠",
+  "market": "KOSDAQ",
+  "basDt": "20261222",
+  "price": {
+    "code": "196170",
+    "name": "알테오젠",
+    "market": "KOSDAQ",
+    "basDt": "20261222",
+    "close": 180500,
+    "vs": -1800,
+    "fltRt": -0.99,
+    "open": 183100,
+    "high": 183900,
+    "low": 177200,
+    "prevClose": 182300,
+    "volume": 240705,
+    "tradeValue": 43341604850,
+    "week52": {
+      "low": 159700,
+      "high": 518000,
+      "position": 0.058051911805749375,
+      "days": 245,
+      "from": "20251222"
+    },
+    "recent5": [
+      {
+        "basDt": "20261216",
+        "fltRt": -1.28,
+        "open": 175300,
+        "high": 178300,
+        "low": 172700,
+        "close": 177000
+      },
+      {
+        "basDt": "20261217",
+        "fltRt": 0.45,
+        "open": 177900,
+        "high": 179500,
+        "low": 176200,
+        "close": 177800
+      },
+      {
+        "basDt": "20261218",
+        "fltRt": 2.59,
+        "open": 181200,
+        "high": 186500,
+        "low": 179900,
+        "close": 182400
+      },
+      {
+        "basDt": "20261221",
+        "fltRt": -0.05,
+        "open": 183400,
+        "high": 188500,
+        "low": 179600,
+        "close": 182300
+      },
+      {
+        "basDt": "20261222",
+        "fltRt": -0.99,
+        "open": 183100,
+        "high": 183900,
+        "low": 177200,
+        "close": 180500
+      }
+    ],
+    "volumeVs20d": {
+      "avg20": 455681,
+      "ratio": 0.53
+    },
+    "source": {
+      "api": "data.go.kr 금융위원회_주식시세정보",
+      "rows": 536,
+      "rows52w": 245
+    },
+    "generatedAt": "2026-12-23T08:00:21.218Z"
+  },
+  "facts": [
+    "코스닥보다 0.98%p 높았어요.",
+    "거래량은 20일 평균의 0.5배예요.",
+    "시가보다 2,600원 낮게 마감했어요."
+  ],
+  "news": [],
+  "dart": [],
+  "ownership": [],
+  "ownershipWindowDays": 90,
+  "marketIndex": {
+    "name": "코스닥",
+    "clpr": 744.27,
+    "vs": -14.92,
+    "fltRt": -1.97
+  },
+  "sources": {
+    "price": "data.go.kr 금융위원회_주식시세정보",
+    "news": null,
+    "dart": "DART OpenAPI",
+    "ownership": "DART 지분공시 (대량보유·임원주요주주)",
+    "marketIndex": "data.go.kr 금융위원회_지수시세정보"
+  },
+  "builtAt": "2026-12-23T08:01:49.881Z",
+  "archiveDays": 120,
+  "archiveFrom": "20260630"
+}

@@ -2,37 +2,29 @@
   "code": "196170",
   "name": "알테오젠",
   "market": "KOSDAQ",
-  "basDt": "20261221",
+  "basDt": "20261222",
   "price": {
     "code": "196170",
     "name": "알테오젠",
     "market": "KOSDAQ",
-    "basDt": "20261221",
-    "close": 182300,
-    "vs": -100,
-    "fltRt": -0.05,
-    "open": 183400,
-    "high": 188500,
-    "low": 179600,
-    "prevClose": 182400,
-    "volume": 264027,
-    "tradeValue": 48324311700,
+    "basDt": "20261222",
+    "close": 180500,
+    "vs": -1800,
+    "fltRt": -0.99,
+    "open": 183100,
+    "high": 183900,
+    "low": 177200,
+    "prevClose": 182300,
+    "volume": 240705,
+    "tradeValue": 43341604850,
     "week52": {
       "low": 159700,
       "high": 518000,
-      "position": 0.06307563494278537,
-      "days": 244,
-      "from": "20251221"
+      "position": 0.058051911805749375,
+      "days": 245,
+      "from": "20251222"
     },
     "recent5": [
-      {
-        "basDt": "20261215",
-        "fltRt": -1.97,
-        "open": 182900,
-        "high": 185600,
-        "low": 171000,
-        "close": 179300
-      },
       {
         "basDt": "20261216",
         "fltRt": -1.28,
@@ -64,67 +56,50 @@
         "high": 188500,
         "low": 179600,
         "close": 182300
+      },
+      {
+        "basDt": "20261222",
+        "fltRt": -0.99,
+        "open": 183100,
+        "high": 183900,
+        "low": 177200,
+        "close": 180500
       }
     ],
     "volumeVs20d": {
-      "avg20": 460686,
-      "ratio": 0.57
+      "avg20": 455681,
+      "ratio": 0.53
     },
     "source": {
       "api": "data.go.kr 금융위원회_주식시세정보",
-      "rows": 535,
-      "rows52w": 244
+      "rows": 536,
+      "rows52w": 245
     },
-    "generatedAt": "2026-12-22T08:09:42.486Z"
+    "generatedAt": "2026-12-23T08:00:21.218Z"
   },
   "facts": [
-    "코스닥보다 1.69%p 낮았어요.",
-    "거래량은 20일 평균의 0.6배예요.",
-    "시가보다 1,100원 낮게 마감했어요."
+    "코스닥보다 0.98%p 높았어요.",
+    "거래량은 20일 평균의 0.5배예요.",
+    "시가보다 2,600원 낮게 마감했어요."
   ],
-  "news": [
-    {
-      "title": "전고체 기대에 이수스페셜티 ‘사자’…바닥서 15% 오른 알테오젠은 차익 실현 [주식 초고수는 지금]",
-      "source": "매일경제",
-      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFA1bnhmX19KOWhnenRKTE4wT3JnODlacnRIZ0JrN2psMVhsbVBYejcwNEZHRUJEWWJPWUhGbW9rTVRSS0g3VElqd1ZZQmdIeFh3Z1E?oc=5",
-      "publishedAt": "2026-12-21T01:31:05.000Z"
-    },
-    {
-      "title": "알테오젠 기술 적용 '키트루다SC', 호주 급여 권고…IV와 동일 약가 원칙",
-      "source": "메디코파마",
-      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE0zazRWSjdQdGxlclc4Snhmb3pSdWxwajhRS1Q1TVNjZ2sxd2RnUUw0cXJZeVRhT3RxaGNmV3lDQ25lWl8ybmpLRUlEUTN4MWs2ckZseGdUV1ZqZEd4TUt5YmxBQUNYR0F0YVVMZDl0bVdldw?oc=5",
-      "publishedAt": "2026-12-20T22:40:11.000Z"
-    },
-    {
-      "title": "알테오젠 주가 100원 하락 후 장마감",
-      "source": "아시아뉴스통신",
-      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE0wWXpXVjNpYm9VQTl0X2tlT1RiMDZieUsxbnVmMWtqMjVxYkZNaTViSlRPcUphaWR5SnRYY2h3bTFpUTY1WHVYQWRySEx4Q1BFb2EtMjNwTlItekVUTm1yVWJkVUE2cm1MeVBLTkp4SkdBUkpB?oc=5",
-      "publishedAt": "2026-12-21T06:55:48.000Z"
-    },
-    {
-      "title": "알테오젠 주가 하락 중",
-      "source": "아시아뉴스통신",
-      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE03ZW5OV2toSXE2cDZDdklYaWxCaFFzcm4xTk4tZlhTOGpKelhjMnZRei1MdWFlOGVDbDBPMzV4OTJ2OFJtTlJUYWxoNlFkblg2Y2Rac1gxN1NZRnRlQ2k1NW9YaGRnUENSYVdkaTdOZW9ibHhY?oc=5",
-      "publishedAt": "2026-12-21T00:22:36.000Z"
-    }
-  ],
+  "news": [],
   "dart": [],
   "ownership": [],
   "ownershipWindowDays": 90,
   "marketIndex": {
     "name": "코스닥",
-    "clpr": 759.19,
-    "vs": 12.27,
-    "fltRt": 1.64
+    "clpr": 744.27,
+    "vs": -14.92,
+    "fltRt": -1.97
   },
   "sources": {
     "price": "data.go.kr 금융위원회_주식시세정보",
-    "news": "구글 뉴스 RSS",
+    "news": null,
     "dart": "DART OpenAPI",
     "ownership": "DART 지분공시 (대량보유·임원주요주주)",
     "marketIndex": "data.go.kr 금융위원회_지수시세정보"
   },
-  "builtAt": "2026-12-22T08:11:08.806Z",
+  "builtAt": "2026-12-23T08:01:49.881Z",
   "archiveDays": 120,
-  "archiveFrom": "20260629"
+  "archiveFrom": "20260630"
 }

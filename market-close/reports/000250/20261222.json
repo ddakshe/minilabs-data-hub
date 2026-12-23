@@ -1,0 +1,124 @@
+{
+  "code": "000250",
+  "name": "삼천당제약",
+  "market": "KOSDAQ",
+  "basDt": "20261222",
+  "price": {
+    "code": "000250",
+    "name": "삼천당제약",
+    "market": "KOSDAQ",
+    "basDt": "20261222",
+    "close": 190400,
+    "vs": -12100,
+    "fltRt": -5.98,
+    "open": 202000,
+    "high": 202500,
+    "low": 189100,
+    "prevClose": 202500,
+    "volume": 92123,
+    "tradeValue": 17876804300,
+    "week52": {
+      "low": 126500,
+      "high": 1184000,
+      "position": 0.06042553191489362,
+      "days": 245,
+      "from": "20251222"
+    },
+    "recent5": [
+      {
+        "basDt": "20261216",
+        "fltRt": -2.9,
+        "open": 199600,
+        "high": 201000,
+        "low": 191400,
+        "close": 194200
+      },
+      {
+        "basDt": "20261217",
+        "fltRt": 1.6,
+        "open": 196300,
+        "high": 203500,
+        "low": 195700,
+        "close": 197300
+      },
+      {
+        "basDt": "20261218",
+        "fltRt": 1.37,
+        "open": 197900,
+        "high": 205000,
+        "low": 195000,
+        "close": 200000
+      },
+      {
+        "basDt": "20261221",
+        "fltRt": 1.25,
+        "open": 202500,
+        "high": 219000,
+        "low": 201500,
+        "close": 202500
+      },
+      {
+        "basDt": "20261222",
+        "fltRt": -5.98,
+        "open": 202000,
+        "high": 202500,
+        "low": 189100,
+        "close": 190400
+      }
+    ],
+    "volumeVs20d": {
+      "avg20": 128211,
+      "ratio": 0.72
+    },
+    "source": {
+      "api": "data.go.kr 금융위원회_주식시세정보",
+      "rows": 536,
+      "rows52w": 245
+    },
+    "generatedAt": "2026-12-23T08:00:34.159Z"
+  },
+  "facts": [
+    "코스닥보다 4.01%p 낮았어요.",
+    "거래량은 20일 평균의 0.7배예요.",
+    "시가보다 11,600원 낮게 마감했어요."
+  ],
+  "news": [],
+  "dart": [],
+  "ownership": [
+    {
+      "kind": "major",
+      "date": "20261113",
+      "holder": "윤대인",
+      "ratio": 37.61,
+      "ratioChange": 0,
+      "reason": "특별관계자(전인석)의 주식 담보 계약기간 연장",
+      "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261113001479"
+    },
+    {
+      "kind": "major",
+      "date": "20261020",
+      "holder": "윤대인",
+      "ratio": 37.61,
+      "ratioChange": 0,
+      "reason": "특별관계자(전인석, 윤은화)의 · 주식 담보 계약기간 연장 및 추가 주식 담보 제공",
+      "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261020000330"
+    }
+  ],
+  "ownershipWindowDays": 90,
+  "marketIndex": {
+    "name": "코스닥",
+    "clpr": 744.27,
+    "vs": -14.92,
+    "fltRt": -1.97
+  },
+  "sources": {
+    "price": "data.go.kr 금융위원회_주식시세정보",
+    "news": null,
+    "dart": "DART OpenAPI",
+    "ownership": "DART 지분공시 (대량보유·임원주요주주)",
+    "marketIndex": "data.go.kr 금융위원회_지수시세정보"
+  },
+  "builtAt": "2026-12-23T08:01:49.916Z",
+  "archiveDays": 120,
+  "archiveFrom": "20260630"
+}

@@ -3,10 +3,18 @@
   "name": "에코프로",
   "market": "KOSDAQ",
   "retainDays": 120,
-  "firstBasDt": "20260629",
-  "lastBasDt": "20261221",
+  "firstBasDt": "20260630",
+  "lastBasDt": "20261222",
   "count": 120,
   "days": [
+    {
+      "basDt": "20261222",
+      "close": 71500,
+      "fltRt": -1.11,
+      "headline": "코스닥보다 0.86%p 높았어요.",
+      "newsCount": 3,
+      "dartCount": 0
+    },
     {
       "basDt": "20261221",
       "close": 72300,
@@ -1017,16 +1025,7 @@
       "newsCount": 0,
       "dartCount": 0,
       "priceOnly": true
-    },
-    {
-      "basDt": "20260629",
-      "close": 118000,
-      "fltRt": 23.69,
-      "headline": "시가 95,600원보다 22,400원 높게 마감했어요.",
-      "newsCount": 0,
-      "dartCount": 0,
-      "priceOnly": true
     }
   ],
-  "updatedAt": "2026-12-22T08:11:08.823Z"
+  "updatedAt": "2026-12-23T08:01:49.903Z"
 }

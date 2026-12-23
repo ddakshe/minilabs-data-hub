@@ -2,37 +2,29 @@
   "code": "108490",
   "name": "로보티즈",
   "market": "KOSDAQ",
-  "basDt": "20261221",
+  "basDt": "20261222",
   "price": {
     "code": "108490",
     "name": "로보티즈",
     "market": "KOSDAQ",
-    "basDt": "20261221",
-    "close": 272500,
-    "vs": 4500,
-    "fltRt": 1.68,
-    "open": 270000,
-    "high": 283000,
-    "low": 269500,
-    "prevClose": 268000,
-    "volume": 224455,
-    "tradeValue": 61839079750,
+    "basDt": "20261222",
+    "close": 263500,
+    "vs": -9000,
+    "fltRt": -3.3,
+    "open": 272500,
+    "high": 273500,
+    "low": 261000,
+    "prevClose": 272500,
+    "volume": 143073,
+    "tradeValue": 37836864250,
     "week52": {
       "low": 158400,
       "high": 405000,
-      "position": 0.4626926196269262,
-      "days": 244,
-      "from": "20251221"
+      "position": 0.4261962692619627,
+      "days": 245,
+      "from": "20251222"
     },
     "recent5": [
-      {
-        "basDt": "20261215",
-        "fltRt": 1.4,
-        "open": 288500,
-        "high": 289500,
-        "low": 275000,
-        "close": 289000
-      },
       {
         "basDt": "20261216",
         "fltRt": -6.06,
@@ -64,42 +56,50 @@
         "high": 283000,
         "low": 269500,
         "close": 272500
+      },
+      {
+        "basDt": "20261222",
+        "fltRt": -3.3,
+        "open": 272500,
+        "high": 273500,
+        "low": 261000,
+        "close": 263500
       }
     ],
     "volumeVs20d": {
-      "avg20": 352092,
-      "ratio": 0.64
+      "avg20": 343311,
+      "ratio": 0.42
     },
     "source": {
       "api": "data.go.kr 금융위원회_주식시세정보",
-      "rows": 535,
-      "rows52w": 244
+      "rows": 536,
+      "rows52w": 245
     },
-    "generatedAt": "2026-12-22T08:10:03.746Z"
+    "generatedAt": "2026-12-23T08:00:44.532Z"
   },
   "facts": [
-    "코스닥보다 0.04%p 높았어요.",
-    "거래량은 20일 평균의 0.6배예요.",
-    "시가보다 2,500원 높게 마감했어요."
+    "코스닥보다 1.33%p 낮았어요.",
+    "거래량은 20일 평균의 0.4배예요.",
+    "시가보다 9,000원 낮게 마감했어요."
   ],
   "news": [
     {
-      "title": "21일, 외국인 코스닥에서 레인보우로보틱스(+3.98%), 로보티즈(+1.68%) 등 순매수",
-      "source": "한국경제",
-      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBOelNSTXRUWGUyLUo2N3l1SUFoaGlZRHdreXo2YkpjdWtFd1Nxa0RYUHpSMGphaEE4OXRjRmNoUFRuTGR2VVAySmNaVnVlVEFqNWRJdkU1emZYdw?oc=5",
-      "publishedAt": "2026-12-21T09:35:06.000Z"
+      "title": "[2026 증시 결산④] 휴머노이드 열풍에도 고점 밑도는 로봇주···수익화 성과가 관건",
+      "source": "시사저널e",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9xbnVTZWR5N2pHWFlZUml2U1ViZjh2RjNfY3Nja25hWHRqaHdCSEo1VTZHU3VhZzJCSnhaR1hxR1haR01wcno4LTRnWTBYdnVUVXMyY2JxR0Y3c0dGU0hUMTZmM1c5M0hybHZ1UGsyajZWQdIBdkFVX3lxTE12RjhyenNOd1dvaVJvVWlIbG5GbjRScTVQMlRCUEFSMVVXazNvVmJITkVHLVd6Q2I5U0hNZllPNFNzRmFmcDgzTloySmhDYWVMeXF0NmxGcDFFYjRhOHlJUnl0ZGNGOGRfcXk4cEktQTZKUVljVlE?oc=5",
+      "publishedAt": "2026-12-22T02:40:50.000Z"
     },
     {
-      "title": "마이크로덕發 주문 폭주…로보티즈, 액추에이터 '공급 병…-증권플러스",
-      "source": "증권플러스",
-      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5hRG9SMDhIN2thc3FQcTNCTVVjT0JsWWtJLUh1N1VXVVhTV2NTY3dnQm1mY3djRGl0c3JId2stN183em5KTXZWZ0ljSndaY2JDQlRDS2RFYw?oc=5",
-      "publishedAt": "2026-12-21T04:02:50.000Z"
+      "title": "골드만삭스, 국내 로봇주 최선호주로 로보티즈 제시",
+      "source": "재경일보",
+      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9FMXBLOXhKSTk1N3J3dXJqWFEzbmpTYWRFSjM4QWIwVDJ4dkdGU2l4Zkg3MUlOeTc0SG1KYmpNZG9NMVJ2M1NGdzdVVQ?oc=5",
+      "publishedAt": "2026-12-21T15:34:00.000Z"
     },
     {
-      "title": "피지컬AI 유망세에도 주가 랠리는 언제쯤",
-      "source": "이데일리",
-      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQRzkwVGJzUldnTFVEWTY3M3dwT2w2eFVzREFfMUxSaTNYbm8tUWhVZkxnR3FWaGFMOXEyMXdFdm9HVzZLa0hBLWRfWUpQc0g1OTdEOFAzcm9NU2k2U0VXUUpJR1ZmMFJ3dlh2dWZsQ19RN3JudWQ1QmpJV3l3TmVnRQ?oc=5",
-      "publishedAt": "2026-12-21T07:36:05.000Z"
+      "title": "다시 늘어난 코스닥 빚투… 로봇주 사고 보안주 팔았다",
+      "source": "부산파이낸셜뉴스",
+      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1nalpSRFBGSl9DbkVlOVlTV0dqM3dJMUtfcm1OYnJ0cjg0MEhkWGZPZzlySkZyeHhNR2FhNXhBWmhKcjk0WXd3dHFJSHVuekxjaDdZMFRaWkN6akVz?oc=5",
+      "publishedAt": "2026-12-22T09:06:00.000Z"
     }
   ],
   "dart": [],
@@ -107,9 +107,9 @@
   "ownershipWindowDays": 90,
   "marketIndex": {
     "name": "코스닥",
-    "clpr": 759.19,
-    "vs": 12.27,
-    "fltRt": 1.64
+    "clpr": 744.27,
+    "vs": -14.92,
+    "fltRt": -1.97
   },
   "sources": {
     "price": "data.go.kr 금융위원회_주식시세정보",
@@ -118,7 +118,7 @@
     "ownership": "DART 지분공시 (대량보유·임원주요주주)",
     "marketIndex": "data.go.kr 금융위원회_지수시세정보"
   },
-  "builtAt": "2026-12-22T08:11:08.844Z",
+  "builtAt": "2026-12-23T08:01:49.943Z",
   "archiveDays": 120,
-  "archiveFrom": "20260629"
+  "archiveFrom": "20260630"
 }

@@ -3,10 +3,18 @@
   "name": "삼성물산",
   "market": "KOSPI",
   "retainDays": 120,
-  "firstBasDt": "20260629",
-  "lastBasDt": "20261221",
+  "firstBasDt": "20260630",
+  "lastBasDt": "20261222",
   "count": 120,
   "days": [
+    {
+      "basDt": "20261222",
+      "close": 313500,
+      "fltRt": -0.79,
+      "headline": "코스피보다 1.42%p 높았어요.",
+      "newsCount": 2,
+      "dartCount": 5
+    },
     {
       "basDt": "20261221",
       "close": 316000,
@@ -1040,16 +1048,7 @@
       "newsCount": 0,
       "dartCount": 0,
       "priceOnly": true
-    },
-    {
-      "basDt": "20260629",
-      "close": 471000,
-      "fltRt": -4.75,
-      "headline": "시가 498,000원보다 27,000원 낮게 마감했어요.",
-      "newsCount": 0,
-      "dartCount": 0,
-      "priceOnly": true
     }
   ],
-  "updatedAt": "2026-12-22T08:11:08.797Z"
+  "updatedAt": "2026-12-23T08:01:49.867Z"
 }

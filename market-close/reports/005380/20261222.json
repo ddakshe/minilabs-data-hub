@@ -1,0 +1,115 @@
+{
+  "code": "005380",
+  "name": "현대차",
+  "market": "KOSPI",
+  "basDt": "20261222",
+  "price": {
+    "code": "005380",
+    "name": "현대차",
+    "market": "KOSPI",
+    "basDt": "20261222",
+    "close": 316000,
+    "vs": 2000,
+    "fltRt": 0.64,
+    "open": 317000,
+    "high": 327500,
+    "low": 309000,
+    "prevClose": 314000,
+    "volume": 1536074,
+    "tradeValue": 488389867750,
+    "week52": {
+      "low": 247500,
+      "high": 750000,
+      "position": 0.136318407960199,
+      "days": 245,
+      "from": "20251222"
+    },
+    "recent5": [
+      {
+        "basDt": "20261216",
+        "fltRt": -1.12,
+        "open": 263500,
+        "high": 266500,
+        "low": 259000,
+        "close": 266000
+      },
+      {
+        "basDt": "20261217",
+        "fltRt": -0.38,
+        "open": 269000,
+        "high": 270000,
+        "low": 260000,
+        "close": 265000
+      },
+      {
+        "basDt": "20261218",
+        "fltRt": 2.83,
+        "open": 269500,
+        "high": 278500,
+        "low": 263500,
+        "close": 272500
+      },
+      {
+        "basDt": "20261221",
+        "fltRt": 15.23,
+        "open": 273500,
+        "high": 314000,
+        "low": 273500,
+        "close": 314000
+      },
+      {
+        "basDt": "20261222",
+        "fltRt": 0.64,
+        "open": 317000,
+        "high": 327500,
+        "low": 309000,
+        "close": 316000
+      }
+    ],
+    "volumeVs20d": {
+      "avg20": 584203,
+      "ratio": 2.63
+    },
+    "source": {
+      "api": "data.go.kr 금융위원회_주식시세정보",
+      "rows": 536,
+      "rows52w": 245
+    },
+    "generatedAt": "2026-12-23T08:00:08.712Z"
+  },
+  "facts": [
+    "코스피보다 2.85%p 높았어요.",
+    "거래량은 20일 평균의 2.6배예요.",
+    "시가보다 1,000원 낮게 마감했어요."
+  ],
+  "news": [],
+  "dart": [],
+  "ownership": [
+    {
+      "kind": "major",
+      "date": "20261130",
+      "holder": "현대모비스",
+      "ratio": 30.86,
+      "ratioChange": 0.19,
+      "reason": "특별관계 해소",
+      "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261130001504"
+    }
+  ],
+  "ownershipWindowDays": 90,
+  "marketIndex": {
+    "name": "코스피",
+    "clpr": 5173.41,
+    "vs": -116.93,
+    "fltRt": -2.21
+  },
+  "sources": {
+    "price": "data.go.kr 금융위원회_주식시세정보",
+    "news": null,
+    "dart": "DART OpenAPI",
+    "ownership": "DART 지분공시 (대량보유·임원주요주주)",
+    "marketIndex": "data.go.kr 금융위원회_지수시세정보"
+  },
+  "builtAt": "2026-12-23T08:01:49.849Z",
+  "archiveDays": 120,
+  "archiveFrom": "20260630"
+}

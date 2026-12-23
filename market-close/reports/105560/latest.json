@@ -2,37 +2,29 @@
   "code": "105560",
   "name": "KB금융",
   "market": "KOSPI",
-  "basDt": "20261221",
+  "basDt": "20261222",
   "price": {
     "code": "105560",
     "name": "KB금융",
     "market": "KOSPI",
-    "basDt": "20261221",
-    "close": 140200,
-    "vs": 2700,
-    "fltRt": 1.96,
-    "open": 141000,
-    "high": 141000,
-    "low": 138600,
-    "prevClose": 137500,
-    "volume": 640371,
-    "tradeValue": 89469205950,
+    "basDt": "20261222",
+    "close": 140100,
+    "vs": -100,
+    "fltRt": -0.07,
+    "open": 141700,
+    "high": 143800,
+    "low": 140100,
+    "prevClose": 140200,
+    "volume": 572459,
+    "tradeValue": 81038926300,
     "week52": {
       "low": 123300,
       "high": 186200,
-      "position": 0.2686804451510334,
-      "days": 244,
-      "from": "20251221"
+      "position": 0.2670906200317965,
+      "days": 245,
+      "from": "20251222"
     },
     "recent5": [
-      {
-        "basDt": "20261215",
-        "fltRt": -7.14,
-        "open": 143400,
-        "high": 143800,
-        "low": 131100,
-        "close": 134000
-      },
       {
         "basDt": "20261216",
         "fltRt": 1.27,
@@ -64,55 +56,50 @@
         "high": 141000,
         "low": 138600,
         "close": 140200
+      },
+      {
+        "basDt": "20261222",
+        "fltRt": -0.07,
+        "open": 141700,
+        "high": 143800,
+        "low": 140100,
+        "close": 140100
       }
     ],
     "volumeVs20d": {
-      "avg20": 1002970,
-      "ratio": 0.64
+      "avg20": 976802,
+      "ratio": 0.59
     },
     "source": {
       "api": "data.go.kr 금융위원회_주식시세정보",
-      "rows": 535,
-      "rows52w": 244
+      "rows": 536,
+      "rows52w": 245
     },
-    "generatedAt": "2026-12-22T08:09:40.000Z"
+    "generatedAt": "2026-12-23T08:00:16.851Z"
   },
   "facts": [
-    "코스피보다 0.76%p 낮았어요.",
+    "코스피보다 2.14%p 높았어요.",
     "거래량은 20일 평균의 0.6배예요.",
-    "시가보다 800원 낮게 마감했어요."
+    "시가보다 1,600원 낮게 마감했어요."
   ],
-  "news": [
-    {
-      "title": "‘포용금융’ 9월까지 16조…KB금융 3.5조로 ‘1위’",
-      "source": "뉴스;트리",
-      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFA5N0J5WVk5U2xsRXlzRGxaWUc4NFFQLUtTVDU2VGtRbURVdkFJNHdBY0RqMkRIc2JsbVBCa25NT3IyWDRCSXVRRmMxQnlkSEJ0MWlIdFpJTnF4ckMtVTVuM3N3?oc=5",
-      "publishedAt": "2026-12-21T07:49:52.000Z"
-    },
-    {
-      "title": "[4대 금융 2026 결산 ①] KB금융, 사상 첫 순익 6조 가시권…이재근號 '리딩플랫폼' 시험대",
-      "source": "위키리크스한국",
-      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE4zZVZlSXpScldidk5QUC1NUEl3Qm92VUNKbFN4QWJTeVhIdnZfQmtfNk1NSGtvVEFYUHdHWG9nMXdxSU9JM0NxNGNaVlVRbmM3SjVIWHpacVIxUUI4c0ZXZTJ0VDJURXBwS3BuMFNEMlg?oc=5",
-      "publishedAt": "2026-12-21T07:46:00.000Z"
-    }
-  ],
+  "news": [],
   "dart": [],
   "ownership": [],
   "ownershipWindowDays": 90,
   "marketIndex": {
     "name": "코스피",
-    "clpr": 5290.34,
-    "vs": 139.86,
-    "fltRt": 2.72
+    "clpr": 5173.41,
+    "vs": -116.93,
+    "fltRt": -2.21
   },
   "sources": {
     "price": "data.go.kr 금융위원회_주식시세정보",
-    "news": "구글 뉴스 RSS",
+    "news": null,
     "dart": "DART OpenAPI",
     "ownership": "DART 지분공시 (대량보유·임원주요주주)",
     "marketIndex": "data.go.kr 금융위원회_지수시세정보"
   },
-  "builtAt": "2026-12-22T08:11:08.800Z",
+  "builtAt": "2026-12-23T08:01:49.872Z",
   "archiveDays": 120,
-  "archiveFrom": "20260629"
+  "archiveFrom": "20260630"
 }

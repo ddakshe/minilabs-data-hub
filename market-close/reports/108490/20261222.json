@@ -1,0 +1,124 @@
+{
+  "code": "108490",
+  "name": "로보티즈",
+  "market": "KOSDAQ",
+  "basDt": "20261222",
+  "price": {
+    "code": "108490",
+    "name": "로보티즈",
+    "market": "KOSDAQ",
+    "basDt": "20261222",
+    "close": 263500,
+    "vs": -9000,
+    "fltRt": -3.3,
+    "open": 272500,
+    "high": 273500,
+    "low": 261000,
+    "prevClose": 272500,
+    "volume": 143073,
+    "tradeValue": 37836864250,
+    "week52": {
+      "low": 158400,
+      "high": 405000,
+      "position": 0.4261962692619627,
+      "days": 245,
+      "from": "20251222"
+    },
+    "recent5": [
+      {
+        "basDt": "20261216",
+        "fltRt": -6.06,
+        "open": 286500,
+        "high": 287000,
+        "low": 266000,
+        "close": 271500
+      },
+      {
+        "basDt": "20261217",
+        "fltRt": 0.37,
+        "open": 272500,
+        "high": 277000,
+        "low": 267000,
+        "close": 272500
+      },
+      {
+        "basDt": "20261218",
+        "fltRt": -1.65,
+        "open": 276500,
+        "high": 284000,
+        "low": 265000,
+        "close": 268000
+      },
+      {
+        "basDt": "20261221",
+        "fltRt": 1.68,
+        "open": 270000,
+        "high": 283000,
+        "low": 269500,
+        "close": 272500
+      },
+      {
+        "basDt": "20261222",
+        "fltRt": -3.3,
+        "open": 272500,
+        "high": 273500,
+        "low": 261000,
+        "close": 263500
+      }
+    ],
+    "volumeVs20d": {
+      "avg20": 343311,
+      "ratio": 0.42
+    },
+    "source": {
+      "api": "data.go.kr 금융위원회_주식시세정보",
+      "rows": 536,
+      "rows52w": 245
+    },
+    "generatedAt": "2026-12-23T08:00:44.532Z"
+  },
+  "facts": [
+    "코스닥보다 1.33%p 낮았어요.",
+    "거래량은 20일 평균의 0.4배예요.",
+    "시가보다 9,000원 낮게 마감했어요."
+  ],
+  "news": [
+    {
+      "title": "[2026 증시 결산④] 휴머노이드 열풍에도 고점 밑도는 로봇주···수익화 성과가 관건",
+      "source": "시사저널e",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9xbnVTZWR5N2pHWFlZUml2U1ViZjh2RjNfY3Nja25hWHRqaHdCSEo1VTZHU3VhZzJCSnhaR1hxR1haR01wcno4LTRnWTBYdnVUVXMyY2JxR0Y3c0dGU0hUMTZmM1c5M0hybHZ1UGsyajZWQdIBdkFVX3lxTE12RjhyenNOd1dvaVJvVWlIbG5GbjRScTVQMlRCUEFSMVVXazNvVmJITkVHLVd6Q2I5U0hNZllPNFNzRmFmcDgzTloySmhDYWVMeXF0NmxGcDFFYjRhOHlJUnl0ZGNGOGRfcXk4cEktQTZKUVljVlE?oc=5",
+      "publishedAt": "2026-12-22T02:40:50.000Z"
+    },
+    {
+      "title": "골드만삭스, 국내 로봇주 최선호주로 로보티즈 제시",
+      "source": "재경일보",
+      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9FMXBLOXhKSTk1N3J3dXJqWFEzbmpTYWRFSjM4QWIwVDJ4dkdGU2l4Zkg3MUlOeTc0SG1KYmpNZG9NMVJ2M1NGdzdVVQ?oc=5",
+      "publishedAt": "2026-12-21T15:34:00.000Z"
+    },
+    {
+      "title": "다시 늘어난 코스닥 빚투… 로봇주 사고 보안주 팔았다",
+      "source": "부산파이낸셜뉴스",
+      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1nalpSRFBGSl9DbkVlOVlTV0dqM3dJMUtfcm1OYnJ0cjg0MEhkWGZPZzlySkZyeHhNR2FhNXhBWmhKcjk0WXd3dHFJSHVuekxjaDdZMFRaWkN6akVz?oc=5",
+      "publishedAt": "2026-12-22T09:06:00.000Z"
+    }
+  ],
+  "dart": [],
+  "ownership": [],
+  "ownershipWindowDays": 90,
+  "marketIndex": {
+    "name": "코스닥",
+    "clpr": 744.27,
+    "vs": -14.92,
+    "fltRt": -1.97
+  },
+  "sources": {
+    "price": "data.go.kr 금융위원회_주식시세정보",
+    "news": "구글 뉴스 RSS",
+    "dart": "DART OpenAPI",
+    "ownership": "DART 지분공시 (대량보유·임원주요주주)",
+    "marketIndex": "data.go.kr 금융위원회_지수시세정보"
+  },
+  "builtAt": "2026-12-23T08:01:49.943Z",
+  "archiveDays": 120,
+  "archiveFrom": "20260630"
+}
