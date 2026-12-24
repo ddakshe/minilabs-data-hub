@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-23",
+  "updatedAt": "2026-12-24",
   "source": "KOSIS Open API",
   "categories": [
     {
@@ -32,11 +32,11 @@
       "category": "society"
     },
     {
-      "id": "i_hea_smoke",
-      "emoji": "📉",
-      "title": "현재 흡연율 · 10년 최저",
-      "description": "2024년 기준",
-      "category": "health"
+      "id": "i_eco_export",
+      "emoji": "📈",
+      "title": "수출액 · 36개월 최고",
+      "description": "2026.11 기준",
+      "category": "economy"
     }
   ],
   "stats": [
@@ -1391,17 +1391,13 @@
       "id": "eco_export",
       "category": "economy",
       "title": "수출액",
-      "value": 115410,
+      "value": 121674,
       "unit": "백만$",
-      "changePct": 93.9,
+      "changePct": 100.3,
       "frequency": "M",
       "source": "통계청 시도별 수출입 현황",
-      "period": "2026.10",
+      "period": "2026.11",
       "history": [
-        {
-          "prd": "202311",
-          "value": 55561
-        },
         {
           "prd": "202312",
           "value": 57573
@@ -1504,7 +1500,7 @@
         },
         {
           "prd": "202601",
-          "value": 65843
+          "value": 65845
         },
         {
           "prd": "202602",
@@ -1512,11 +1508,11 @@
         },
         {
           "prd": "202603",
-          "value": 87365
+          "value": 87364
         },
         {
           "prd": "202604",
-          "value": 85736
+          "value": 85716
         },
         {
           "prd": "202605",
@@ -1524,23 +1520,27 @@
         },
         {
           "prd": "202606",
-          "value": 101960
+          "value": 101928
         },
         {
           "prd": "202607",
-          "value": 99217
+          "value": 99219
         },
         {
           "prd": "202608",
-          "value": 98249
+          "value": 98251
         },
         {
           "prd": "202609",
-          "value": 121254
+          "value": 121273
         },
         {
           "prd": "202610",
-          "value": 115410
+          "value": 115375
+        },
+        {
+          "prd": "202611",
+          "value": 121674
         }
       ]
     },
@@ -1654,17 +1654,13 @@
       "id": "pop_birth",
       "category": "population",
       "title": "출생아 수",
-      "value": 25113,
+      "value": 24417,
       "unit": "명",
-      "changePct": 12.2,
+      "changePct": 11,
       "frequency": "M",
       "source": "통계청 인구동향조사",
-      "period": "2026.09",
+      "period": "2026.10",
       "history": [
-        {
-          "prd": "202310",
-          "value": 18878
-        },
         {
           "prd": "202311",
           "value": 17530
@@ -1804,6 +1800,10 @@
         {
           "prd": "202609",
           "value": 25113
+        },
+        {
+          "prd": "202610",
+          "value": 24417
         }
       ]
     },
@@ -1811,17 +1811,13 @@
       "id": "soc_marriage",
       "category": "society",
       "title": "혼인 건수",
-      "value": 16299,
+      "value": 17043,
       "unit": "건",
-      "changePct": -11.7,
+      "changePct": -12.9,
       "frequency": "M",
       "source": "통계청 인구동향조사",
-      "period": "2026.09",
+      "period": "2026.10",
       "history": [
-        {
-          "prd": "202310",
-          "value": 15983
-        },
         {
           "prd": "202311",
           "value": 16694
@@ -1961,6 +1957,10 @@
         {
           "prd": "202609",
           "value": 16299
+        },
+        {
+          "prd": "202610",
+          "value": 17043
         }
       ]
     },
@@ -1968,17 +1968,13 @@
       "id": "soc_divorce",
       "category": "society",
       "title": "이혼 건수",
-      "value": 7476,
+      "value": 7426,
       "unit": "건",
-      "changePct": -6,
+      "changePct": -0.7,
       "frequency": "M",
       "source": "통계청 인구동향조사",
-      "period": "2026.09",
+      "period": "2026.10",
       "history": [
-        {
-          "prd": "202310",
-          "value": 7916
-        },
         {
           "prd": "202311",
           "value": 7923
@@ -2118,6 +2114,10 @@
         {
           "prd": "202609",
           "value": 7476
+        },
+        {
+          "prd": "202610",
+          "value": 7426
         }
       ]
     },
