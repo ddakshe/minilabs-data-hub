@@ -2,37 +2,29 @@
   "code": "222800",
   "name": "심텍",
   "market": "KOSDAQ",
-  "basDt": "20261222",
+  "basDt": "20261223",
   "price": {
     "code": "222800",
     "name": "심텍",
     "market": "KOSDAQ",
-    "basDt": "20261222",
-    "close": 104900,
-    "vs": -6500,
-    "fltRt": -5.83,
-    "open": 109400,
-    "high": 112200,
-    "low": 104000,
-    "prevClose": 111400,
-    "volume": 392232,
-    "tradeValue": 41903574100,
+    "basDt": "20261223",
+    "close": 100900,
+    "vs": -4000,
+    "fltRt": -3.81,
+    "open": 104900,
+    "high": 106600,
+    "low": 99800,
+    "prevClose": 104900,
+    "volume": 545022,
+    "tradeValue": 55621964500,
     "week52": {
       "low": 42800,
       "high": 175000,
-      "position": 0.4697428139183056,
+      "position": 0.4394856278366112,
       "days": 245,
-      "from": "20251222"
+      "from": "20251223"
     },
     "recent5": [
-      {
-        "basDt": "20261216",
-        "fltRt": 7.61,
-        "open": 94000,
-        "high": 106500,
-        "low": 93000,
-        "close": 104700
-      },
       {
         "basDt": "20261217",
         "fltRt": 5.06,
@@ -64,30 +56,80 @@
         "high": 112200,
         "low": 104000,
         "close": 104900
+      },
+      {
+        "basDt": "20261223",
+        "fltRt": -3.81,
+        "open": 104900,
+        "high": 106600,
+        "low": 99800,
+        "close": 100900
       }
     ],
     "volumeVs20d": {
-      "avg20": 856535,
-      "ratio": 0.46
+      "avg20": 826571,
+      "ratio": 0.66
     },
     "source": {
       "api": "data.go.kr 금융위원회_주식시세정보",
       "rows": 536,
       "rows52w": 245
     },
-    "generatedAt": "2026-12-23T08:00:36.737Z"
+    "generatedAt": "2026-12-24T08:00:46.618Z"
   },
   "facts": [
-    "코스닥보다 3.86%p 낮았어요.",
-    "거래량은 20일 평균의 0.5배예요.",
-    "시가보다 4,500원 낮게 마감했어요."
+    "코스닥보다 3.31%p 낮았어요.",
+    "거래량은 20일 평균의 0.7배예요.",
+    "시가보다 4,000원 낮게 마감했어요."
   ],
   "news": [
     {
-      "title": "종목 진단 - 심텍 (`26.12.21)",
-      "source": "네이버 프리미엄콘텐츠",
-      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQUDZuaU5fUXhCY1pud1VPMWdiLVdLc01YblMxNFBmMHFuSjFRNGU1aE9fZ3lSMUNiamt4Y1BCUV9zdTFLZjBoRHpQNmtTMjVjdzQzS0FQM25mUVQxRHZHSm1sTGNaQ09FUjloTWRqQWxuV0dReHpQbDRYUGJzYmJjYmliS1dkTGFDemd5NE9zOXBJSDA?oc=5",
-      "publishedAt": "2026-12-22T03:37:00.000Z"
+      "title": "태성, 심텍에 133억 규모 SOCAMM용 HDI기판 WET장비 공급",
+      "source": "FA저널",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE40ekoya3hOZFNVeVN5dzhwLUJPT1N5emhXTGFQZmVkaFlVU3A2a1d4aGJSWFJjeW8xeUl0Rm1lOUN0TS13M1ctYUo5Ul9sTnBUUGR0QjJsSFFQd1liWnRTZ2VhWm94OHE0N2ZR?oc=5",
+      "publishedAt": "2026-12-23T12:56:33.000Z"
+    },
+    {
+      "title": "태성, 심텍 SOCAMM용 장비 133억원 추가 수주",
+      "source": "FETV",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1QTjNwWG5kSFJFWUlKZ20zSjRLQUE1WlFvZ2dndWF6aWZSTVJkWGRkT2ZCTGlfUXVjd3g5ai1DdDJNbTg1bm52RlhCRGFFQmlLQmFLSnRjS2oySmwwc1ZscC1Bb0ZrckxE?oc=5",
+      "publishedAt": "2026-12-23T08:56:43.000Z"
+    },
+    {
+      "title": "태성, 심텍 SoCAMM 증설 프로젝트 WET 장비 추가 수주",
+      "source": "스페셜타임스",
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBXSERDbktuUDF6dlU2NXB6d1hqLUM1UEx0SGRZQWVUTDQ1MDg4RlQ3NnR4MkpNTnU2Nkhva2NNY1dBaXhRSmltejRfbVcyUHRzbXRnRXNpYlhmR1liNmIwcnVSYmVZNVM5V3RhTkRtV1BIVjA?oc=5",
+      "publishedAt": "2026-12-23T12:12:43.000Z"
+    },
+    {
+      "title": "코스닥, 3%대 낙폭에 740선 위태...심텍, 보로노이 등 하락",
+      "source": "이코노뉴스",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1JdHptQ3lXd1VfR2NPRTRKbmR5WkwzY1JJdTBVQnMxR1U4ZVNfd2xUNGpwMFpZTElpWk15YUtTclFyX1pwSFZLbUQzLWdHNVVmYkhiZVp1ZVZIOGl4UmdWOHhmaVQ5ZUhSY2NhR0czQQ?oc=5",
+      "publishedAt": "2026-12-23T12:30:00.000Z"
+    },
+    {
+      "title": "태성, 심텍 '소캠' WET 장비 133억원 추가 수주",
+      "source": "뉴스핌",
+      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9pSW1ScGVNM2M3U2h2M1ZNVDF3UUFmRHJqOHFRd1pJTVlkM1FuX290OW53bmF3WW5VOW5FNXBSWTNzZEJJamEwajVWdzAyRUczenZMamFPWDY5OUpP?oc=5",
+      "publishedAt": "2026-12-23T06:59:00.000Z"
+    },
+    {
+      "title": "태성, 심텍 ‘SoCAMM’ WET 장비 133억 원 추가 수주",
+      "source": "팍스경제TV",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE0tUk8zXzE3emlzWktRN2szbkEzbXoySXh3UmkzTS1uQnRNM1U2TlVnV2VYa0hNalV2eEpFQkZuMDI0T2VTOTNfUUdwc01yV1Q3U0RrdzhSVl96dm9CdWVkSkU5MmxERVdm?oc=5",
+      "publishedAt": "2026-12-23T06:25:10.000Z"
+    },
+    {
+      "title": "태성, 심텍 SoCAMM 증설에 133억원 추가 수주…누적 180억원 확보",
+      "source": "중앙이코노미뉴스",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBDcEhyNTB3Wk5zejVPM1ZBS2Z6TTg1cjNjaEh6cGFNSHI2RWg1d3pZejlpLW5pcDJjSzJjTm1jRXhQUUJSS0N0UmFXZ2ptd3dyY3RLazRiWUpZY2FyS21xRVNCbFRVcW1hY2dtNklCdUozZw?oc=5",
+      "publishedAt": "2026-12-23T06:17:24.000Z"
+    },
+    {
+      "title": "태성, 심텍 SoCAMM 습식장비 133억원 추가 수주",
+      "source": "한스경제",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBVRUxPQ0hQTDh5akRnWUhtdmNHSEtQbG5DVHJPQjNoVFpPVzJfekN0UzNQX1M2alhmeVJTbWdYVkRuRjY2c0dibWlFemNkbDhla0REbjFxblAzLU5NTVNxVVpleHNBTlctVWlF0gFvQVVfeXFMUHU1V1RQZ0gyaUNhTnU2YzYweHVrWC14VnBIbnpSQ08zT25fQzNNeGQ3SGVoTHRiS2hFOWxtMzhfbXlCNWdHTmNYVHJQYXRvN3VrbXhNeGhBbUZrMGxES096Q1QzanUyb2Y2RzktWW9v?oc=5",
+      "publishedAt": "2026-12-23T08:34:18.000Z"
     }
   ],
   "dart": [],
@@ -163,9 +205,9 @@
   "ownershipWindowDays": 90,
   "marketIndex": {
     "name": "코스닥",
-    "clpr": 744.27,
-    "vs": -14.92,
-    "fltRt": -1.97
+    "clpr": 740.53,
+    "vs": -3.74,
+    "fltRt": -0.5
   },
   "sources": {
     "price": "data.go.kr 금융위원회_주식시세정보",
@@ -174,7 +216,7 @@
     "ownership": "DART 지분공시 (대량보유·임원주요주주)",
     "marketIndex": "data.go.kr 금융위원회_지수시세정보"
   },
-  "builtAt": "2026-12-23T08:01:49.923Z",
+  "builtAt": "2026-12-24T08:01:58.334Z",
   "archiveDays": 120,
-  "archiveFrom": "20260630"
+  "archiveFrom": "20260701"
 }

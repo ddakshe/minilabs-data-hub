@@ -1,0 +1,140 @@
+{
+  "code": "310210",
+  "name": "보로노이",
+  "market": "KOSDAQ",
+  "basDt": "20261223",
+  "price": {
+    "code": "310210",
+    "name": "보로노이",
+    "market": "KOSDAQ",
+    "basDt": "20261223",
+    "close": 212000,
+    "vs": -7000,
+    "fltRt": -3.2,
+    "open": 219000,
+    "high": 221000,
+    "low": 210500,
+    "prevClose": 219000,
+    "volume": 132158,
+    "tradeValue": 28383229500,
+    "week52": {
+      "low": 95300,
+      "high": 363500,
+      "position": 0.43512304250559286,
+      "days": 245,
+      "from": "20251223"
+    },
+    "recent5": [
+      {
+        "basDt": "20261217",
+        "fltRt": 8.18,
+        "open": 191000,
+        "high": 212500,
+        "low": 191000,
+        "close": 201000
+      },
+      {
+        "basDt": "20261218",
+        "fltRt": 3.73,
+        "open": 200000,
+        "high": 221000,
+        "low": 197700,
+        "close": 208500
+      },
+      {
+        "basDt": "20261221",
+        "fltRt": 1.92,
+        "open": 212000,
+        "high": 221000,
+        "low": 210000,
+        "close": 212500
+      },
+      {
+        "basDt": "20261222",
+        "fltRt": 3.06,
+        "open": 213000,
+        "high": 224500,
+        "low": 212000,
+        "close": 219000
+      },
+      {
+        "basDt": "20261223",
+        "fltRt": -3.2,
+        "open": 219000,
+        "high": 221000,
+        "low": 210500,
+        "close": 212000
+      }
+    ],
+    "volumeVs20d": {
+      "avg20": 160064,
+      "ratio": 0.83
+    },
+    "source": {
+      "api": "data.go.kr 금융위원회_주식시세정보",
+      "rows": 536,
+      "rows52w": 245
+    },
+    "generatedAt": "2026-12-24T08:00:51.868Z"
+  },
+  "facts": [
+    "코스닥보다 2.7%p 낮았어요.",
+    "거래량은 20일 평균의 0.8배예요.",
+    "시가보다 7,000원 낮게 마감했어요."
+  ],
+  "news": [
+    {
+      "title": "코스닥, 3%대 낙폭에 740선 위태...심텍, 보로노이 등 하락",
+      "source": "이코노뉴스",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1JdHptQ3lXd1VfR2NPRTRKbmR5WkwzY1JJdTBVQnMxR1U4ZVNfd2xUNGpwMFpZTElpWk15YUtTclFyX1pwSFZLbUQzLWdHNVVmYkhiZVp1ZVZIOGl4UmdWOHhmaVQ5ZUhSY2NhR0czQQ?oc=5",
+      "publishedAt": "2026-12-23T12:30:00.000Z"
+    }
+  ],
+  "dart": [],
+  "ownership": [
+    {
+      "kind": "major",
+      "date": "20261214",
+      "holder": "김현태",
+      "ratio": 40.37,
+      "ratioChange": 0,
+      "reason": "보유주식등에 관한 계약 변경(주식담보대출 연장)",
+      "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261214000474"
+    },
+    {
+      "kind": "major",
+      "date": "20261207",
+      "holder": "김현태",
+      "ratio": 40.37,
+      "ratioChange": 0,
+      "reason": "보유주식등에 관한 계약 변경(주식담보대출 상환 및 대환 대출)",
+      "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261207000242"
+    },
+    {
+      "kind": "major",
+      "date": "20261123",
+      "holder": "김현태",
+      "ratio": 40.37,
+      "ratioChange": -0.2,
+      "reason": "보유주식등에 관한 계약 변경(주식담보대출 일부 상환 및 연장) · 보유주식등에 관한 계약 변경(주식담보대출 대환 대출)",
+      "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261123000078"
+    }
+  ],
+  "ownershipWindowDays": 90,
+  "marketIndex": {
+    "name": "코스닥",
+    "clpr": 740.53,
+    "vs": -3.74,
+    "fltRt": -0.5
+  },
+  "sources": {
+    "price": "data.go.kr 금융위원회_주식시세정보",
+    "news": "구글 뉴스 RSS",
+    "dart": "DART OpenAPI",
+    "ownership": "DART 지분공시 (대량보유·임원주요주주)",
+    "marketIndex": "data.go.kr 금융위원회_지수시세정보"
+  },
+  "builtAt": "2026-12-24T08:01:58.364Z",
+  "archiveDays": 120,
+  "archiveFrom": "20260701"
+}

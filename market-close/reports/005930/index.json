@@ -3,10 +3,18 @@
   "name": "삼성전자",
   "market": "KOSPI",
   "retainDays": 120,
-  "firstBasDt": "20260630",
-  "lastBasDt": "20261222",
+  "firstBasDt": "20260701",
+  "lastBasDt": "20261223",
   "count": 120,
   "days": [
+    {
+      "basDt": "20261223",
+      "close": 180800,
+      "fltRt": 1.06,
+      "headline": "코스피보다 0.09%p 높았어요.",
+      "newsCount": 0,
+      "dartCount": 0
+    },
     {
       "basDt": "20261222",
       "close": 178900,
@@ -1018,16 +1026,7 @@
       "newsCount": 0,
       "dartCount": 0,
       "priceOnly": true
-    },
-    {
-      "basDt": "20260630",
-      "close": 334000,
-      "fltRt": 3.41,
-      "headline": "시가 323,500원보다 10,500원 높게 마감했어요.",
-      "newsCount": 0,
-      "dartCount": 0,
-      "priceOnly": true
     }
   ],
-  "updatedAt": "2026-12-23T08:01:49.802Z"
+  "updatedAt": "2026-12-24T08:01:58.219Z"
 }

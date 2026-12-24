@@ -1,0 +1,101 @@
+{
+  "code": "053800",
+  "name": "안랩",
+  "market": "KOSDAQ",
+  "basDt": "20261014",
+  "price": {
+    "code": "053800",
+    "name": "안랩",
+    "market": "KOSDAQ",
+    "basDt": "20261014",
+    "close": 89600,
+    "vs": 3400,
+    "fltRt": 3.94,
+    "open": 85400,
+    "high": 93000,
+    "low": 84600,
+    "prevClose": 86200,
+    "volume": 303776,
+    "tradeValue": 27288289500,
+    "week52": {
+      "low": 51500,
+      "high": 89600,
+      "position": 1,
+      "days": 245,
+      "from": "20251014"
+    },
+    "recent5": [
+      {
+        "basDt": "20261007",
+        "fltRt": -12.7,
+        "open": 85500,
+        "high": 85900,
+        "low": 77500,
+        "close": 77700
+      },
+      {
+        "basDt": "20261008",
+        "fltRt": -3.09,
+        "open": 75900,
+        "high": 78500,
+        "low": 72500,
+        "close": 75300
+      },
+      {
+        "basDt": "20261012",
+        "fltRt": 3.59,
+        "open": 75400,
+        "high": 80300,
+        "low": 75400,
+        "close": 78000
+      },
+      {
+        "basDt": "20261013",
+        "fltRt": 10.51,
+        "open": 76200,
+        "high": 88600,
+        "low": 75100,
+        "close": 86200
+      },
+      {
+        "basDt": "20261014",
+        "fltRt": 3.94,
+        "open": 85400,
+        "high": 93000,
+        "low": 84600,
+        "close": 89600
+      }
+    ],
+    "volumeVs20d": {
+      "avg20": 168865,
+      "ratio": 1.8
+    },
+    "source": {
+      "api": "data.go.kr 금융위원회_주식시세정보",
+      "rows": 536,
+      "rows52w": 245
+    },
+    "generatedAt": "2026-12-24T08:01:58.349Z"
+  },
+  "facts": [
+    "코스닥보다 5.51%p 높았어요.",
+    "거래량은 20일 평균의 1.8배예요.",
+    "시가보다 4,200원 높게 마감했어요."
+  ],
+  "news": [],
+  "dart": [],
+  "priceOnly": true,
+  "marketIndex": {
+    "name": "코스닥",
+    "clpr": 823.88,
+    "vs": -13.15,
+    "fltRt": -1.57
+  },
+  "sources": {
+    "price": "data.go.kr 금융위원회_주식시세정보",
+    "news": null,
+    "dart": null,
+    "marketIndex": "data.go.kr 금융위원회_지수시세정보"
+  },
+  "builtAt": "2026-12-24T08:01:58.349Z"
+}

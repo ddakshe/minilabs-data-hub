@@ -1,0 +1,101 @@
+{
+  "code": "053800",
+  "name": "안랩",
+  "market": "KOSDAQ",
+  "basDt": "20260921",
+  "price": {
+    "code": "053800",
+    "name": "안랩",
+    "market": "KOSDAQ",
+    "basDt": "20260921",
+    "close": 69100,
+    "vs": 900,
+    "fltRt": 1.32,
+    "open": 67200,
+    "high": 69500,
+    "low": 66000,
+    "prevClose": 68200,
+    "volume": 102324,
+    "tradeValue": 7006889550,
+    "week52": {
+      "low": 51500,
+      "high": 69100,
+      "position": 1,
+      "days": 243,
+      "from": "20250922"
+    },
+    "recent5": [
+      {
+        "basDt": "20260915",
+        "fltRt": 4.09,
+        "open": 62700,
+        "high": 64000,
+        "low": 61800,
+        "close": 63600
+      },
+      {
+        "basDt": "20260916",
+        "fltRt": 1.57,
+        "open": 62700,
+        "high": 64700,
+        "low": 62100,
+        "close": 64600
+      },
+      {
+        "basDt": "20260917",
+        "fltRt": 1.24,
+        "open": 64900,
+        "high": 69800,
+        "low": 64800,
+        "close": 65400
+      },
+      {
+        "basDt": "20260918",
+        "fltRt": 4.28,
+        "open": 65200,
+        "high": 68200,
+        "low": 64500,
+        "close": 68200
+      },
+      {
+        "basDt": "20260921",
+        "fltRt": 1.32,
+        "open": 67200,
+        "high": 69500,
+        "low": 66000,
+        "close": 69100
+      }
+    ],
+    "volumeVs20d": {
+      "avg20": 54821,
+      "ratio": 1.87
+    },
+    "source": {
+      "api": "data.go.kr 금융위원회_주식시세정보",
+      "rows": 536,
+      "rows52w": 245
+    },
+    "generatedAt": "2026-12-24T08:01:58.348Z"
+  },
+  "facts": [
+    "코스닥보다 0.21%p 높았어요.",
+    "거래량은 20일 평균의 1.9배예요.",
+    "시가보다 1,900원 높게 마감했어요."
+  ],
+  "news": [],
+  "dart": [],
+  "priceOnly": true,
+  "marketIndex": {
+    "name": "코스닥",
+    "clpr": 836.27,
+    "vs": 9.15,
+    "fltRt": 1.11
+  },
+  "sources": {
+    "price": "data.go.kr 금융위원회_주식시세정보",
+    "news": null,
+    "dart": null,
+    "marketIndex": "data.go.kr 금융위원회_지수시세정보"
+  },
+  "builtAt": "2026-12-24T08:01:58.348Z"
+}

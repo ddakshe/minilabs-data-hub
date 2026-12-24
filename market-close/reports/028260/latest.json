@@ -2,37 +2,29 @@
   "code": "028260",
   "name": "삼성물산",
   "market": "KOSPI",
-  "basDt": "20261222",
+  "basDt": "20261223",
   "price": {
     "code": "028260",
     "name": "삼성물산",
     "market": "KOSPI",
-    "basDt": "20261222",
-    "close": 313500,
-    "vs": -2500,
-    "fltRt": -0.79,
-    "open": 311000,
-    "high": 319500,
-    "low": 310500,
-    "prevClose": 316000,
-    "volume": 191533,
-    "tradeValue": 60241142500,
+    "basDt": "20261223",
+    "close": 318500,
+    "vs": 5000,
+    "fltRt": 1.59,
+    "open": 318000,
+    "high": 329000,
+    "low": 315500,
+    "prevClose": 313500,
+    "volume": 286549,
+    "tradeValue": 91929822250,
     "week52": {
       "low": 239500,
       "high": 535000,
-      "position": 0.25042301184433163,
+      "position": 0.2673434856175973,
       "days": 245,
-      "from": "20251222"
+      "from": "20251223"
     },
     "recent5": [
-      {
-        "basDt": "20261216",
-        "fltRt": -0.88,
-        "open": 275500,
-        "high": 287500,
-        "low": 271000,
-        "close": 281500
-      },
       {
         "basDt": "20261217",
         "fltRt": 4.09,
@@ -64,75 +56,34 @@
         "high": 319500,
         "low": 310500,
         "close": 313500
+      },
+      {
+        "basDt": "20261223",
+        "fltRt": 1.59,
+        "open": 318000,
+        "high": 329000,
+        "low": 315500,
+        "close": 318500
       }
     ],
     "volumeVs20d": {
-      "avg20": 285571,
-      "ratio": 0.67
+      "avg20": 280560,
+      "ratio": 1.02
     },
     "source": {
       "api": "data.go.kr 금융위원회_주식시세정보",
       "rows": 536,
       "rows52w": 245
     },
-    "generatedAt": "2026-12-23T08:00:14.202Z"
+    "generatedAt": "2026-12-24T08:00:22.459Z"
   },
   "facts": [
-    "코스피보다 1.42%p 높았어요.",
-    "거래량은 20일 평균의 0.7배예요.",
-    "시가보다 2,500원 높게 마감했어요."
+    "코스피보다 0.62%p 높았어요.",
+    "거래량은 20일 평균의 1.0배예요.",
+    "시가보다 500원 높게 마감했어요."
   ],
-  "news": [
-    {
-      "title": "현대건설 정비사업 8년째 1위…삼성물산 29일 막판 추격",
-      "source": "자본시장뉴스",
-      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFAwQzMtSmZJR3YxbTZoM0dJbDhaU1h0T3l5ZGhWSjZIM0ZzaWx5TlVEV240ZHJIcHNpMkYyQThmSDJiTThaXzNUVVUwRk01d2Jxb3d5SjUwZ0hoWW9icmllcUVEbFJlYV8w?oc=5",
-      "publishedAt": "2026-12-22T02:00:00.000Z"
-    },
-    {
-      "title": "특별관리 굴욕, 인권단체 비판…나라망신 가까운 삼성물산 안전불감증",
-      "source": "르데스크",
-      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBqZnBoaGRVM2JlVU4yNFV3VTFYN280a3JuTG45a0lIa3NjZzN4LXp4clJxZWJfRElVa0dXQ3V1d09MMDIzckdaZ0hucFRtT1dDb3NzSFN3?oc=5",
-      "publishedAt": "2026-12-22T09:38:44.000Z"
-    }
-  ],
-  "dart": [
-    {
-      "title": "특수관계인과의보험거래",
-      "filer": "삼성물산",
-      "receiptNo": "20261222000617",
-      "date": "20261222",
-      "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261222000617"
-    },
-    {
-      "title": "특수관계인과의보험거래",
-      "filer": "삼성물산",
-      "receiptNo": "20261222000614",
-      "date": "20261222",
-      "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261222000614"
-    },
-    {
-      "title": "특수관계인과의보험거래",
-      "filer": "삼성물산",
-      "receiptNo": "20261222000604",
-      "date": "20261222",
-      "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261222000604"
-    },
-    {
-      "title": "특수관계인과의보험거래",
-      "filer": "삼성물산",
-      "receiptNo": "20261222000596",
-      "date": "20261222",
-      "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261222000596"
-    },
-    {
-      "title": "[기재정정]특수관계인과의보험거래",
-      "filer": "삼성물산",
-      "receiptNo": "20261222000590",
-      "date": "20261222",
-      "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261222000590"
-    }
-  ],
+  "news": [],
+  "dart": [],
   "ownership": [
     {
       "kind": "major",
@@ -147,18 +98,18 @@
   "ownershipWindowDays": 90,
   "marketIndex": {
     "name": "코스피",
-    "clpr": 5173.41,
-    "vs": -116.93,
-    "fltRt": -2.21
+    "clpr": 5223.44,
+    "vs": 50.03,
+    "fltRt": 0.97
   },
   "sources": {
     "price": "data.go.kr 금융위원회_주식시세정보",
-    "news": "구글 뉴스 RSS",
+    "news": null,
     "dart": "DART OpenAPI",
     "ownership": "DART 지분공시 (대량보유·임원주요주주)",
     "marketIndex": "data.go.kr 금융위원회_지수시세정보"
   },
-  "builtAt": "2026-12-23T08:01:49.865Z",
+  "builtAt": "2026-12-24T08:01:58.277Z",
   "archiveDays": 120,
-  "archiveFrom": "20260630"
+  "archiveFrom": "20260701"
 }

@@ -1,0 +1,101 @@
+{
+  "code": "053800",
+  "name": "안랩",
+  "market": "KOSDAQ",
+  "basDt": "20260730",
+  "price": {
+    "code": "053800",
+    "name": "안랩",
+    "market": "KOSDAQ",
+    "basDt": "20260730",
+    "close": 52900,
+    "vs": 900,
+    "fltRt": 1.73,
+    "open": 51500,
+    "high": 53500,
+    "low": 51500,
+    "prevClose": 52000,
+    "volume": 51558,
+    "tradeValue": 2713552750,
+    "week52": {
+      "low": 51500,
+      "high": 69000,
+      "position": 0.08,
+      "days": 244,
+      "from": "20250730"
+    },
+    "recent5": [
+      {
+        "basDt": "20260724",
+        "fltRt": -0.92,
+        "open": 53600,
+        "high": 54600,
+        "low": 53600,
+        "close": 54000
+      },
+      {
+        "basDt": "20260727",
+        "fltRt": 0.93,
+        "open": 55100,
+        "high": 55400,
+        "low": 54400,
+        "close": 54500
+      },
+      {
+        "basDt": "20260728",
+        "fltRt": -2.75,
+        "open": 54200,
+        "high": 54500,
+        "low": 52100,
+        "close": 53000
+      },
+      {
+        "basDt": "20260729",
+        "fltRt": -1.89,
+        "open": 52700,
+        "high": 53300,
+        "low": 50800,
+        "close": 52000
+      },
+      {
+        "basDt": "20260730",
+        "fltRt": 1.73,
+        "open": 51500,
+        "high": 53500,
+        "low": 51500,
+        "close": 52900
+      }
+    ],
+    "volumeVs20d": {
+      "avg20": 53052,
+      "ratio": 0.97
+    },
+    "source": {
+      "api": "data.go.kr 금융위원회_주식시세정보",
+      "rows": 536,
+      "rows52w": 245
+    },
+    "generatedAt": "2026-12-24T08:01:58.341Z"
+  },
+  "facts": [
+    "코스닥보다 4.43%p 높았어요.",
+    "거래량은 20일 평균의 1.0배예요.",
+    "시가보다 1,400원 높게 마감했어요."
+  ],
+  "news": [],
+  "dart": [],
+  "priceOnly": true,
+  "marketIndex": {
+    "name": "코스닥",
+    "clpr": 644.78,
+    "vs": -17.9,
+    "fltRt": -2.7
+  },
+  "sources": {
+    "price": "data.go.kr 금융위원회_주식시세정보",
+    "news": null,
+    "dart": null,
+    "marketIndex": "data.go.kr 금융위원회_지수시세정보"
+  },
+  "builtAt": "2026-12-24T08:01:58.341Z"
+}

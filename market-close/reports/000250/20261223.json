@@ -1,0 +1,131 @@
+{
+  "code": "000250",
+  "name": "삼천당제약",
+  "market": "KOSDAQ",
+  "basDt": "20261223",
+  "price": {
+    "code": "000250",
+    "name": "삼천당제약",
+    "market": "KOSDAQ",
+    "basDt": "20261223",
+    "close": 188500,
+    "vs": -1900,
+    "fltRt": -1,
+    "open": 191000,
+    "high": 192000,
+    "low": 185600,
+    "prevClose": 190400,
+    "volume": 67250,
+    "tradeValue": 12688072600,
+    "week52": {
+      "low": 126500,
+      "high": 1184000,
+      "position": 0.05862884160756501,
+      "days": 245,
+      "from": "20251223"
+    },
+    "recent5": [
+      {
+        "basDt": "20261217",
+        "fltRt": 1.6,
+        "open": 196300,
+        "high": 203500,
+        "low": 195700,
+        "close": 197300
+      },
+      {
+        "basDt": "20261218",
+        "fltRt": 1.37,
+        "open": 197900,
+        "high": 205000,
+        "low": 195000,
+        "close": 200000
+      },
+      {
+        "basDt": "20261221",
+        "fltRt": 1.25,
+        "open": 202500,
+        "high": 219000,
+        "low": 201500,
+        "close": 202500
+      },
+      {
+        "basDt": "20261222",
+        "fltRt": -5.98,
+        "open": 202000,
+        "high": 202500,
+        "low": 189100,
+        "close": 190400
+      },
+      {
+        "basDt": "20261223",
+        "fltRt": -1,
+        "open": 191000,
+        "high": 192000,
+        "low": 185600,
+        "close": 188500
+      }
+    ],
+    "volumeVs20d": {
+      "avg20": 126756,
+      "ratio": 0.53
+    },
+    "source": {
+      "api": "data.go.kr 금융위원회_주식시세정보",
+      "rows": 536,
+      "rows52w": 245
+    },
+    "generatedAt": "2026-12-24T08:00:41.408Z"
+  },
+  "facts": [
+    "코스닥보다 0.5%p 낮았어요.",
+    "거래량은 20일 평균의 0.5배예요.",
+    "시가보다 2,500원 낮게 마감했어요."
+  ],
+  "news": [
+    {
+      "title": "삼천당제약 18만7200원 약세, 1~9월 영업이익 124억원",
+      "source": "잡포스트",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1iZWl0MktMODk1YXNFRmplVVBXLXNPc0wwWFU1WXc4aFBubjg2VW5tdzFSZnNkSWdMVDM4OFB2LWdsVnJEczRhQnBSejRQQzVlTUVSLVpGTlh2MFh0b3RIVkh4OGtNZzNMNWtkcmFR0gFyQVVfeXFMTk9QQUJGRi0yYXBwQm1tQWExMnlaQ0MtRjZIY0dwWWtYQXhaa1J0R2RKN00xUTJ6R2NNSHdIS2ZYaXpnU0x6bFBhUGdIME42U0hjM0Vob0R3bmo0dXIxU25LZjhWRmlZYkpVR2pwcWlma3lR?oc=5",
+      "publishedAt": "2026-12-23T06:00:07.000Z"
+    }
+  ],
+  "dart": [],
+  "ownership": [
+    {
+      "kind": "major",
+      "date": "20261113",
+      "holder": "윤대인",
+      "ratio": 37.61,
+      "ratioChange": 0,
+      "reason": "특별관계자(전인석)의 주식 담보 계약기간 연장",
+      "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261113001479"
+    },
+    {
+      "kind": "major",
+      "date": "20261020",
+      "holder": "윤대인",
+      "ratio": 37.61,
+      "ratioChange": 0,
+      "reason": "특별관계자(전인석, 윤은화)의 · 주식 담보 계약기간 연장 및 추가 주식 담보 제공",
+      "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261020000330"
+    }
+  ],
+  "ownershipWindowDays": 90,
+  "marketIndex": {
+    "name": "코스닥",
+    "clpr": 740.53,
+    "vs": -3.74,
+    "fltRt": -0.5
+  },
+  "sources": {
+    "price": "data.go.kr 금융위원회_주식시세정보",
+    "news": "구글 뉴스 RSS",
+    "dart": "DART OpenAPI",
+    "ownership": "DART 지분공시 (대량보유·임원주요주주)",
+    "marketIndex": "data.go.kr 금융위원회_지수시세정보"
+  },
+  "builtAt": "2026-12-24T08:01:58.321Z",
+  "archiveDays": 120,
+  "archiveFrom": "20260701"
+}

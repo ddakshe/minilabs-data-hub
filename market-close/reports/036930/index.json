@@ -3,10 +3,18 @@
   "name": "주성엔지니어링",
   "market": "KOSDAQ",
   "retainDays": 120,
-  "firstBasDt": "20260630",
-  "lastBasDt": "20261222",
+  "firstBasDt": "20260701",
+  "lastBasDt": "20261223",
   "count": 120,
   "days": [
+    {
+      "basDt": "20261223",
+      "close": 140300,
+      "fltRt": -2.23,
+      "headline": "코스닥보다 1.73%p 낮았어요.",
+      "newsCount": 8,
+      "dartCount": 1
+    },
     {
       "basDt": "20261222",
       "close": 143500,
@@ -1016,16 +1024,7 @@
       "newsCount": 0,
       "dartCount": 0,
       "priceOnly": true
-    },
-    {
-      "basDt": "20260630",
-      "close": 201000,
-      "fltRt": 13.82,
-      "headline": "시가 180,900원보다 20,100원 높게 마감했어요.",
-      "newsCount": 0,
-      "dartCount": 0,
-      "priceOnly": true
     }
   ],
-  "updatedAt": "2026-12-23T08:01:49.911Z"
+  "updatedAt": "2026-12-24T08:01:58.316Z"
 }

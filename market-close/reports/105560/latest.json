@@ -2,37 +2,29 @@
   "code": "105560",
   "name": "KB금융",
   "market": "KOSPI",
-  "basDt": "20261222",
+  "basDt": "20261223",
   "price": {
     "code": "105560",
     "name": "KB금융",
     "market": "KOSPI",
-    "basDt": "20261222",
-    "close": 140100,
-    "vs": -100,
-    "fltRt": -0.07,
-    "open": 141700,
-    "high": 143800,
-    "low": 140100,
-    "prevClose": 140200,
-    "volume": 572459,
-    "tradeValue": 81038926300,
+    "basDt": "20261223",
+    "close": 142700,
+    "vs": 2600,
+    "fltRt": 1.86,
+    "open": 141500,
+    "high": 144400,
+    "low": 140400,
+    "prevClose": 140100,
+    "volume": 545522,
+    "tradeValue": 77906166650,
     "week52": {
       "low": 123300,
       "high": 186200,
-      "position": 0.2670906200317965,
+      "position": 0.30842607313195547,
       "days": 245,
-      "from": "20251222"
+      "from": "20251223"
     },
     "recent5": [
-      {
-        "basDt": "20261216",
-        "fltRt": 1.27,
-        "open": 131400,
-        "high": 136800,
-        "low": 128100,
-        "close": 135700
-      },
       {
         "basDt": "20261217",
         "fltRt": 1.18,
@@ -64,23 +56,31 @@
         "high": 143800,
         "low": 140100,
         "close": 140100
+      },
+      {
+        "basDt": "20261223",
+        "fltRt": 1.86,
+        "open": 141500,
+        "high": 144400,
+        "low": 140400,
+        "close": 142700
       }
     ],
     "volumeVs20d": {
-      "avg20": 976802,
-      "ratio": 0.59
+      "avg20": 970171,
+      "ratio": 0.56
     },
     "source": {
       "api": "data.go.kr 금융위원회_주식시세정보",
       "rows": 536,
       "rows52w": 245
     },
-    "generatedAt": "2026-12-23T08:00:16.851Z"
+    "generatedAt": "2026-12-24T08:00:25.087Z"
   },
   "facts": [
-    "코스피보다 2.14%p 높았어요.",
+    "코스피보다 0.89%p 높았어요.",
     "거래량은 20일 평균의 0.6배예요.",
-    "시가보다 1,600원 낮게 마감했어요."
+    "시가보다 1,200원 높게 마감했어요."
   ],
   "news": [],
   "dart": [],
@@ -88,9 +88,9 @@
   "ownershipWindowDays": 90,
   "marketIndex": {
     "name": "코스피",
-    "clpr": 5173.41,
-    "vs": -116.93,
-    "fltRt": -2.21
+    "clpr": 5223.44,
+    "vs": 50.03,
+    "fltRt": 0.97
   },
   "sources": {
     "price": "data.go.kr 금융위원회_주식시세정보",
@@ -99,7 +99,7 @@
     "ownership": "DART 지분공시 (대량보유·임원주요주주)",
     "marketIndex": "data.go.kr 금융위원회_지수시세정보"
   },
-  "builtAt": "2026-12-23T08:01:49.872Z",
+  "builtAt": "2026-12-24T08:01:58.284Z",
   "archiveDays": 120,
-  "archiveFrom": "20260630"
+  "archiveFrom": "20260701"
 }

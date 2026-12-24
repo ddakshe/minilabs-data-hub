@@ -3,10 +3,18 @@
   "name": "알테오젠",
   "market": "KOSDAQ",
   "retainDays": 120,
-  "firstBasDt": "20260630",
-  "lastBasDt": "20261222",
+  "firstBasDt": "20260701",
+  "lastBasDt": "20261223",
   "count": 120,
   "days": [
+    {
+      "basDt": "20261223",
+      "close": 180300,
+      "fltRt": -0.11,
+      "headline": "코스닥보다 0.39%p 높았어요.",
+      "newsCount": 4,
+      "dartCount": 0
+    },
     {
       "basDt": "20261222",
       "close": 180500,
@@ -1016,16 +1024,7 @@
       "newsCount": 0,
       "dartCount": 0,
       "priceOnly": true
-    },
-    {
-      "basDt": "20260630",
-      "close": 361000,
-      "fltRt": -3.22,
-      "headline": "시가 369,500원보다 8,500원 낮게 마감했어요.",
-      "newsCount": 0,
-      "dartCount": 0,
-      "priceOnly": true
     }
   ],
-  "updatedAt": "2026-12-23T08:01:49.883Z"
+  "updatedAt": "2026-12-24T08:01:58.292Z"
 }

@@ -1,0 +1,101 @@
+{
+  "code": "053800",
+  "name": "안랩",
+  "market": "KOSDAQ",
+  "basDt": "20260918",
+  "price": {
+    "code": "053800",
+    "name": "안랩",
+    "market": "KOSDAQ",
+    "basDt": "20260918",
+    "close": 68200,
+    "vs": 2800,
+    "fltRt": 4.28,
+    "open": 65200,
+    "high": 68200,
+    "low": 64500,
+    "prevClose": 65400,
+    "volume": 135589,
+    "tradeValue": 9071171150,
+    "week52": {
+      "low": 51500,
+      "high": 69000,
+      "position": 0.9542857142857143,
+      "days": 244,
+      "from": "20250918"
+    },
+    "recent5": [
+      {
+        "basDt": "20260914",
+        "fltRt": 3.04,
+        "open": 60000,
+        "high": 61900,
+        "low": 58500,
+        "close": 61100
+      },
+      {
+        "basDt": "20260915",
+        "fltRt": 4.09,
+        "open": 62700,
+        "high": 64000,
+        "low": 61800,
+        "close": 63600
+      },
+      {
+        "basDt": "20260916",
+        "fltRt": 1.57,
+        "open": 62700,
+        "high": 64700,
+        "low": 62100,
+        "close": 64600
+      },
+      {
+        "basDt": "20260917",
+        "fltRt": 1.24,
+        "open": 64900,
+        "high": 69800,
+        "low": 64800,
+        "close": 65400
+      },
+      {
+        "basDt": "20260918",
+        "fltRt": 4.28,
+        "open": 65200,
+        "high": 68200,
+        "low": 64500,
+        "close": 68200
+      }
+    ],
+    "volumeVs20d": {
+      "avg20": 49326,
+      "ratio": 2.75
+    },
+    "source": {
+      "api": "data.go.kr 금융위원회_주식시세정보",
+      "rows": 536,
+      "rows52w": 245
+    },
+    "generatedAt": "2026-12-24T08:01:58.347Z"
+  },
+  "facts": [
+    "코스닥보다 3.68%p 높았어요.",
+    "거래량은 20일 평균의 2.8배예요.",
+    "시가보다 3,000원 높게 마감했어요."
+  ],
+  "news": [],
+  "dart": [],
+  "priceOnly": true,
+  "marketIndex": {
+    "name": "코스닥",
+    "clpr": 827.12,
+    "vs": 4.94,
+    "fltRt": 0.6
+  },
+  "sources": {
+    "price": "data.go.kr 금융위원회_주식시세정보",
+    "news": null,
+    "dart": null,
+    "marketIndex": "data.go.kr 금융위원회_지수시세정보"
+  },
+  "builtAt": "2026-12-24T08:01:58.347Z"
+}

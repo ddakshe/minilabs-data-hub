@@ -3,10 +3,18 @@
   "name": "리노공업",
   "market": "KOSDAQ",
   "retainDays": 120,
-  "firstBasDt": "20260630",
-  "lastBasDt": "20261222",
+  "firstBasDt": "20260701",
+  "lastBasDt": "20261223",
   "count": 120,
   "days": [
+    {
+      "basDt": "20261223",
+      "close": 52800,
+      "fltRt": -0.38,
+      "headline": "코스닥보다 0.12%p 높았어요.",
+      "newsCount": 0,
+      "dartCount": 0
+    },
     {
       "basDt": "20261222",
       "close": 53000,
@@ -1016,16 +1024,7 @@
       "newsCount": 0,
       "dartCount": 0,
       "priceOnly": true
-    },
-    {
-      "basDt": "20260630",
-      "close": 84000,
-      "fltRt": -1.52,
-      "headline": "시가 86,800원보다 2,800원 낮게 마감했어요.",
-      "newsCount": 0,
-      "dartCount": 0,
-      "priceOnly": true
     }
   ],
-  "updatedAt": "2026-12-23T08:01:49.938Z"
+  "updatedAt": "2026-12-24T08:01:58.329Z"
 }

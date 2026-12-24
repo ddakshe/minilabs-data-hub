@@ -1,0 +1,164 @@
+{
+  "code": "000150",
+  "name": "두산",
+  "market": "KOSPI",
+  "basDt": "20261223",
+  "price": {
+    "code": "000150",
+    "name": "두산",
+    "market": "KOSPI",
+    "basDt": "20261223",
+    "close": 665000,
+    "vs": 9000,
+    "fltRt": 1.37,
+    "open": 655000,
+    "high": 692000,
+    "low": 651000,
+    "prevClose": 656000,
+    "volume": 75161,
+    "tradeValue": 50437471000,
+    "week52": {
+      "low": 526000,
+      "high": 2203000,
+      "position": 0.0828861061419201,
+      "days": 245,
+      "from": "20251223"
+    },
+    "recent5": [
+      {
+        "basDt": "20261217",
+        "fltRt": 7.72,
+        "open": 609000,
+        "high": 630000,
+        "low": 594000,
+        "close": 628000
+      },
+      {
+        "basDt": "20261218",
+        "fltRt": 6.85,
+        "open": 633000,
+        "high": 683000,
+        "low": 623000,
+        "close": 671000
+      },
+      {
+        "basDt": "20261221",
+        "fltRt": 0.3,
+        "open": 677000,
+        "high": 685000,
+        "low": 652000,
+        "close": 673000
+      },
+      {
+        "basDt": "20261222",
+        "fltRt": -2.53,
+        "open": 661000,
+        "high": 672000,
+        "low": 653000,
+        "close": 656000
+      },
+      {
+        "basDt": "20261223",
+        "fltRt": 1.37,
+        "open": 655000,
+        "high": 692000,
+        "low": 651000,
+        "close": 665000
+      }
+    ],
+    "volumeVs20d": {
+      "avg20": 126190,
+      "ratio": 0.6
+    },
+    "source": {
+      "api": "data.go.kr 금융위원회_주식시세정보",
+      "rows": 536,
+      "rows52w": 245
+    },
+    "generatedAt": "2026-12-24T08:00:54.650Z"
+  },
+  "facts": [
+    "코스피보다 0.4%p 높았어요.",
+    "거래량은 20일 평균의 0.6배예요.",
+    "시가보다 10,000원 높게 마감했어요."
+  ],
+  "news": [],
+  "dart": [],
+  "ownership": [
+    {
+      "kind": "insider",
+      "date": "20261215",
+      "holder": "국민연금공단",
+      "position": "-",
+      "role": "10%이상주주",
+      "sharesAfter": 1436282,
+      "sharesChange": -17592,
+      "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261215000021"
+    },
+    {
+      "kind": "insider",
+      "date": "20261209",
+      "holder": "국민연금공단",
+      "position": "-",
+      "role": "10%이상주주",
+      "sharesAfter": 1453874,
+      "sharesChange": 1453874,
+      "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261209000196"
+    },
+    {
+      "kind": "major",
+      "date": "20261127",
+      "holder": "박정원",
+      "ratio": 46.68,
+      "ratioChange": 0,
+      "reason": "계약 내용의 변경",
+      "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127001607"
+    },
+    {
+      "kind": "insider",
+      "date": "20261028",
+      "holder": "국민연금공단",
+      "position": "-",
+      "role": "10%이상주주",
+      "sharesAfter": 1434391,
+      "sharesChange": -56013,
+      "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261028000179"
+    },
+    {
+      "kind": "major",
+      "date": "20261008",
+      "holder": "박정원",
+      "ratio": 46.68,
+      "ratioChange": 5.64,
+      "reason": "계약 내용의 변경",
+      "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261008000518"
+    },
+    {
+      "kind": "insider",
+      "date": "20261007",
+      "holder": "국민연금공단",
+      "position": "-",
+      "role": "10%이상주주",
+      "sharesAfter": 1490404,
+      "sharesChange": 1490404,
+      "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261007000059"
+    }
+  ],
+  "ownershipWindowDays": 90,
+  "marketIndex": {
+    "name": "코스피",
+    "clpr": 5223.44,
+    "vs": 50.03,
+    "fltRt": 0.97
+  },
+  "sources": {
+    "price": "data.go.kr 금융위원회_주식시세정보",
+    "news": null,
+    "dart": "DART OpenAPI",
+    "ownership": "DART 지분공시 (대량보유·임원주요주주)",
+    "marketIndex": "data.go.kr 금융위원회_지수시세정보"
+  },
+  "builtAt": "2026-12-24T08:01:58.371Z",
+  "archiveDays": 120,
+  "archiveFrom": "20260701"
+}

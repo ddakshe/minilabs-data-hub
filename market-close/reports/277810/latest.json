@@ -2,37 +2,29 @@
   "code": "277810",
   "name": "레인보우로보틱스",
   "market": "KOSDAQ",
-  "basDt": "20261222",
+  "basDt": "20261223",
   "price": {
     "code": "277810",
     "name": "레인보우로보틱스",
     "market": "KOSDAQ",
-    "basDt": "20261222",
-    "close": 522000,
-    "vs": -26000,
-    "fltRt": -4.74,
-    "open": 546000,
-    "high": 546000,
+    "basDt": "20261223",
+    "close": 525000,
+    "vs": 3000,
+    "fltRt": 0.57,
+    "open": 524000,
+    "high": 534000,
     "low": 513000,
-    "prevClose": 548000,
-    "volume": 143856,
-    "tradeValue": 75113980000,
+    "prevClose": 522000,
+    "volume": 80213,
+    "tradeValue": 41974562500,
     "week52": {
       "low": 302500,
       "high": 880000,
-      "position": 0.3800865800865801,
+      "position": 0.3852813852813853,
       "days": 245,
-      "from": "20251222"
+      "from": "20251223"
     },
     "recent5": [
-      {
-        "basDt": "20261216",
-        "fltRt": -8.05,
-        "open": 605000,
-        "high": 618000,
-        "low": 550000,
-        "close": 560000
-      },
       {
         "basDt": "20261217",
         "fltRt": -1.43,
@@ -64,55 +56,50 @@
         "high": 546000,
         "low": 513000,
         "close": 522000
+      },
+      {
+        "basDt": "20261223",
+        "fltRt": 0.57,
+        "open": 524000,
+        "high": 534000,
+        "low": 513000,
+        "close": 525000
       }
     ],
     "volumeVs20d": {
-      "avg20": 272146,
-      "ratio": 0.53
+      "avg20": 262891,
+      "ratio": 0.31
     },
     "source": {
       "api": "data.go.kr 금융위원회_주식시세정보",
       "rows": 536,
       "rows52w": 245
     },
-    "generatedAt": "2026-12-23T08:00:26.429Z"
+    "generatedAt": "2026-12-24T08:00:33.471Z"
   },
   "facts": [
-    "코스닥보다 2.77%p 낮았어요.",
-    "거래량은 20일 평균의 0.5배예요.",
-    "시가보다 24,000원 낮게 마감했어요."
+    "코스닥보다 1.07%p 높았어요.",
+    "거래량은 20일 평균의 0.3배예요.",
+    "시가보다 1,000원 높게 마감했어요."
   ],
-  "news": [
-    {
-      "title": "[2026 증시 결산④] 휴머노이드 열풍에도 고점 밑도는 로봇주···수익화 성과가 관건",
-      "source": "시사저널e",
-      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9xbnVTZWR5N2pHWFlZUml2U1ViZjh2RjNfY3Nja25hWHRqaHdCSEo1VTZHU3VhZzJCSnhaR1hxR1haR01wcno4LTRnWTBYdnVUVXMyY2JxR0Y3c0dGU0hUMTZmM1c5M0hybHZ1UGsyajZWQdIBdkFVX3lxTE12RjhyenNOd1dvaVJvVWlIbG5GbjRScTVQMlRCUEFSMVVXazNvVmJITkVHLVd6Q2I5U0hNZllPNFNzRmFmcDgzTloySmhDYWVMeXF0NmxGcDFFYjRhOHlJUnl0ZGNGOGRfcXk4cEktQTZKUVljVlE?oc=5",
-      "publishedAt": "2026-12-22T02:40:50.000Z"
-    },
-    {
-      "title": "[특징주] 레인보우로보틱스 장중 4%대 하락세",
-      "source": "재경일보",
-      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBBR0x0Y1p0WF9faFhBdUUtdXVESnhvV0tRbEJWT1JFUzdMX2VTVEx5NTdSWWJ5SWhENUFIZDhhMkM0MURHbzVRWjR1cw?oc=5",
-      "publishedAt": "2026-12-22T01:24:35.000Z"
-    }
-  ],
+  "news": [],
   "dart": [],
   "ownership": [],
   "ownershipWindowDays": 90,
   "marketIndex": {
     "name": "코스닥",
-    "clpr": 744.27,
-    "vs": -14.92,
-    "fltRt": -1.97
+    "clpr": 740.53,
+    "vs": -3.74,
+    "fltRt": -0.5
   },
   "sources": {
     "price": "data.go.kr 금융위원회_주식시세정보",
-    "news": "구글 뉴스 RSS",
+    "news": null,
     "dart": "DART OpenAPI",
     "ownership": "DART 지분공시 (대량보유·임원주요주주)",
     "marketIndex": "data.go.kr 금융위원회_지수시세정보"
   },
-  "builtAt": "2026-12-23T08:01:49.896Z",
+  "builtAt": "2026-12-24T08:01:58.303Z",
   "archiveDays": 120,
-  "archiveFrom": "20260630"
+  "archiveFrom": "20260701"
 }

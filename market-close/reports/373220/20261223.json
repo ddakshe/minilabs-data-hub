@@ -1,0 +1,125 @@
+{
+  "code": "373220",
+  "name": "LG에너지솔루션",
+  "market": "KOSPI",
+  "basDt": "20261223",
+  "price": {
+    "code": "373220",
+    "name": "LG에너지솔루션",
+    "market": "KOSPI",
+    "basDt": "20261223",
+    "close": 349500,
+    "vs": -1000,
+    "fltRt": -0.29,
+    "open": 353000,
+    "high": 359000,
+    "low": 342500,
+    "prevClose": 350500,
+    "volume": 208769,
+    "tradeValue": 73069627500,
+    "week52": {
+      "low": 291500,
+      "high": 484500,
+      "position": 0.3005181347150259,
+      "days": 245,
+      "from": "20251223"
+    },
+    "recent5": [
+      {
+        "basDt": "20261217",
+        "fltRt": -0.28,
+        "open": 359500,
+        "high": 364500,
+        "low": 355000,
+        "close": 358500
+      },
+      {
+        "basDt": "20261218",
+        "fltRt": -1.67,
+        "open": 360000,
+        "high": 362000,
+        "low": 349500,
+        "close": 352500
+      },
+      {
+        "basDt": "20261221",
+        "fltRt": -0.14,
+        "open": 356500,
+        "high": 360500,
+        "low": 348500,
+        "close": 352000
+      },
+      {
+        "basDt": "20261222",
+        "fltRt": -0.43,
+        "open": 352000,
+        "high": 355000,
+        "low": 341500,
+        "close": 350500
+      },
+      {
+        "basDt": "20261223",
+        "fltRt": -0.29,
+        "open": 353000,
+        "high": 359000,
+        "low": 342500,
+        "close": 349500
+      }
+    ],
+    "volumeVs20d": {
+      "avg20": 668230,
+      "ratio": 0.31
+    },
+    "source": {
+      "api": "data.go.kr 금융위원회_주식시세정보",
+      "rows": 536,
+      "rows52w": 245
+    },
+    "generatedAt": "2026-12-24T08:00:09.328Z"
+  },
+  "facts": [
+    "코스피보다 1.26%p 낮았어요.",
+    "거래량은 20일 평균의 0.3배예요.",
+    "시가보다 3,500원 낮게 마감했어요."
+  ],
+  "news": [],
+  "dart": [],
+  "ownership": [
+    {
+      "kind": "major",
+      "date": "20261201",
+      "holder": "LG화학",
+      "ratio": 75.98,
+      "ratioChange": -3.4,
+      "reason": "교환사채권 교환권 행사에 따른 지분 변동 · 주식 매매(시간외대량매매) 거래 종결에 따른 지분 변동",
+      "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261201000255"
+    },
+    {
+      "kind": "insider",
+      "date": "20261201",
+      "holder": "LG화학",
+      "position": "-",
+      "role": "10%이상주주",
+      "sharesAfter": 177798401,
+      "sharesChange": -7949124,
+      "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261201000270"
+    }
+  ],
+  "ownershipWindowDays": 90,
+  "marketIndex": {
+    "name": "코스피",
+    "clpr": 5223.44,
+    "vs": 50.03,
+    "fltRt": 0.97
+  },
+  "sources": {
+    "price": "data.go.kr 금융위원회_주식시세정보",
+    "news": null,
+    "dart": "DART OpenAPI",
+    "ownership": "DART 지분공시 (대량보유·임원주요주주)",
+    "marketIndex": "data.go.kr 금융위원회_지수시세정보"
+  },
+  "builtAt": "2026-12-24T08:01:58.243Z",
+  "archiveDays": 120,
+  "archiveFrom": "20260701"
+}

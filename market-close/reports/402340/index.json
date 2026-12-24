@@ -3,10 +3,18 @@
   "name": "SK스퀘어",
   "market": "KOSPI",
   "retainDays": 120,
-  "firstBasDt": "20260630",
-  "lastBasDt": "20261222",
+  "firstBasDt": "20260701",
+  "lastBasDt": "20261223",
   "count": 120,
   "days": [
+    {
+      "basDt": "20261223",
+      "close": 694000,
+      "fltRt": 0.43,
+      "headline": "코스피보다 0.54%p 낮았어요.",
+      "newsCount": 0,
+      "dartCount": 0
+    },
     {
       "basDt": "20261222",
       "close": 691000,
@@ -1016,16 +1024,7 @@
       "newsCount": 0,
       "dartCount": 0,
       "priceOnly": true
-    },
-    {
-      "basDt": "20260630",
-      "close": 1697000,
-      "fltRt": 3.48,
-      "headline": "시가 1,615,000원보다 82,000원 높게 마감했어요.",
-      "newsCount": 0,
-      "dartCount": 0,
-      "priceOnly": true
     }
   ],
-  "updatedAt": "2026-12-23T08:01:49.823Z"
+  "updatedAt": "2026-12-24T08:01:58.238Z"
 }

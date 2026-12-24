@@ -1,0 +1,101 @@
+{
+  "code": "053800",
+  "name": "안랩",
+  "market": "KOSDAQ",
+  "basDt": "20261125",
+  "price": {
+    "code": "053800",
+    "name": "안랩",
+    "market": "KOSDAQ",
+    "basDt": "20261125",
+    "close": 157900,
+    "vs": 36400,
+    "fltRt": 29.96,
+    "open": 125600,
+    "high": 157900,
+    "low": 123200,
+    "prevClose": 121500,
+    "volume": 1936308,
+    "tradeValue": 274461073150,
+    "week52": {
+      "low": 51500,
+      "high": 157900,
+      "position": 1,
+      "days": 245,
+      "from": "20251125"
+    },
+    "recent5": [
+      {
+        "basDt": "20261119",
+        "fltRt": 12.5,
+        "open": 108900,
+        "high": 118600,
+        "low": 104700,
+        "close": 117900
+      },
+      {
+        "basDt": "20261120",
+        "fltRt": -5.77,
+        "open": 118200,
+        "high": 118900,
+        "low": 110500,
+        "close": 111100
+      },
+      {
+        "basDt": "20261123",
+        "fltRt": 3.78,
+        "open": 107800,
+        "high": 117800,
+        "low": 104300,
+        "close": 115300
+      },
+      {
+        "basDt": "20261124",
+        "fltRt": 5.38,
+        "open": 114800,
+        "high": 123900,
+        "low": 114700,
+        "close": 121500
+      },
+      {
+        "basDt": "20261125",
+        "fltRt": 29.96,
+        "open": 125600,
+        "high": 157900,
+        "low": 123200,
+        "close": 157900
+      }
+    ],
+    "volumeVs20d": {
+      "avg20": 654663,
+      "ratio": 2.96
+    },
+    "source": {
+      "api": "data.go.kr 금융위원회_주식시세정보",
+      "rows": 536,
+      "rows52w": 245
+    },
+    "generatedAt": "2026-12-24T08:01:58.354Z"
+  },
+  "facts": [
+    "코스닥보다 32.25%p 높았어요.",
+    "거래량은 20일 평균의 3.0배예요.",
+    "시가보다 32,300원 높게 마감했어요."
+  ],
+  "news": [],
+  "dart": [],
+  "priceOnly": true,
+  "marketIndex": {
+    "name": "코스닥",
+    "clpr": 650.64,
+    "vs": -15.24,
+    "fltRt": -2.29
+  },
+  "sources": {
+    "price": "data.go.kr 금융위원회_주식시세정보",
+    "news": null,
+    "dart": null,
+    "marketIndex": "data.go.kr 금융위원회_지수시세정보"
+  },
+  "builtAt": "2026-12-24T08:01:58.354Z"
+}

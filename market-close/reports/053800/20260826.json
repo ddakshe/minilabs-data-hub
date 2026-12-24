@@ -1,0 +1,101 @@
+{
+  "code": "053800",
+  "name": "안랩",
+  "market": "KOSDAQ",
+  "basDt": "20260826",
+  "price": {
+    "code": "053800",
+    "name": "안랩",
+    "market": "KOSDAQ",
+    "basDt": "20260826",
+    "close": 57000,
+    "vs": 100,
+    "fltRt": 0.18,
+    "open": 56600,
+    "high": 57300,
+    "low": 56200,
+    "prevClose": 56900,
+    "volume": 12852,
+    "tradeValue": 728458100,
+    "week52": {
+      "low": 51500,
+      "high": 69000,
+      "position": 0.3142857142857143,
+      "days": 244,
+      "from": "20250826"
+    },
+    "recent5": [
+      {
+        "basDt": "20260820",
+        "fltRt": 0.53,
+        "open": 57500,
+        "high": 58500,
+        "low": 57100,
+        "close": 57300
+      },
+      {
+        "basDt": "20260821",
+        "fltRt": -1.57,
+        "open": 56800,
+        "high": 56900,
+        "low": 55900,
+        "close": 56400
+      },
+      {
+        "basDt": "20260824",
+        "fltRt": 0.89,
+        "open": 56200,
+        "high": 57200,
+        "low": 55700,
+        "close": 56900
+      },
+      {
+        "basDt": "20260825",
+        "fltRt": 0,
+        "open": 56500,
+        "high": 57300,
+        "low": 55600,
+        "close": 56900
+      },
+      {
+        "basDt": "20260826",
+        "fltRt": 0.18,
+        "open": 56600,
+        "high": 57300,
+        "low": 56200,
+        "close": 57000
+      }
+    ],
+    "volumeVs20d": {
+      "avg20": 43433,
+      "ratio": 0.3
+    },
+    "source": {
+      "api": "data.go.kr 금융위원회_주식시세정보",
+      "rows": 536,
+      "rows52w": 245
+    },
+    "generatedAt": "2026-12-24T08:01:58.344Z"
+  },
+  "facts": [
+    "코스닥보다 0.21%p 높았어요.",
+    "거래량은 20일 평균의 0.3배예요.",
+    "시가보다 400원 높게 마감했어요."
+  ],
+  "news": [],
+  "dart": [],
+  "priceOnly": true,
+  "marketIndex": {
+    "name": "코스닥",
+    "clpr": 826.87,
+    "vs": -0.28,
+    "fltRt": -0.03
+  },
+  "sources": {
+    "price": "data.go.kr 금융위원회_주식시세정보",
+    "news": null,
+    "dart": null,
+    "marketIndex": "data.go.kr 금융위원회_지수시세정보"
+  },
+  "builtAt": "2026-12-24T08:01:58.344Z"
+}

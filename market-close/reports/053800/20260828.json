@@ -1,0 +1,101 @@
+{
+  "code": "053800",
+  "name": "안랩",
+  "market": "KOSDAQ",
+  "basDt": "20260828",
+  "price": {
+    "code": "053800",
+    "name": "안랩",
+    "market": "KOSDAQ",
+    "basDt": "20260828",
+    "close": 59500,
+    "vs": 2600,
+    "fltRt": 4.57,
+    "open": 58300,
+    "high": 59700,
+    "low": 57500,
+    "prevClose": 56900,
+    "volume": 43118,
+    "tradeValue": 2529253300,
+    "week52": {
+      "low": 51500,
+      "high": 69000,
+      "position": 0.45714285714285713,
+      "days": 244,
+      "from": "20250828"
+    },
+    "recent5": [
+      {
+        "basDt": "20260824",
+        "fltRt": 0.89,
+        "open": 56200,
+        "high": 57200,
+        "low": 55700,
+        "close": 56900
+      },
+      {
+        "basDt": "20260825",
+        "fltRt": 0,
+        "open": 56500,
+        "high": 57300,
+        "low": 55600,
+        "close": 56900
+      },
+      {
+        "basDt": "20260826",
+        "fltRt": 0.18,
+        "open": 56600,
+        "high": 57300,
+        "low": 56200,
+        "close": 57000
+      },
+      {
+        "basDt": "20260827",
+        "fltRt": -0.18,
+        "open": 57300,
+        "high": 58400,
+        "low": 56700,
+        "close": 56900
+      },
+      {
+        "basDt": "20260828",
+        "fltRt": 4.57,
+        "open": 58300,
+        "high": 59700,
+        "low": 57500,
+        "close": 59500
+      }
+    ],
+    "volumeVs20d": {
+      "avg20": 38512,
+      "ratio": 1.12
+    },
+    "source": {
+      "api": "data.go.kr 금융위원회_주식시세정보",
+      "rows": 536,
+      "rows52w": 245
+    },
+    "generatedAt": "2026-12-24T08:01:58.345Z"
+  },
+  "facts": [
+    "코스닥보다 4.48%p 높았어요.",
+    "거래량은 20일 평균의 1.1배예요.",
+    "시가보다 1,200원 높게 마감했어요."
+  ],
+  "news": [],
+  "dart": [],
+  "priceOnly": true,
+  "marketIndex": {
+    "name": "코스닥",
+    "clpr": 838.41,
+    "vs": 0.76,
+    "fltRt": 0.09
+  },
+  "sources": {
+    "price": "data.go.kr 금융위원회_주식시세정보",
+    "news": null,
+    "dart": null,
+    "marketIndex": "data.go.kr 금융위원회_지수시세정보"
+  },
+  "builtAt": "2026-12-24T08:01:58.345Z"
+}
