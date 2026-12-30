@@ -1,20 +1,129 @@
 {
-  "generatedAt": "2026-12-29T00:00:00Z",
+  "generatedAt": "2026-12-30T00:00:00Z",
   "source": "SEC EDGAR",
   "sourceUrl": "https://www.sec.gov/edgar",
-  "usdKrw": 1339.4,
-  "listed": [],
+  "usdKrw": 1331.27,
+  "listed": [
+    {
+      "cik": "0002160342",
+      "name": "Fairmount Biotech Opportunities Corp.",
+      "ticker": "FFM",
+      "exchange": "뉴욕증권거래소",
+      "offerPrice": 10.0,
+      "priceBandLow": null,
+      "priceBandHigh": null,
+      "bandPosition": null,
+      "sharesOffered": null,
+      "sharesAfterListing": null,
+      "grossProceeds": null,
+      "marketCap": null,
+      "filedAt": "2026-12-21",
+      "isSpac": true,
+      "sic": "6770",
+      "industry": "SPAC",
+      "underwriters": [],
+      "businessSummary": "We are a newly formed company with no operating history and no revenues, and our sole business strategy is to seek a business combination with a private company.",
+      "useOfProceeds": null,
+      "netResult": null,
+      "netResultYear": null,
+      "lockupDays": null,
+      "location": "WEST CONSHOHOCKEN, PA",
+      "financials": null,
+      "secUrl": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0002160342&type=424B4"
+    },
+    {
+      "cik": "0001973276",
+      "name": "LIS Technologies Inc",
+      "ticker": "LIS",
+      "exchange": "뉴욕증권거래소",
+      "offerPrice": 6.0,
+      "priceBandLow": null,
+      "priceBandHigh": null,
+      "bandPosition": null,
+      "sharesOffered": null,
+      "sharesAfterListing": null,
+      "grossProceeds": null,
+      "marketCap": null,
+      "filedAt": "2026-12-17",
+      "isSpac": false,
+      "sic": "2810",
+      "industry": "제조",
+      "underwriters": [],
+      "businessSummary": "We are an early-stage uranium enrichment company focused on the development of patented and other proprietary laser-based uranium enrichment technologies and related capabilities for the production of enriched uranium to service the growing needs of the U.",
+      "useOfProceeds": "We intend to use the net proceeds of this offering as follows: approximately 67.",
+      "netResult": null,
+      "netResultYear": null,
+      "lockupDays": null,
+      "location": "NEW YORK, NY",
+      "financials": null,
+      "secUrl": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001973276&type=424B4"
+    },
+    {
+      "cik": "0002137779",
+      "name": "Research Alliance Corp V",
+      "ticker": "RACV",
+      "exchange": "나스닥",
+      "offerPrice": 10.0,
+      "priceBandLow": null,
+      "priceBandHigh": null,
+      "bandPosition": null,
+      "sharesOffered": null,
+      "sharesAfterListing": null,
+      "grossProceeds": null,
+      "marketCap": null,
+      "filedAt": "2026-12-02",
+      "isSpac": true,
+      "sic": "6770",
+      "industry": "SPAC",
+      "underwriters": [],
+      "businessSummary": "We are a blank check company with no operating history and no revenues, and you have no basis on which to evaluate our ability to achieve our business objective.",
+      "useOfProceeds": null,
+      "netResult": null,
+      "netResultYear": null,
+      "lockupDays": null,
+      "location": "NEW YORK, NY",
+      "financials": null,
+      "secUrl": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0002137779&type=424B4"
+    }
+  ],
   "upcoming": [
     {
-      "cik": "0002164352",
-      "name": "ClearThink 2 Acquisition Corp.",
-      "ticker": null,
-      "filedAt": "2026-12-28",
+      "cik": "0002045931",
+      "name": "Aimei Health Technology II Co., Ltd.",
+      "ticker": "AHJK",
+      "filedAt": "2026-12-29",
       "isSpac": true,
-      "sic": null,
-      "industry": "기타",
+      "sic": "6770",
+      "industry": "SPAC",
       "financials": null,
-      "secUrl": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0002164352&type=S-1"
+      "secUrl": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0002045931&type=S-1"
+    },
+    {
+      "cik": "0001996450",
+      "name": "DMINT, Inc.",
+      "ticker": null,
+      "filedAt": "2026-12-29",
+      "isSpac": false,
+      "sic": "6199",
+      "industry": "금융·부동산",
+      "financials": {
+        "fiscalEnd": "2025-12-31",
+        "revenue": 210256,
+        "netIncome": -1971234,
+        "assets": 3149573
+      },
+      "secUrl": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001996450&type=S-1"
+    },
+    {
+      "cik": "0002142104",
+      "name": "KAT Construction Services, Inc.",
+      "ticker": null,
+      "filedAt": "2026-12-29",
+      "isSpac": false,
+      "sic": "3281",
+      "industry": "제조",
+      "financials": null,
+      "secUrl": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0002142104&type=S-1"
     },
     {
       "cik": "0002111009",
@@ -66,28 +175,6 @@
       "secUrl": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0002141583&type=S-1"
     },
     {
-      "cik": "0002118032",
-      "name": "Oak Hill Bio Inc.",
-      "ticker": "RACC",
-      "filedAt": "2026-12-23",
-      "isSpac": false,
-      "sic": "2834",
-      "industry": "제약·바이오",
-      "financials": null,
-      "secUrl": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0002118032&type=S-1"
-    },
-    {
-      "cik": "0002107094",
-      "name": "ReadySpaces Industrial Growth Partners, Inc.",
-      "ticker": null,
-      "filedAt": "2026-12-23",
-      "isSpac": false,
-      "sic": "4220",
-      "industry": "운수·통신",
-      "financials": null,
-      "secUrl": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0002107094&type=S-1"
-    },
-    {
       "cik": "0001700844",
       "name": "EvoAir Holdings Inc.",
       "ticker": "EVOH",
@@ -102,22 +189,6 @@
         "assets": 53279111
       },
       "secUrl": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001700844&type=S-1"
-    },
-    {
-      "cik": "0002102713",
-      "name": "NTH CYCLE HOLDINGS, INC.",
-      "ticker": "NTH",
-      "filedAt": "2026-12-22",
-      "isSpac": false,
-      "sic": "2810",
-      "industry": "제조",
-      "financials": {
-        "fiscalEnd": "2025-12-31",
-        "revenue": 349000,
-        "netIncome": -18162000,
-        "assets": 226752
-      },
-      "secUrl": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0002102713&type=S-1"
     },
     {
       "cik": "0002016221",
@@ -147,28 +218,6 @@
       "secUrl": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0002108686&type=S-1"
     },
     {
-      "cik": "0002140859",
-      "name": "Talawar Tx Inc.",
-      "ticker": "TLWR",
-      "filedAt": "2026-12-22",
-      "isSpac": false,
-      "sic": "2836",
-      "industry": "제약·바이오",
-      "financials": null,
-      "secUrl": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0002140859&type=S-1"
-    },
-    {
-      "cik": "0002165147",
-      "name": "Beauty Star Inc.",
-      "ticker": null,
-      "filedAt": "2026-12-22",
-      "isSpac": false,
-      "sic": "7822",
-      "industry": "기타",
-      "financials": null,
-      "secUrl": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0002165147&type=S-1"
-    },
-    {
       "cik": "0002142699",
       "name": "FuturePeak Acquisition Corp",
       "ticker": "FTPK",
@@ -189,28 +238,6 @@
       "industry": "소프트웨어·IT",
       "financials": null,
       "secUrl": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0002055301&type=S-1"
-    },
-    {
-      "cik": "0002045931",
-      "name": "Aimei Health Technology II Co., Ltd.",
-      "ticker": "AHJK",
-      "filedAt": "2026-12-18",
-      "isSpac": true,
-      "sic": "6770",
-      "industry": "SPAC",
-      "financials": null,
-      "secUrl": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0002045931&type=S-1"
-    },
-    {
-      "cik": "0002153984",
-      "name": "Diagonal Therapeutics, Inc.",
-      "ticker": null,
-      "filedAt": "2026-12-18",
-      "isSpac": false,
-      "sic": "2836",
-      "industry": "제약·바이오",
-      "financials": null,
-      "secUrl": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0002153984&type=S-1"
     },
     {
       "cik": "0002131613",
@@ -268,17 +295,6 @@
       "secUrl": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001875655&type=S-1"
     },
     {
-      "cik": "0002163655",
-      "name": "Rainier Acquisition Corp II",
-      "ticker": null,
-      "filedAt": "2026-12-16",
-      "isSpac": true,
-      "sic": null,
-      "industry": "기타",
-      "financials": null,
-      "secUrl": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0002163655&type=S-1"
-    },
-    {
       "cik": "0002127714",
       "name": "ZA Acquisition Corp. I",
       "ticker": null,
@@ -290,17 +306,6 @@
       "secUrl": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0002127714&type=S-1"
     },
     {
-      "cik": "0001490171",
-      "name": "Earlens Corp",
-      "ticker": "EARS",
-      "filedAt": "2026-12-15",
-      "isSpac": false,
-      "sic": "3842",
-      "industry": "제조",
-      "financials": null,
-      "secUrl": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001490171&type=S-1"
-    },
-    {
       "cik": "0002162540",
       "name": "American Barrick Gold Corp",
       "ticker": "ABGC",
@@ -310,6 +315,17 @@
       "industry": "광업·자원",
       "financials": null,
       "secUrl": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0002162540&type=S-1"
+    },
+    {
+      "cik": "0001490171",
+      "name": "Earlens Corp",
+      "ticker": "EARS",
+      "filedAt": "2026-12-15",
+      "isSpac": false,
+      "sic": "3842",
+      "industry": "제조",
+      "financials": null,
+      "secUrl": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001490171&type=S-1"
     },
     {
       "cik": "0001880995",
@@ -332,28 +348,6 @@
       "industry": "제약·바이오",
       "financials": null,
       "secUrl": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001670747&type=S-1"
-    },
-    {
-      "cik": "0002160342",
-      "name": "Fairmount Biotech Opportunities Corp.",
-      "ticker": "FFM",
-      "filedAt": "2026-12-14",
-      "isSpac": true,
-      "sic": "6770",
-      "industry": "SPAC",
-      "financials": null,
-      "secUrl": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0002160342&type=S-1"
-    },
-    {
-      "cik": "0002108275",
-      "name": "Energia Acquisition Corp",
-      "ticker": null,
-      "filedAt": "2026-12-14",
-      "isSpac": true,
-      "sic": "6770",
-      "industry": "SPAC",
-      "financials": null,
-      "secUrl": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0002108275&type=S-1"
     },
     {
       "cik": "0002049977",
@@ -389,17 +383,6 @@
       "secUrl": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0002135148&type=S-1"
     },
     {
-      "cik": "0002163649",
-      "name": "Judys Acquisition",
-      "ticker": null,
-      "filedAt": "2026-12-09",
-      "isSpac": true,
-      "sic": null,
-      "industry": "기타",
-      "financials": null,
-      "secUrl": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0002163649&type=S-1"
-    },
-    {
       "cik": "0002107904",
       "name": "LIBERTYSTREAM INFRASTRUCTURE PARTNERS INC.",
       "ticker": "LSTM",
@@ -433,17 +416,6 @@
       "secUrl": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001838003&type=S-1"
     },
     {
-      "cik": "0002142104",
-      "name": "KAT Construction Services, Inc.",
-      "ticker": null,
-      "filedAt": "2026-12-02",
-      "isSpac": false,
-      "sic": "3281",
-      "industry": "제조",
-      "financials": null,
-      "secUrl": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0002142104&type=S-1"
-    },
-    {
       "cik": "0002123380",
       "name": "Gravity Acquisition Corp.",
       "ticker": "GVAC",
@@ -464,17 +436,6 @@
       "industry": "SPAC",
       "financials": null,
       "secUrl": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0002133939&type=S-1"
-    },
-    {
-      "cik": "0002152050",
-      "name": "Spirit SPAC Europa Acquisition Corp",
-      "ticker": null,
-      "filedAt": "2026-11-27",
-      "isSpac": true,
-      "sic": "6770",
-      "industry": "SPAC",
-      "financials": null,
-      "secUrl": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0002152050&type=S-1"
     },
     {
       "cik": "0002158099",
@@ -531,33 +492,6 @@
       "secUrl": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0002148546&type=S-1"
     },
     {
-      "cik": "0002101698",
-      "name": "Elmet Group Co.",
-      "ticker": "ELMT",
-      "filedAt": "2026-11-24",
-      "isSpac": false,
-      "sic": "3490",
-      "industry": "제조",
-      "financials": {
-        "fiscalEnd": "2025-12-31",
-        "revenue": 201636000,
-        "netIncome": 5542000,
-        "assets": 175646000
-      },
-      "secUrl": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0002101698&type=S-1"
-    },
-    {
-      "cik": "0002101833",
-      "name": "Forge Nano Holdings, Inc.",
-      "ticker": "NANO",
-      "filedAt": "2026-11-20",
-      "isSpac": false,
-      "sic": "3559",
-      "industry": "제조",
-      "financials": null,
-      "secUrl": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0002101833&type=S-1"
-    },
-    {
       "cik": "0002133037",
       "name": "SB Energy, Inc.",
       "ticker": "SBE",
@@ -580,17 +514,6 @@
       "secUrl": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001620704&type=S-1"
     },
     {
-      "cik": "0002136881",
-      "name": "Zeno42 Inc.",
-      "ticker": null,
-      "filedAt": "2026-11-19",
-      "isSpac": false,
-      "sic": "7372",
-      "industry": "소프트웨어·IT",
-      "financials": null,
-      "secUrl": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0002136881&type=S-1"
-    },
-    {
       "cik": "0002136449",
       "name": "Crestone Strategic Capital Acquisition Corp",
       "ticker": "CSCM",
@@ -600,17 +523,6 @@
       "industry": "SPAC",
       "financials": null,
       "secUrl": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0002136449&type=S-1"
-    },
-    {
-      "cik": "0001973276",
-      "name": "LIS Technologies Inc",
-      "ticker": "LIS",
-      "filedAt": "2026-11-18",
-      "isSpac": false,
-      "sic": "2810",
-      "industry": "제조",
-      "financials": null,
-      "secUrl": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001973276&type=S-1"
     },
     {
       "cik": "0002130357",
@@ -644,17 +556,6 @@
       "industry": "제조",
       "financials": null,
       "secUrl": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0002074973&type=S-1"
-    },
-    {
-      "cik": "0002149773",
-      "name": "Xiasan Dynasty Co",
-      "ticker": null,
-      "filedAt": "2026-11-13",
-      "isSpac": false,
-      "sic": null,
-      "industry": "기타",
-      "financials": null,
-      "secUrl": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0002149773&type=S-1"
     },
     {
       "cik": "0002125056",
@@ -728,39 +629,6 @@
       "secUrl": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0002113640&type=S-1"
     },
     {
-      "cik": "0002137779",
-      "name": "Research Alliance Corp V",
-      "ticker": "RACV",
-      "filedAt": "2026-11-09",
-      "isSpac": true,
-      "sic": "6770",
-      "industry": "SPAC",
-      "financials": null,
-      "secUrl": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0002137779&type=S-1"
-    },
-    {
-      "cik": "0002114402",
-      "name": "AParadise III Acquisition Corp.",
-      "ticker": null,
-      "filedAt": "2026-11-06",
-      "isSpac": true,
-      "sic": "6770",
-      "industry": "SPAC",
-      "financials": null,
-      "secUrl": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0002114402&type=S-1"
-    },
-    {
-      "cik": "0001698506",
-      "name": "Simwon America Corp.",
-      "ticker": "SWA",
-      "filedAt": "2026-11-06",
-      "isSpac": false,
-      "sic": "3711",
-      "industry": "제조",
-      "financials": null,
-      "secUrl": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001698506&type=S-1"
-    },
-    {
       "cik": "0001779977",
       "name": "SeeQC, Inc.",
       "ticker": "SEQC",
@@ -777,15 +645,15 @@
       "secUrl": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001779977&type=S-1"
     },
     {
-      "cik": "0002128984",
-      "name": "Churchill Capital Corp XIV",
-      "ticker": null,
-      "filedAt": "2026-11-04",
-      "isSpac": true,
-      "sic": null,
-      "industry": "기타",
+      "cik": "0001698506",
+      "name": "Simwon America Corp.",
+      "ticker": "SWA",
+      "filedAt": "2026-11-06",
+      "isSpac": false,
+      "sic": "3711",
+      "industry": "제조",
       "financials": null,
-      "secUrl": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0002128984&type=S-1"
+      "secUrl": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001698506&type=S-1"
     },
     {
       "cik": "0002016072",
@@ -804,33 +672,6 @@
       "secUrl": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0002016072&type=S-1"
     },
     {
-      "cik": "0002109869",
-      "name": "Exascale Labs Holdings Inc.",
-      "ticker": "XLAB",
-      "filedAt": "2026-10-30",
-      "isSpac": false,
-      "sic": "7372",
-      "industry": "소프트웨어·IT",
-      "financials": {
-        "fiscalEnd": "2026-06-30",
-        "revenue": 14822799,
-        "netIncome": -12162391,
-        "assets": 6726725
-      },
-      "secUrl": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0002109869&type=S-1"
-    },
-    {
-      "cik": "0002092592",
-      "name": "Evernorth Holdings Inc.",
-      "ticker": "XRPN",
-      "filedAt": "2026-10-30",
-      "isSpac": false,
-      "sic": "6221",
-      "industry": "금융·부동산",
-      "financials": null,
-      "secUrl": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0002092592&type=S-1"
-    },
-    {
       "cik": "0001966126",
       "name": "NuvOx Therapeutics, Inc.",
       "ticker": "NUOX",
@@ -840,28 +681,6 @@
       "industry": "제약·바이오",
       "financials": null,
       "secUrl": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001966126&type=S-1"
-    },
-    {
-      "cik": "0002152549",
-      "name": "Redwoods Acquisition Corp II",
-      "ticker": null,
-      "filedAt": "2026-10-29",
-      "isSpac": true,
-      "sic": "6770",
-      "industry": "SPAC",
-      "financials": null,
-      "secUrl": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0002152549&type=S-1"
-    },
-    {
-      "cik": "0001912165",
-      "name": "Heroic Empire Acquisition Ltd",
-      "ticker": null,
-      "filedAt": "2026-10-27",
-      "isSpac": true,
-      "sic": "6770",
-      "industry": "SPAC",
-      "financials": null,
-      "secUrl": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001912165&type=S-1"
     },
     {
       "cik": "0002084031",
@@ -875,17 +694,6 @@
       "secUrl": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0002084031&type=S-1"
     },
     {
-      "cik": "0002124080",
-      "name": "Aspen Neuroscience, Inc.",
-      "ticker": "ASPE",
-      "filedAt": "2026-10-26",
-      "isSpac": false,
-      "sic": "2834",
-      "industry": "제약·바이오",
-      "financials": null,
-      "secUrl": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0002124080&type=S-1"
-    },
-    {
       "cik": "0002091680",
       "name": "Bitari Inc",
       "ticker": "BIAI",
@@ -895,6 +703,17 @@
       "industry": "금융·부동산",
       "financials": null,
       "secUrl": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0002091680&type=S-1"
+    },
+    {
+      "cik": "0002124080",
+      "name": "Aspen Neuroscience, Inc.",
+      "ticker": "ASPE",
+      "filedAt": "2026-10-26",
+      "isSpac": false,
+      "sic": "2834",
+      "industry": "제약·바이오",
+      "financials": null,
+      "secUrl": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0002124080&type=S-1"
     },
     {
       "cik": "0002044950",
@@ -1001,17 +820,6 @@
       "secUrl": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0002138170&type=S-1"
     },
     {
-      "cik": "0002159678",
-      "name": "Apex Treasury Corp II",
-      "ticker": "APTT",
-      "filedAt": "2026-10-13",
-      "isSpac": false,
-      "sic": null,
-      "industry": "기타",
-      "financials": null,
-      "secUrl": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0002159678&type=S-1"
-    },
-    {
       "cik": "0002130219",
       "name": "Hall Chadwick Acquisition Corp II",
       "ticker": "HCAX",
@@ -1078,28 +886,6 @@
       "secUrl": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0002141616&type=S-1"
     },
     {
-      "cik": "0002132065",
-      "name": "Centinel Spine Holdco, Inc.",
-      "ticker": "CNTL",
-      "filedAt": "2026-10-07",
-      "isSpac": false,
-      "sic": "3841",
-      "industry": "제조",
-      "financials": null,
-      "secUrl": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0002132065&type=S-1"
-    },
-    {
-      "cik": "0002148245",
-      "name": "New Iceland Arctic Acquisition Corp.",
-      "ticker": "NIAA",
-      "filedAt": "2026-10-05",
-      "isSpac": true,
-      "sic": "6770",
-      "industry": "SPAC",
-      "financials": null,
-      "secUrl": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0002148245&type=S-1"
-    },
-    {
       "cik": "0002034588",
       "name": "Neuro Spectrum Insights, Inc.",
       "ticker": null,
@@ -1131,28 +917,6 @@
       "industry": "제약·바이오",
       "financials": null,
       "secUrl": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0002002988&type=S-1"
-    },
-    {
-      "cik": "0002139831",
-      "name": "Arca Nova Acquisition Corp",
-      "ticker": null,
-      "filedAt": "2026-10-02",
-      "isSpac": true,
-      "sic": "6770",
-      "industry": "SPAC",
-      "financials": null,
-      "secUrl": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0002139831&type=S-1"
-    },
-    {
-      "cik": "0002150455",
-      "name": "POP GLOBAL ACQUISITION Ltd",
-      "ticker": "PGA",
-      "filedAt": "2026-10-01",
-      "isSpac": true,
-      "sic": null,
-      "industry": "기타",
-      "financials": null,
-      "secUrl": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0002150455&type=S-1"
     }
   ]
 }
